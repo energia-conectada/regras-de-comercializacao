@@ -1,0 +1,1208 @@
+﻿sigla;nome;unidade;calculada_em;usada_em;fonte_externa
+ACR_MED;Custo Médio da Energia e Potência Comercializada no Ambiente de Contratação Regulado;R$/MWh;;18 Energia de Reserva;CCEE
+AC_GFIS_MOT;Acréscimo de Garantia Física de uma nova unidade geradora em Operação Comercial;MWh;03 Garantia Física;;
+AC_GFIS_SAZ;Acréscimo de garantia física sazonalizado da nova unidade geradora em operação comercial;MWh;03 Garantia Física;;
+ADDCL_DC;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para Lastro;MWh;;15 Desconto TUSD/TUST;CCEE
+ADDCP_DC;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas, considerado como percentual para Apuração do Desconto;MWh;;15 Desconto TUSD/TUST;CCEE
+ADDCR_DC;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para Requisito;MWh;;15 Desconto TUSD/TUST;CCEE
+ADDCS_DC;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas;MWh;;15 Desconto TUSD/TUST;CCEE
+ADDC_AGF;Ajuste Decorrente de Deliberação do CAd, ou Decisões Judiciais ou Administrativas para a Alocação de Geração Final;MWh;;21 AGP;CCEE
+ADDC_AGF_RP;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para a Alocação de Geração Final do Agente Varejista;MWh;;21 AGP;CCEE
+ADDC_BANCO_ENER;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para Apuração de Geração Inflexível Mensal;MWh;;07 Comprometimento;CCEE
+ADDC_CAP_A;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas com efeito no cálculo da Capacidade Instalada Total Ajustada;MW;;02 Medição Contábil;CCEE
+ADDC_CCEI_DC;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para os CCEI;MWh;;15 Desconto TUSD/TUST;CCEE
+ADDC_CEN;Ajuste Decorrente de Deliberação do CAd, ou Decisões Judiciais ou Administrativas para a Quantidade Cedida de cada Contrato;MWh;;19 MCSD;CCEE
+ADDC_CER_PNL;Ajuste Decorrente de Deliberação do CAd para Apuração de Penalidade de Energia de Reserva;MWh;;22 Penalidade Reserva;CCEE
+ADDC_DEB_ALOC;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas referente ao Débito de Alocação de Geração;MWh;;21 AGP;CCEE
+ADDC_DEB_ALOCV;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas referente ao Débito de Alocação de Geração para o Agente Varejista;MWh;;21 AGP;CCEE
+ADDC_DESC;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para Percentual de Desconto Associado ao Lastro;MWh;;15 Desconto TUSD/TUST;CCEE
+ADDC_DIF_REF_GF_MRE;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas com efeito na Diferença de Referência entre a Garantia Física antes do aumento ou redução e a nova Garantia Física para fins do MRE;MWh;;03 Garantia Física;CCEE
+ADDC_DT_G;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para Desconto;n.a.;;15 Desconto TUSD/TUST;CCEE
+ADDC_ECT_EN;Ajuste Decorrente de Deliberação do CAd, ou Decisões Judiciais ou Administrativas para a Determinação da Energia Contratual Total de Energia Nova;MWh;;19 MCSD;CCEE
+ADDC_ENER_A_CER;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas quanto à Energia Associada a Taxa de Indisponibilidade;MWh;;18 Energia de Reserva;CCEE
+ADDC_ENF_CCEAR;Ajuste Decorrente de Deliberação do Cad, Decisões Judiciais ou Administrativas quanto da Energia não fornecida para atendimento do CCEAR;MWh;;17 Receita CCEAR;CCEE
+ADDC_ENF_CER;Ajuste Decorrente de Deliberação do Cad, Decisões Judiciais ou Administrativas quanto da Energia não fornecida para atendimento do CER;R$;;18 Energia de Reserva;CCEE
+ADDC_EPI_OBE_CER;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas quanto à Energia Passível de Isenção de Obrigação do CER;MWh;;18 Energia de Reserva;CCEE
+ADDC_EPI_PEN_CER;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas quanto à Energia Passível de Isenção de Penalidades do CER;MWh;;18 Energia de Reserva;CCEE
+ADDC_ERCAP;Ajuste por Decisão da Diretoria da CCEE, Decisões Judiciais ou Administrativas referente a Primeira Parcela da Receita de Venda;R$;;27 Reserva de Capacidade;CCEE
+ADDC_ESP_PNL;Ajuste Decorrente de Deliberação do CAd, ou Decisões Judiciais ou Administrativas para Apuração de Penalidade Especial;MWh;;13 Penalidades;CCEE
+ADDC_F_INDISP;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas referente ao Fator de geração Indisponível;hora;;09 Encargos;CCEE
+ADDC_G;Ajuste Decorrente de Deliberação do Cad, Decisões Judiciais ou Administrativas quanto a Geração;MWh;;18 Energia de Reserva;CCEE
+ADDC_GFDT;Ajuste de Garantia Física Para Fins de Desconto Decorrente de Deliberação do CAd;MWh;;15 Desconto TUSD/TUST;CCEE
+ADDC_GFDT_PRE;Ajuste de Garantia Física Para Fins de Desconto Preliminar Decorrente de Deliberação do CAd;MWh;;15 Desconto TUSD/TUST;CCEE
+ADDC_GFH;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas com efeito no cálculo do GF_REQ_UHND;MWh;;02 Medição Contábil;CCEE
+ADDC_GF_DC;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para Garantia Física;MWh;;15 Desconto TUSD/TUST;CCEE
+ADDC_GH;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas com efeito no cálculo do GH_REQ_UHND;MWh;;02 Medição Contábil;CCEE
+ADDC_GHV_MRE;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas com efeito no cálculo do GHV_MRE;MWh;;02 Medição Contábil;CCEE
+ADDC_GPAS_ALOC;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para Geração Passível de Alocação;MWh;;21 AGP;CCEE
+ADDC_GPAS_ALOC_V;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para Geração Passível de Alocação para o Varejista;MWh;;21 AGP;CCEE
+ADDC_G_ACL;Ajuste Decorrente de Deliberação do Cad, Decisões Judiciais ou Administrativas quanto a Geração Disponível Livre;MWh;;18 Energia de Reserva;CCEE
+ADDC_G_INFLEX;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para Apuração de Geração Inflexível Mensal;MWh;;07 Comprometimento, 17 Receita CCEAR;CCEE
+ADDC_G_TOT_CCEAR;Ajuste Decorrente de Deliberação do Cad, Decisões Judiciais ou Administrativas quanto a Geração Destinada para Atendimento ao CCEAR,”;MWh;;17 Receita CCEAR;CCEE
+ADDC_G_TOT_CER;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas Utilizado no G_TOT_PROD;MWh;;07 Comprometimento, 18 Energia de Reserva;CCEE
+ADDC_HORAS_MOT;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas com efeito na quantidade de horas;MWh;;03 Garantia Física;CCEE
+ADDC_IVV;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas com efeito no cálculo do REQ_POND_MRE;n.a.;;02 Medição Contábil;CCEE
+ADDC_LIQ_MVE;Ajuste da Liquidação do MVE Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas;R$;;26 MVE;CCEE
+ADDC_L_MCSD_P1;Ajuste Decorrente de Deliberação do CAd, ou Decisões Judiciais ou Administrativas para a Liquidação do MCSD;R$;;19 MCSD;CCEE
+ADDC_L_MCSD_P2;Ajuste Decorrente de Deliberação do CAd, ou Decisões Judiciais ou Administrativas para a Liquidação do MCSD;R$;;19 MCSD;CCEE
+ADDC_L_MCSD_P3;Ajuste Decorrente de Deliberação do CAd, ou Decisões Judiciais ou Administrativas para a Liquidação do MCSD;R$;;19 MCSD;CCEE
+ADDC_M0_G;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas com efeito no cálculo do ponto de medição M0_G;MWh;;02 Medição Contábil;CCEE
+ADDC_M1_G;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas com efeito no cálculo do ponto de medição M1_G;MWh;;02 Medição Contábil;CCEE
+ADDC_MED_G;Ajuste de Medição de Geração Não Ajustada da Usina Decorrente de Deliberação do CAd;MWh;;15 Desconto TUSD/TUST;CCEE
+ADDC_MEF;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas de o Montante de Energia;MWh;;18 Energia de Reserva;CCEE
+ADDC_MONTC;Ajuste Decorrente de Deliberação do CAd para o Montante de declaração de sobras por migração de Consumidores para o MCSD Mensal;MW médio;;19 MCSD;CCEE
+ADDC_MOT;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas com efeito na garantia física sazonalizada;MWh;;03 Garantia Física;CCEE
+ADDC_NESP_PNL;Ajuste Decorrente de Deliberação do CAd, ou Decisões Judiciais ou Administrativas para Apuração de Penalidade Não Especial;MWh;;13 Penalidades, 19 MCSD;CCEE
+ADDC_P3;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas referente a Terceira ou Última Parcela da Receita de Venda;R$;;17 Receita CCEAR;CCEE
+ADDC_PCR;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas referente ao Preço de Contrato;R$/MWh;;17 Receita CCEAR;CCEE
+ADDC_PDI_M;Ajuste Decorrente de Deliberação do CAd com efeito no cálculo de perdas internas;MWh;;02 Medição Contábil;CCEE
+ADDC_PDI_MED_M;Ajuste Decorrente de Deliberação do CAd com efeito no cálculo do PDI_MED;MWh;;02 Medição Contábil;CCEE
+ADDC_PEN_LESP;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para a definição do Sinalizador de Ultrapassagem para Penalização do Lastro Especial;n.a.;;02 Medição Contábil;CCEE
+ADDC_PEN_RU30;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para a definição do Sinalizador de Perda do Incentivo no caso de Reincidência de Ultrapassagem de Potência Injetada de 30 MW;n.a.;;02 Medição Contábil;CCEE
+ADDC_PEN_RU300;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para a definição do Sinalizador de Perda do Incentivo no caso de Reincidência de Ultrapassagem de Potência Injetada de 300 MW;n.a.;;02 Medição Contábil;CCEE
+ADDC_PEN_RU50;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para a definição do Sinalizador de Perda do Lastro Especial no caso de Reincidência de Ultrapassagem de Potência Injetada de 50MW;n.a.;;02 Medição Contábil;CCEE
+ADDC_PEN_TUSDT;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para a definição do Sinalizador de Ultrapassagem para Penalização do Desconto Aplicável à TUSD/TUST;n.a.;;02 Medição Contábil;CCEE
+ADDC_QM_GF_REF;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas com efeito na Quantidade Mensal de Garantia Física de Referência;MWh;;03 Garantia Física;CCEE
+ADDC_REAP_OP;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas de Reapuração de Operação Comercial para Eólicas;R$;;18 Energia de Reserva;CCEE
+ADDC_REAP_OPCOM;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas de Reapuração de Operação Comercial;R$;;18 Energia de Reserva;CCEE
+ADDC_RECV;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas da Receita Líquida de Venda;R$;;18 Energia de Reserva;CCEE
+ADDC_REQ_POND_MRE;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas com efeito no cálculo do REQ_POND_MRE;MWh;;02 Medição Contábil;CCEE
+ADDC_RESERVA;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para o Resultado do Agente ACER;R$;;10 Consolidação;CCEE
+ADDC_RUPI30;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para a definição da reincidência da ultrapassagem de 30 MW injetados;n.a.;;02 Medição Contábil;CCEE
+ADDC_RUPI300;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para a definição da reincidência da ultrapassagem de 300 MW injetados;n.a.;;02 Medição Contábil;CCEE
+ADDC_RUPI50;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para a definição da reincidência da ultrapassagem de 50 MW injetados;n.a.;;02 Medição Contábil;CCEE
+ADDC_RV;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas da Receita Líquida de Venda para Eólicas;R$;;18 Energia de Reserva;CCEE
+ADDC_SALDO;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas referente ao Saldo do Agente referente aos Contratos;MWh;;17 Receita CCEAR;CCEE
+ADDC_SALDO_GFIS;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas referente ao Saldo de Garantia Física;MWh;;17 Receita CCEAR;CCEE
+ADDC_SCONCAP;Ajuste por Decisão da Diretoria da CCEE, Decisões Judiciais ou Administrativas referente ao Saldo CONCAP;R$;;27 Reserva de Capacidade;CCEE
+ADDC_SCONER;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas referente ao Saldo CONER;R$;;18 Energia de Reserva;CCEE
+ADDC_TAF;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas referente aos Acertos Financeiros;R$;;17 Receita CCEAR;CCEE
+ADDC_TOT_ERCAP;Ajuste por Decisão da Diretoria da CCEE, Decisões Judiciais ou Administrativas referente ao Total Financeiro de Encargo de Reserva de Capacidade;R$;;27 Reserva de Capacidade;CCEE
+ADDC_ULPI30;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para a definição da ultrapassagem de 30 MW injetados;n.a.;;02 Medição Contábil;CCEE
+ADDC_ULPI300;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para a definição da ultrapassagem de 300 MW injetados;n.a.;;02 Medição Contábil;CCEE
+ADDC_ULPI50;Ajuste Decorrente de Deliberação do CAd, Decisões Judiciais ou Administrativas para a definição da ultrapassagem de 50 MW injetados;n.a.;;02 Medição Contábil;CCEE
+AJUSTE;Valor do Ajuste de Contabilização;R$;;12 Recontabilização;CCEE
+AJUSTES;Valor do Ajuste de Contabilização;R$;;05 Contratos, 11 Liquidação;CCEE
+AJUSTES_CCEN;Valor dos Ajustes para Liquidação de CCEN;R$;;23 Cotas;CCEE
+AJUSTES_CCGF;Valor dos Ajustes para Liquidação de CCGF;R$;;23 Cotas;CCEE
+AJUSTES_ESTM_PFER;Ajustes que impactam as Estimativas de Pagamento Futuro de Energia de Reserva;R$;;18 Energia de Reserva;CCEE
+AJUSTE_ESP_PNL;Ajuste no Nível de Insuficiência de Lastro de Energia Especial;MWh;13 Penalidades;;
+AJUSTE_MRE_RRH;Ajuste do MRE para Repasse do Risco Hidrológico;n.a.;24 Risco Hidrológico;09 Encargos;
+AJUSTE_NESP_PNL;Ajuste no Nível de Insuficiência de Lastro de Energia Não Especial;MWh;13 Penalidades;;
+AJU_FINAL;Ajuste Final do Processamento;R$;12 Recontabilização;;
+AJU_INAD_DSS;Valor do Ajuste do Rateio da Inadimplência dos Agentes Desligados Sem Sucessão;R$;11 Liquidação;05 Contratos;
+AJU_PARC_DOMP;Ajuste para atendimento do contrato de Despacho Parcial;MWh;07 Comprometimento;10 Consolidação, 17 Receita CCEAR;
+AJU_PARC_DOMP_PRE;Ajuste para atendimento do contrato de Despacho Parcial Preliminar;n.a.;17 Receita CCEAR;;
+AJU_REAP_P1;Ajuste Decorrente de Reapuração na Receita de Venda na Primeira Parcela;R$;;17 Receita CCEAR;CCEE
+AJU_REAP_P3;Ajuste Decorrente de Reapuração na Receita de Venda na Terceira Parcela;R$;;17 Receita CCEAR;CCEE
+AJU_RECON;Ajuste Decorrente de Recontabilizações;R$;;10 Consolidação;CCEE
+AJU_SF_RECON;Ajuste da Sobra Futura Decorrente de Recontabilizações;R$;;10 Consolidação;CCEE
+AJ_AEFA;Ajuste das Exposições Financeiras do Mês Anterior;R$;08 Exposições;10 Consolidação;
+AJ_EF;Ajuste das Exposições Financeiras;R$;08 Exposições;;
+AJ_EF_CCEAR;Ajuste das Exposições Financeiras de CCEAR, CCGF e CCEN;R$;08 Exposições;;
+AJ_EF_CCEAR_REM;Ajuste das Exposições Financeiras Remanescentes de CCEARs, CCGFs e CCENs;R$;08 Exposições;;
+AJ_EF_REM;Ajuste das Exposições Financeiras Remanescentes;R$;08 Exposições;;
+AJ_INDISP;Parcela de ajuste determinado pela indisponibilidade ou pelo desempenho apurado no âmbito dos Contratos de Cotas de Garantia Física;R$;;23 Cotas;ANEEL
+AJ_SR_CCEAR;Ajuste Referente à Sobra de Recurso Alocada ao Comprador de CCEARs, CCGFs e CCENs;R$;08 Exposições;;
+APFAT_CCEAR;Preço do CCEAR Atualizado Ajustado;R$/MWh;16 Reajuste CCEAR;;
+Arquivos;Arquivos de Saída do NEWAVE, DECOMP e DESSEM;n.a.;00 PLD;;ONS
+BANCO_TEIF_PROD;Banco de Energia Associado a Taxa de Indisponibilidade Forçada do Produto;MWh;07 Comprometimento;17 Receita CCEAR;
+BID_RD;Valor do Produto de RD do perfil de agente;R$;;25 Resposta da Demanda;ONS
+C;Classe do Produto de Repasse do Risco Hidrológico;n.a.;;24 Risco Hidrológico;ANEEL
+CADT_AUTO;Cadastro de Autorização de Propriedade do Agente;n.a.;;21 AGP;Agentes
+CADT_AUTO_VAR;Cadastro de Autorização de Propriedade do Agente Varejista;n.a.;;21 AGP;Agentes
+CAFT;Custos Administrativos, Financeiros e Tributários incorridos pela CCEE na gestão da CONER;R$;;18 Energia de Reserva;CCEE
+CAFT_CCEN;Custos Administrativos, Financeiros e Tributários incorridos pela CCEE referentes à gestão do CCEN;R$;;23 Cotas;CCEE
+CAFT_CCGF;Custos Administrativos, Financeiros e Tributários incorridos pela CCEE com a gestão dos CCGFs;R$;23 Cotas;;CCEE
+CAFT_CONCAP;Custos Administrativos, Financeiros e Tributários incorridos pela CCEE na gestão da CONCAP;R$;;27 Reserva de Capacidade;CCEE
+CAFT_R_CCGF;Custos Administrativos, Financeiros e Tributários incorridos pela CCEE com a gestão do CCGF;R$;23 Cotas;;
+CAP;Capacidade Instalada;MW;;02 Medição Contábil, 03 Garantia Física, 05 Contratos, 07 Comprometimento, 17 Receita CCEAR, 18 Energia de Reserva, 26 MVE, 27 Reserva de Capacidade;CCEE
+CAP_A;Capacidade Instalada Total Ajustada da usina;MW;02 Medição Contábil;03 Garantia Física, 13 Penalidades, 15 Desconto TUSD/TUST, 17 Receita CCEAR, 18 Energia de Reserva, 27 Reserva de Capacidade;
+CAP_AMP;Capacidade Instalada Associada à Ampliação;MW;;02 Medição Contábil;CCEE
+CAP_ANT_AMP;Capacidade Instalada Antes de Ampliação;MW;02 Medição Contábil;15 Desconto TUSD/TUST;
+CAP_COMP;Capacidade instalada no CCEAR;MW;;05 Contratos, 07 Comprometimento, 10 Consolidação, 17 Receita CCEAR, 18 Energia de Reserva;CCEE
+CAP_T;Capacidade Instalada Total;MW;;02 Medição Contábil;CCEE
+CE;Montante de Cessão de Energia negociado bilateralmente;MWh;;07 Comprometimento, 18 Energia de Reserva;Agentes
+CEL;Montante de Cessão de Energia e Lastro negociado bilateralmente;MWh;;07 Comprometimento, 13 Penalidades, 18 Energia de Reserva, 22 Penalidade Reserva;Agentes
+CEN_SUB_DISP;Quantidade Cedida por Submercado na modalidade Disponibilidade;MW médio;19 MCSD;05 Contratos;
+CEN_SUB_QUANT;Quantidade Cedida por Submercado na modalidade Quantidade;MW médio;19 MCSD;05 Contratos;
+CFURH;Compensação Financeira pela Utilização de Recursos Hídricos para Geração Hidrelétrica;R$;;23 Cotas;ANEEL
+CGF;Consumo da Geração Final da Usina;MWh;02 Medição Contábil;07 Comprometimento, 10 Consolidação;
+CG_CCEN;Consumo de Geração destinada aos Contratos de Cotas de Energia Nuclear;MWh;07 Comprometimento;08 Exposições, 10 Consolidação, 20 Votos;
+CG_CCGF;Consumo de Geração destinado ao Contrato de Cota de Garantia Física;MWh;07 Comprometimento;08 Exposições, 10 Consolidação, 20 Votos;
+CMI;Preço do Carvão Mineral Importado;USD/MMBTU;;16 Reajuste CCEAR;CCEE
+CMO_SH;Custo Marginal de Operação Semi-Horário;R$/MWh;00 PLD;;ONS
+COBGFIS_P;Quantidade Alocada de Outros Submercados para Cobertura de Garantia Física;MWh;04 MRE;08 Exposições;
+COBGFIS_PS;Quantidade Alocada do Próprio Submercado para Cobertura de Garantia Física;MWh;04 MRE;08 Exposições;
+COBGFIS_S;Quantidade Disponível para Cobertura de Garantia Física por Submercado;MWh;04 MRE;;
+COBSEC_P;Quantidade Alocada de Outros Submercados de Energia Secundária;MWh;04 MRE;08 Exposições;
+COBSEC_PS;Quantidade Alocada do Próprio Submercado de Energia Secundária;MWh;04 MRE;08 Exposições;
+COBSEC_PS_RRH;Quantidade Alocada do Próprio Submercado de Energia Secundária de Repasse do Risco Hidrológico;MWh;24 Risco Hidrológico;;
+COBSEC_P_RRH;Quantidade Alocada de Outros Submercados de Energia Secundária de Repasse do Risco Hidrológico;MWh;24 Risco Hidrológico;;
+COB_EF_CCEAR_N;Cobertura das Exposições Financeiras Negativas de CCEAR, CCGF e CCEN;R$;08 Exposições;;
+COB_EF_N;Cobertura das Exposições Negativas;R$;08 Exposições;;
+COMPA_RRG_4;Compensação Anual referente a Outras Variações de Mercado no MCSD 4% entre Agentes por Contrato;MW médio;19 MCSD;;
+COMPENSAÇÃO_MRE;Compensação do MRE;R$;04 MRE;10 Consolidação;
+COMPH_RRG;Compensação Anual entre Agentes por Contrato;MW médio;19 MCSD;;
+COMP_RF;Compensação da Receita Fixa do CCEAR;R$;19 MCSD;;
+COMP_RF_4;Compensação Anual da Receita Fixa do CCEAR;R$;19 MCSD;;
+COMP_SAZ;Compensação Total Mensal de CCEAR;MWh;19 MCSD;;
+CON_I_GF;Consumo Interno Vinculado ao Cálculo da Garantia Física da usina “usi”;MW médio;;02 Medição Contábil;Agentes
+CPET;Preço do Coque de Petróleo no Mercado Internacional;USD/mt;;16 Reajuste CCEAR;CCEE
+CPI_U;Valor Absoluto do Consumer Price Index for All Urban Consumers – CPI-U;n.a.;;16 Reajuste CCEAR;CCEE
+CQ;Quantidade Modulada do Contrato;MWh;05 Contratos;07 Comprometimento, 08 Exposições, 10 Consolidação, 13 Penalidades, 15 Desconto TUSD/TUST, 17 Receita CCEAR, 19 MCSD, 20 Votos;
+CQ_0;Quantidade Modulada Não Ajustada do Contrato;MWh;05 Contratos;;
+CQ_CBR_MAX;Quantidade de Suprimento do período de comercialização Máximo;MWh;;05 Contratos;Agentes
+CQ_CCEAR_LAS;Quantidade dos Contratos de Comercialização Regulada para Apuração de Penalidade que Deve ser Lastreada;MWh;13 Penalidades;15 Desconto TUSD/TUST;
+CQ_EAPS;Energia Vinculada ao Contrato para Atendimento aos Casos de Descasamento, Atraso e/ou Suspensão de Unidade Geradora;MWh;07 Comprometimento;05 Contratos, 08 Exposições, 17 Receita CCEAR, 19 MCSD;
+CQ_EFE_CE;Quantidade Modulada de Ajuste para a Efetivação do Contrato de Cessão;MWh;05 Contratos;;
+CQ_EFE_GFIN;Quantidade Modulada de Ajuste para a Efetivação do Contrato;MWh;05 Contratos;13 Penalidades, 17 Receita CCEAR;Garantias Financeiras
+CQ_EFE_TP2;Quantidade Modulada de Ajuste devido a Efetivação para Comercializadores Tipo 2;MWh;05 Contratos;17 Receita CCEAR;
+CQ_ERGEI;Quantidade de Autocontratação para fins de Repasse de Energia Incentivada;MWh;15 Desconto TUSD/TUST;;
+CQ_LAEP;Quantidade Modulada Livremente Acordada Entre as Partes;MWh;;05 Contratos;Agentes
+CQ_LO_C;Quantidade Modulada do Contrato não Efetivada Respaldada pelo Limite Operacional da Carga;MWh;13 Penalidades;;
+CQ_PRE;Quantidade Modulada Preliminar do Contrato;MWh;05 Contratos;07 Comprometimento, 17 Receita CCEAR;
+CSR;Consumo de Suporte de Reativos;MVArh;02 Medição Contábil;;
+CTA_COMB_D;Componente Transporte da Receita Fixa vinculada ao custo do Combustível associado à declaração de inflexibilidade, associado ao contrato com a Distribuidora;R$/ano;;16 Reajuste CCEAR;ANEEL
+CT_COMB;Componente Transporte do CVU, vinculada ao custo do combustível para empreendimentos a gás natural não enquadrados no PPT;R$/MWh;;16 Reajuste CCEAR;ANEEL
+CUSTO_T_M;Custo Total Mensal da CCEE;R$;;20 Votos;CCEE
+CVU_A_D;Custo Variável Unitário Atualizado da usina associado ao contrato com a Distribuidora;R$/MWh;16 Reajuste CCEAR;17 Receita CCEAR;
+CVU_A_D_PRE;Custo Variável Unitário Atualizado Preliminar da usina associado ao contrato com a Distribuidora;R$/MWh;16 Reajuste CCEAR;17 Receita CCEAR;
+CVU_CCEAR;Custo Variável unitário para pagamento do CCEAR;R$/MWh;;10 Consolidação;CCEE
+CVU_CER;Custo Variável Unitário Atualizado da usina referente ao Contrato de Energia de Reserva;R$/MWh;16 Reajuste CCEAR;18 Energia de Reserva;
+CVU_COMB;Custo Variável Unitário vinculado ao custo do combustível da usina;R$/MWh;;16 Reajuste CCEAR;ANEEL
+CVU_COMB_AP_D;Custo Variável Unitário Atualizado e Ponderado vinculado ao custo do Combustível;R$/MWh;16 Reajuste CCEAR;17 Receita CCEAR;
+CVU_DC;Custo Variável Unitário vinculado aos Demais Custos da usina;R$/MWh;;16 Reajuste CCEAR;ANEEL
+CVU_DC_AP_D;Custo Variável Unitário Atualizado e Ponderado vinculado ao Demais Custos;R$/MWh;16 Reajuste CCEAR;17 Receita CCEAR;
+CVU_E;CVU Estrutural atualizado da usina;R$/MWh;16 Reajuste CCEAR;;
+CVU_LEILAO;Custo Variável Unitário do Leilão;R$/MWh;;16 Reajuste CCEAR;ANEEL
+CVU_ORIGINAL;Custo Variável Unitário Original;R$/MWh;;13 Penalidades;CCEE
+CVU_P;Custo Variável Unitário Ponderado;R$/MWh;16 Reajuste CCEAR;13 Penalidades, 17 Receita CCEAR;
+CVU_PMO;Custo Variável Unitário utilizado na programação do despacho da usina;R$/MWh;16 Reajuste CCEAR;;
+CVU_S;Custo Variável Unitário vinculado ao custo secundário da usina;R$/MWh;;16 Reajuste CCEAR;ANEEL
+C_GAS;Consumo do Gás Natural do CER;m³;;18 Energia de Reserva;CCEE
+C_POT;Potência Contratada do CER;MW médio;;18 Energia de Reserva;CCEE
+DCLA_QMCL_SOB;Declaração de Sobras referente a Migração de Consumidores;MW médio;;19 MCSD;CCEE
+DCLA_QMLV_SOB;Declaração de Sobras referente a Outros Desvios de Mercado;MW médio;;19 MCSD;CCEE
+DCLA_QM_DEF;Declaração de Déficits no MCSD Mensal;MW médio;;19 MCSD;CCEE
+DCLA_QM_DEF_4;Declaração de Déficits no MCSD 4%;MW médio;;19 MCSD;CCEE
+DCLA_QM_SOB_4;Declaração de Sobras referente a Outras Variações de Mercado no MCSD 4%;MW médio;;19 MCSD;CCEE
+DEB_ALOC;Débito de Alocação de Geração;MWh;21 AGP;;
+DEB_ALOCV;Débito de Alocação de Geração para o Agente Varejista;MWh;21 AGP;;
+DEB_ALOCV_JC;Débito de Alocação Referente à Geração de Usinas Contabilizadas Junto à Carga para o Agente Varejista;MWh;21 AGP;;
+DEB_ALOCV_SC;Débito de Alocação Referente à Geração de Usinas Contabilizadas Separadamente da Carga para o Agente Varejista;MWh;21 AGP;;
+DEB_ALOC_JC;Débito de Alocação Referente à Geração de Usinas Contabilizadas Junto à Carga;MWh;21 AGP;;
+DEB_ALOC_SC;Débito de Alocação Referente à Geração de Usinas Contabilizadas Separadamente da Carga;MWh;21 AGP;;
+DEB_INAD_DSS;Débito de Inadimplência por Desligamento de Agentes sem Sucessão;R$;11 Liquidação;;
+DEFICIT_G_MRE;Déficit de Geração do MRE;MWh;04 MRE;;
+DEFICIT_S_MRE;Déficit Total de Geração por Submercado;MWh;04 MRE;;
+DESC_AJU;Desconto Ajustado da Usina;n.a.;15 Desconto TUSD/TUST;;
+DESC_ASSOC_PERFIL;Percentual Original de Desconto;n.a.;;15 Desconto TUSD/TUST;CCEE
+DESC_CCEI;Desconto Final para aplicação à TUSD/TUST do agente;n.a.;15 Desconto TUSD/TUST;;
+DESC_TUSDT_C;Desconto a ser Aplicado na Tarifa de Uso dos Sistemas de Transmissão ou Distribuição de Consumidores;n.a.;15 Desconto TUSD/TUST;;
+DESC_TUSDT_G;Desconto a ser Aplicado na Tarifa de Uso dos Sistemas de Transmissão ou Distribuição de Geradores;n.a.;15 Desconto TUSD/TUST;;
+DESP_FOM_ONS;Despacho Fora da Ordem de Mérito em tempo real enviado pelo ONS;MWh;;18 Energia de Reserva;ONS
+DESP_OM_ONS;Despacho por Ordem de Mérito em tempo real enviado pelo ONS;MWh;;07 Comprometimento, 18 Energia de Reserva;ONS
+DEV_RF_ANUAL;Receita Fixa Devolvida Anualmente;R$;19 MCSD;;
+DEV_RF_ANUAL_4;Receita Fixa Devolvida Anualmente do CCEAR;R$;19 MCSD;;
+DHC_CONV;Declaração de Histórico de Consumo no modelo convencional;MWh;;18 Energia de Reserva;CCEE
+DHC_EER_AGREG;Histórico de Consumo dos Consumidores Livres do Varejo para apuração do EER;MWh;;18 Energia de Reserva;CCEE
+DHC_MED;Declaração de Histórico de Consumo Médio;MW médio;18 Energia de Reserva;;
+DH_INFLEX_REPASSE_UH;Deslocamento Hidráulico de Inflexibilidade de Repasse de uma Usina Hidrelétrica;MWh;09 Encargos;;
+DH_INFLEX_UH;Deslocamento Hidráulico de Inflexibilidade de uma Usina Hidrelétrica;MWh;09 Encargos;;
+DH_INFLEX_UTE;Deslocamento Hidráulico de Inflexibilidade Associado a uma Usina Termelétrica;MWh;09 Encargos;;
+DIAS;Dias do Mês de reajuste;dias;;16 Reajuste CCEAR;CCEE
+DIAS_U;Quantidade de Dias Úteis;n.a.;;16 Reajuste CCEAR;CCEE
+DIA_REAJ;Dia de Início de Vigência do Reajuste da Receita Fixa;n.a.;;23 Cotas;CCEE
+DIA_REAJ_CCEN;Dia de Início de Vigência do Reajuste da Receita Fixa relacionada ao CCEN;dias;;23 Cotas;CCEE
+DIF_ENC_SUB_H;Diferença no Encargo devido a Substituição de Geração;R$;09 Encargos;;
+DIF_GF_MRE;Diferença entre a Garantia Física antes do aumento ou redução e a nova Garantia Física para fins do MRE;MWh;03 Garantia Física;;
+DIF_PRO;Diferença entre Processamentos;R$;12 Recontabilização;;
+DIF_QA;Diferença entre a Quantidade Anual do Contrato e a Energia Gerada;MWh;05 Contratos;;
+DIF_QM;Diferença entre a Quantidade Mensal do Contrato e a Energia Gerada;MWh;05 Contratos;;
+DIF_REAP;Diferença de Reapuração de Energia de Reserva;R$;;18 Energia de Reserva;CCEE
+DIF_REF_GF_MRE;Diferença de Referência entre a Garantia Física antes do aumento ou redução e a nova Garantia Física para fins do MRE;MWh;03 Garantia Física;;
+DIF_SF;Diferença do Saldo Financeiro entre Processamentos;R$;12 Recontabilização;;
+DIF_TPEN_PAG;Diferença do Total de Penalidades Paga pelo Agente entre Processamentos;R$;12 Recontabilização;;
+DISP_DECL_CER;Disponibilidade de Potência Declarada pelo agente;MW;;07 Comprometimento, 18 Energia de Reserva;ONS
+DISP_DECL_RCAP;Disponibilidade de Potência Declarada pelo agente comprometido com o CRCAP;MW;;27 Reserva de Capacidade;ONS
+DISP_M;Disponibilidade Mensal de Entrega de Energia;MW médio;;05 Contratos, 17 Receita CCEAR;CCEE
+DISP_MAX;Disponibilidade Máxima Contratual;MW médio;;07 Comprometimento, 10 Consolidação, 17 Receita CCEAR;ANEEL
+DISP_MAX_AJU;Disponibilidade Máxima Contratual Ajustada;MW médio;07 Comprometimento;17 Receita CCEAR, 18 Energia de Reserva;
+DISP_MAX_AJU_PRE;Disponibilidade Máxima Contratual Preliminar Ajustada;MWh;17 Receita CCEAR;;
+DISP_MAX_APU;Disponibilidade Máxima Apurada;MW médio;07 Comprometimento;10 Consolidação;
+DISP_MAX_AU;Disponibilidade Máxima Contratual;MWh;07 Comprometimento;17 Receita CCEAR;
+DISP_MAX_PRE;Disponibilidade Máxima Contratual Preliminar;MWh;17 Receita CCEAR;;
+DISP_M_DECL;Disponibilidade Mensal de Entrega de Energia Declarada;MW médio;;05 Contratos;CCEE
+DISP_POT_RCAP;Disponibilidade de Potência negociada no CRCAP;MW;;27 Reserva de Capacidade;CCEE
+DISP_VV;Disponibilidade Associada à Vazão Vertida;n.a.;02 Medição Contábil;03 Garantia Física, 24 Risco Hidrológico;
+DOMP;Despacho por Ordem de Mérito por Preço;MWh;;17 Receita CCEAR, 18 Energia de Reserva;ONS
+DOMP_DECK_DESSEM;Despacho por Ordem de Mérito Efetivo do Deck do ONS;MWh;;09 Encargos;CCEE
+DOMP_ONS;Despacho por Ordem de Mérito enviado pelo ONS;MWh;;07 Comprometimento, 09 Encargos, 18 Energia de Reserva;ONS
+DOMP_ONS_PRE;Despacho por Ordem de Mérito enviado pelo ONS Preliminar;MWh;;17 Receita CCEAR;ONS
+DSEC_P;Direito à Energia Secundária;MWh;04 MRE;08 Exposições, 10 Consolidação;
+DSP_NG_PROD;Quantidade de Energia Despachada Não Gerada Associada ao Produto;MWh;17 Receita CCEAR;20 Votos;
+DV;Disponibilidade Verificada;MW;;02 Medição Contábil, 18 Energia de Reserva;ONS
+DVPF;Disponibilidade Verificada Vinculada a Parada Forçada;MWh;;07 Comprometimento;ONS
+DVPF_P;Disponibilidade Verificada Vinculada a Parada Forçada Preliminar;MWh;;17 Receita CCEAR;ONS
+DVPP;Disponibilidade Verificada Vinculada a Parada Programada;MWh;;07 Comprometimento, 17 Receita CCEAR, 18 Energia de Reserva;ONS
+D_RD;Despacho de RD do perfil de agente por Produto;MWh;;25 Resposta da Demanda;ONS
+EAPS;Energia para Atendimento aos Casos de Descasamento, Atraso ou Suspensão de Unidade Geradora;MWh;07 Comprometimento;10 Consolidação, 20 Votos;
+EAPS_CQ_EFE_GFIN;Energia Efetiva Associada ao Contrato para Atendimento aos Casos de Descasamento, Atraso e/ou Suspensão de Unidade Geradora;MWh;05 Contratos;07 Comprometimento, 17 Receita CCEAR;
+ECCEN;Efeito do CCEN;R$;10 Consolidação;;
+ECCGF;Efeito do CCGF;R$;10 Consolidação;;
+ECD;Efeito do CCEAR por Disponibilidade ou CER;R$;10 Consolidação;;
+ECH;Energia Contratada no quinquênio;MW médio;18 Energia de Reserva;;
+ECONT;Quantidade de Energia Vendida em Contratos;MWh;09 Encargos;;
+ECQ;Energia Contratada no Quadriênio;MW médio;18 Energia de Reserva;;
+ECQL;Energia Contratada no Leilão;MW médio;;18 Energia de Reserva;CCEE
+ECS;Energia Contratada de fonte Solar;MW médio;;18 Energia de Reserva;CCEE
+EC_CAR;Energia Considerada para Rateio dos Encargos por Segurança Energética;MWh;09 Encargos;;
+EC_CAR_TOT;Energia Total Considerada para Rateio dos Encargos por Segurança Energética;MWh;09 Encargos;;
+EC_IT;Efeito da Contratação de Itaipu;R$;10 Consolidação;;
+EER_ATR_SUSP;Valor do Encargo da Energia de Reserva pelo Atraso de Suspensão Associado ao Agente Conectado;R$;18 Energia de Reserva;10 Consolidação;
+EER_C;Encargo de Energia de Reserva a ser pago pelos Agentes com Medição de Consumo;R$;18 Energia de Reserva;;
+EFS_AP_N;Exposição Financeira Negativa do Autoprodutor;R$;08 Exposições;;
+EFS_AP_P;Exposição Financeira Positiva do Autoprodutor;R$;08 Exposições;;
+EFS_DE_N;Exposição Financeira Negativa de Direitos Especiais;R$;08 Exposições;;
+EFS_DE_P;Exposição Financeira Positiva de Direitos Especiais;R$;08 Exposições;;
+EFS_IT_N;Exposição Financeira Negativa de Itaipu;R$;08 Exposições;;
+EFS_IT_P;Exposição Financeira Positiva de Itaipu;R$;08 Exposições;;
+EFS_MRE_N;Exposição Financeira Negativa em Função do MRE;R$;08 Exposições;;
+EFS_MRE_P;Exposição Financeira Positiva em Função do MRE;R$;08 Exposições;;
+EFS_PFA_N;Exposição Financeira Negativa do PROINFA;R$;08 Exposições;;
+EFS_PFA_P;Exposição Financeira Positiva do PROINFA;R$;08 Exposições;;
+EF_CCEAR_N;Exposição Financeira Negativa de CCEAR, CCGF e CCEN;R$;08 Exposições;;
+EF_CCEAR_N_REM;Exposição Negativa Remanescente de CCEAR e CCGF;R$;08 Exposições;;
+EF_CCEAR_P;Exposição Financeira Positiva de CCEAR, CCGF e CCEN;R$;08 Exposições;;
+EF_GRAR;Efeito Financeiro da Geração Alocada para o Ambiente Regulado;R$;07 Comprometimento;17 Receita CCEAR;
+EF_GRAR_CER;Efeito Financeiro da Geração Alocada para o Ambiente Regulado no âmbito do CER;R$;07 Comprometimento;18 Energia de Reserva;
+EF_N;Exposição Financeira Negativa do Agente;R$;08 Exposições;;
+EF_N_LF;Exposição Financeira Negativa Liquida Final;R$;08 Exposições;10 Consolidação;
+EF_P;Exposição Financeira Positiva do Agente;R$;08 Exposições;;
+EMCP_PROD;Efeito no Mercado de Curto Prazo do Produto;R$;10 Consolidação;;
+EMDE;Energia Mensal de Direitos Especiais;MWh;;08 Exposições;Agentes
+ENCARGOS;Total de Encargos Consolidado;R$;09 Encargos;10 Consolidação;
+ENC_CONEX;Encargo de Conexão de responsabilidade da concessionária;R$;;23 Cotas;ANEEL
+ENC_CONST_OFF;Encargo por Restrição de Operação Constrained-Off;R$;09 Encargos;10 Consolidação;
+ENC_CONST_ON;Encargo por Restrição de Operação Constrained-On;R$;09 Encargos;;
+ENC_DH_ELE;Encargo de Deslocamento Elétrico;R$;09 Encargos;;
+ENC_DH_ENER;Encargo de Deslocamento Energético de uma Usina Hidrelétrica;R$;09 Encargos;;
+ENC_DH_INFLEX;Encargo de Deslocamento Hidráulico de Inflexibilidade;R$;09 Encargos;;
+ENC_DH_INFLEX_REPASSE;Encargo de Deslocamento Hidráulico de Inflexibilidade de Repasse;R$;09 Encargos;;
+ENC_IMP;Encargo de Importação de energia;R$;09 Encargos;;
+ENC_INA;Encargo referente a indenização dos investimentos não amortizados e não depreciados;R$;;23 Cotas;ANEEL
+ENC_O;Demais encargos vigentes associados ao repasse dos Contratos de Cotas de Garantia Física;R$;;23 Cotas;ANEEL
+ENC_OSA;Encargo por Outros Serviços Ancilares;R$;09 Encargos;;
+ENC_RESPOP;Encargo para Atendimento ao Despacho Complementar para Manutenção da Reserva de Potência Operativa;R$;09 Encargos;;
+ENC_REST_UNIT;Encargo por Restrição de Operação Unit Commitment;R$;09 Encargos;;
+ENC_SEG_ENER;Encargo por Razão de Segurança Energética;R$;09 Encargos;;
+ENC_SR;Encargo por Suporte de Reativos;R$;09 Encargos;;
+ENC_UDT;Encargo de uso do sistema de Distribuição ou Transmissão associado ao repasse dos Contratos de Cotas de Garantia;R$;;23 Cotas;ANEEL
+ENER_PASS_IF_PROD;Energia Passível de Isenção de Indisponibilidade Forçada do Produto;MWh;07 Comprometimento;17 Receita CCEAR;
+ENFA_DT;Energia não fornecida Anual por conta do atraso;MWh;;22 Penalidade Reserva;ANEEL
+ENF_CARV;Energia Não Fornecida em decorrência da Falta de Carvão;MWh;;18 Energia de Reserva;
+ENF_DTF_ANEEL;Total de Energia não fornecida decorrente do atraso da entrada em operação comercial das instalações de transmissão/distribuição;MWh;;17 Receita CCEAR;ANEEL
+ENF_DTQ_ANEEL;Total de Energia não fornecida decorrente do atraso da entrada em operação comercial das instalações de transmissão/distribuição;MWh;;17 Receita CCEAR;ANEEL
+ENF_DT_ANEEL;Energia não fornecida por conta do atraso da entrada em operação comercial das instalações de transmissão/distribuição;MWh;;18 Energia de Reserva;ANEEL
+ENF_IR;Energia Não Fornecida Isentada de Ressarcimento Aprovada pela Aneel;MWh;;23 Cotas;ANEEL
+ENG_ANUAL;Energia Não Gerada Anual para Atendimento ao Produto;MWh;17 Receita CCEAR;;
+ENG_FC;Energia não Gerada pela Falta de Combustível;MWh;;13 Penalidades;ONS
+ENRG_MCSD_XP;Ajuste em Energia decorrente do MCSD Ex-post;MWh;19 MCSD;13 Penalidades;
+ERCAP_C;Encargo de Reserva de Capacidade a ser pago pelos agentes que possuem consumo líquido apurado;R$;27 Reserva de Capacidade;;
+ERRH;Efeito do Repasse do Risco Hidrológico do ACR;R$;10 Consolidação;;
+ESR;Energia de Suporte de Reativos;MVArh;02 Medição Contábil;09 Encargos;
+ESTM_PFER;Estimativa de Pagamentos Futuros de Energia de Reserva;R$;18 Energia de Reserva;10 Consolidação;
+EXCD_CONER;Excedente de Saldo na CONER;R$;18 Energia de Reserva;10 Consolidação;
+EXCD_FIN_IMP;Excedente Financeiro de Importação de energia;R$;09 Encargos;;
+EXCD_FIN_IMP_M;Excedente Financeiro de Importação de energia total;R$;09 Encargos;;
+EXCED_S_MRE;Excedente do MRE por Submercado;MWh;04 MRE;;
+EXCF;Excedente Financeiro;R$;08 Exposições;;
+EXC_GC_TOT;Excedente de Garantia de Fiel Cumprimento Total;R$;26 MVE;;
+EXP_INV;Exposição Involuntária;MW médio;;13 Penalidades, 19 MCSD;ANEEL
+E_DESC;Efeito dos Custos devido ao descolamento entre PLD e CMO;R$;10 Consolidação;;
+E_IMP;Efeito de Importação de energia;R$;09 Encargos;;
+E_PERDAS_SMI;Energia de Perda Apurada pelo SMI;MW médio;;02 Medição Contábil;Agentes
+E_RP;Quantidade de Energia para o rateio proporcional dos votos e parcela adicional da contribuição do agente;n.a.;20 Votos;;
+F;Fator de Risco Hidrológico;n.a.;;09 Encargos, 24 Risco Hidrológico;ANEEL
+FCONV;Fator de Conversão de Combustível;n.a.;;16 Reajuste CCEAR, 18 Energia de Reserva;ANEEL
+FC_FG;Fator de Composição do Fundo de Garantia;n.a.;;18 Energia de Reserva;CCEE
+FC_FG_RCAP;Fator de Composição do Fundo de Garantia da Contratação de Reserva de Capacidade;n.a.;;27 Reserva de Capacidade;CCEE
+FC_MRE;Fator de Contribuição ao MRE;n.a.;02 Medição Contábil;03 Garantia Física;
+FCmax;Fator de Capacidade;n.a.;;03 Garantia Física, 05 Contratos, 07 Comprometimento, 17 Receita CCEAR, 18 Energia de Reserva;CCEE
+FGAR;Fundo de Garantia para Operacionalização da Contratação da Energia de Reserva;R$;18 Energia de Reserva;;
+FGAR_RCAP;Fundo de Garantia para Operacionalização da Contratação de Reserva de Capacidade;R$;27 Reserva de Capacidade;;
+FLUXO_MRE;Fluxo de Energia no MRE;MWh;04 MRE;05 Contratos, 09 Encargos, 21 AGP;
+FLUXO_MRE_S;Fluxo de Energia no MRE no Submercado;MWh;04 MRE;07 Comprometimento;
+FNC_PROD;Fator de Normalização do Comprometimento da Usina;n.a.;;15 Desconto TUSD/TUST;
+FPC;Fator de Proporção do Consumo Atendido por CCEAR, CCGF e CCEN;n.a.;08 Exposições;19 MCSD, 26 MVE;
+FPUCP_CONTRIB;Fator de Participação das Usinas com Concessões Prorrogadas/Licitadas na parcela adicional da Contribuição associativa;n.a.;20 Votos;;
+FP_E_RP;Fator de Participação de Energia para o Rateio Proporcional;n.a.;20 Votos;11 Liquidação;
+F_AEF;Fator de Alívio das Exposições Financeiras;n.a.;08 Exposições;;
+F_AJUSTE;Fator de ajuste das projeções de preço dos combustíveis considerando a aversão aos riscos de volatilidade e de correlação;R$/unidade do combustível;;16 Reajuste CCEAR;CCEE
+F_AJU_C;Fator de Ajuste do Comprometimento da Parcela de Usina com o Ambiente Regulado e Energia de Reserva;n.a.;05 Contratos;17 Receita CCEAR;
+F_ATS_ARB;Fator de Atraso Ajustado por Redução Bilateral comprometido com o Produto;n.a.;17 Receita CCEAR;;
+F_ATS_PROD;Fator de Atraso comprometido com o Produto;n.a.;17 Receita CCEAR;;
+F_A_PRD;Sinalizador de atendimento do perfil de agente ao Produto de RD;n.a.;25 Resposta da Demanda;;
+F_CAFT_AP;Fator de divisão do CAFT por Agente Associado à parcela de usina;n.a.;;23 Cotas;CCEE
+F_CCEN;Fator de Rateio de Contratos de Cotas de Energia Nuclear;n.a.;;07 Comprometimento, 10 Consolidação, 23 Cotas;ANEEL
+F_CCGF;Fator de Rateio de Cotas de Garantia Física;n.a.;;05 Contratos, 07 Comprometimento, 10 Consolidação, 23 Cotas;ANEEL
+F_COMERCIAL;Fator de Operação Comercial;n.a.;02 Medição Contábil;03 Garantia Física, 07 Comprometimento, 09 Encargos, 10 Consolidação, 13 Penalidades, 15 Desconto TUSD/TUST, 17 Receita CCEAR, 18 Energia de Reserva, 24 Risco Hidrológico, 26 MVE;
+F_COMERCIAL_ARB;Fator de Energia Comercial Ajustado por Reduções Bilaterais;n.a.;07 Comprometimento;17 Receita CCEAR;
+F_COM_GF_AJU;Fator de Operação Comercial Ajustado associado a Garantia Física;n.a.;03 Garantia Física;;
+F_COM_RCAP;Fator de Operação Comercial da usina comprometida com LRCAP;n.a.;27 Reserva de Capacidade;;
+F_CPROD;Fator de Comprometimento com o Produto;n.a.;07 Comprometimento;10 Consolidação, 20 Votos;
+F_DECL_OF;Fator Declarado de Oferta de Redução Contratual proveniente do Mecanismo de Redução Centralizado;n.a.;;19 MCSD;Agentes
+F_DESC_PROD;Fator de Descasamento do Produto;n.a.;17 Receita CCEAR;;
+F_DH;Fator de Deslocamento Hidráulico;n.a.;;09 Encargos;ONS
+F_DIF_SF_TPAP;Sobra Financeira referente ao Total de Penalidades Aplicadas para Alívio do ESS;n.a.;12 Recontabilização;10 Consolidação;
+F_DISP;Fator de Disponibilidade;n.a.;02 Medição Contábil;03 Garantia Física, 13 Penalidades, 15 Desconto TUSD/TUST, 18 Energia de Reserva, 24 Risco Hidrológico, 26 MVE;
+F_EER;Fator de participação no pagamento de Encargos de Energia de Reserva;n.a.;18 Energia de Reserva;10 Consolidação;
+F_GEST_CONER;Fator de Gestão da CONER;n.a.;;10 Consolidação;CCEE
+F_HORAS;Quantidade de Horas do Ano;hora;19 MCSD;;
+F_HORAS_OPCOM;Fator de Proporção de Horas de Vigência;n.a.;03 Garantia Física;;
+F_INAD_TOT;Fator de Inadimplência Total;n.a.;26 MVE;;
+F_INDISP_ONS;Fator de geração Indisponível em função da transmissão informado pelo ONS;n.a.;;09 Encargos;ONS
+F_IND_P;Fator de Indicação de Indisponibilidade Programada;n.a.;17 Receita CCEAR;07 Comprometimento;
+F_IND_P_LRC;Fator de Indicação de Indisponibilidade Programada;n.a.;07 Comprometimento;18 Energia de Reserva;
+F_INFC;Fator de Determinação da Energia Inflexível da usina;n.a.;07 Comprometimento;;
+F_INFLEX;Fator de rateio da Inflexibilidade;n.a.;07 Comprometimento;17 Receita CCEAR;
+F_MODVC;Fator de Modulação pela Carga;n.a.;05 Contratos;07 Comprometimento;
+F_MODVG;Fator de Modulação pela Geração;n.a.;05 Contratos;;
+F_MRE;Fator de Modulação do MRE;n.a.;03 Garantia Física;05 Contratos;
+F_MRES_CT;Fator de referência para multa por resolução contratual;n.a.;;26 MVE;ANEEL
+F_MRE_P;Fator Ponderado de Modulação do MRE;n.a.;03 Garantia Física;05 Contratos, 24 Risco Hidrológico;
+F_NDH;Fator de Não Deslocamento Hidráulico;n.a.;;09 Encargos;ONS
+F_OPS_ANT;Fator de Operação Comercial Desconsiderando Suspensão da Usina;n.a.;03 Garantia Física;;
+F_PATS;Fator de Potência em Atraso;n.a.;17 Receita CCEAR;;
+F_PCA;Fator de Percentual de Contratação Anual;n.a.;;05 Contratos;ANEEL
+F_PDESC;Fator de Potência Descasada;n.a.;17 Receita CCEAR;;
+F_PDI;Fator de Abatimento das Perdas Internas;n.a.;02 Medição Contábil, 07 Comprometimento;03 Garantia Física, 05 Contratos, 09 Encargos, 10 Consolidação, 17 Receita CCEAR, 18 Energia de Reserva;
+F_PDI_GF;Fator de Ajuste da Garantia Física em Função da Média das Perdas Internas;n.a.;02 Medição Contábil;03 Garantia Física, 05 Contratos, 07 Comprometimento, 09 Encargos, 13 Penalidades, 15 Desconto TUSD/TUST, 18 Energia de Reserva, 24 Risco Hidrológico, 26 MVE;
+F_PDI_GF_ANT;Fator de Ajuste da Garantia Física Anterior em função da Média das Perdas Internas;n.a.;;02 Medição Contábil;CCEE
+F_PEN_LESP;Sinalizador de Ultrapassagem do Limite de Potência Injetada para Penalização do Lastro Especial;n.a.;02 Medição Contábil;13 Penalidades, 21 AGP, 26 MVE;
+F_PEN_TUSD;Sinalizador de Ultrapassagem do Limite de Potência Injetada para Penalização do Desconto Aplicável à TUSD/TUST;n.a.;02 Medição Contábil;15 Desconto TUSD/TUST, 17 Receita CCEAR, 21 AGP;
+F_PFOC;Fator de Potência Fora de Operação Comercial;n.a.;17 Receita CCEAR;07 Comprometimento;
+F_POT_E;Fator de Comprometimento da Potência da Usina;n.a.;05 Contratos;17 Receita CCEAR;
+F_POT_REF;Fator de Potência de Referência;n.a.;;05 Contratos;ANEEL
+F_PRC_GF;Fator de Ajuste da Garantia Física em Função das Perdas da Rede Compartilhada;n.a.;02 Medição Contábil;03 Garantia Física, 13 Penalidades, 15 Desconto TUSD/TUST, 26 MVE;
+F_RBCONT;Fator de Redução Permanente Bilateral ou Centralizada de Contratos;n.a.;;07 Comprometimento, 17 Receita CCEAR;CCEE
+F_RC;Fator de Rateio de Contratos;n.a.;16 Reajuste CCEAR;07 Comprometimento, 10 Consolidação, 17 Receita CCEAR, 19 MCSD;
+F_RCONT_EN;Fator de Redução de Contratos no MCSD de Energia Nova;n.a.;;15 Desconto TUSD/TUST;CCEE
+F_RED_PRTM_PROD;Fator de Redução do Percentual de Comprometimento com o Leilão de Disponibilidade;;19 MCSD;;
+F_RED_PRTM_PROD_4;Fator de Redução do Percentual de Comprometimento com o Leilão de Disponibilidade;n.a.;19 MCSD;;
+F_REF_INJ_EAT_ONS;Fator de Referência de Injeção de Energia Ativa definido pelo ONS;n.a.;;02 Medição Contábil;ONS
+F_REF_INJ_ER_ONS;Fator de Referência de Injeção de Energia Reativa definido pelo ONS;n.a.;;02 Medição Contábil;ONS
+F_REF_SAZ_MRE;Fator de Referência de Sazonalização do MRE;n.a.;03 Garantia Física;;
+F_REM_GEST_CONCAP;Fator a ser aplicado na receita estimada para fins de Remuneração da CCEE pela gestão do Encargo Reserva de Capacidade e da CONCAP;n.a.;;27 Reserva de Capacidade;CCEE
+F_RFIX;Fator da Receita Fixa que valora as Penalidades de Energia de Reserva;n.a.;;22 Penalidade Reserva;CCEE
+F_RVRRH;Fator de Rateio do Valor Total de Repasse do Risco Hidrológico do ACR;n.a.;09 Encargos;;
+F_SUSOP_PROD;Fator de Suspensão comprometido com o Produto;n.a.;17 Receita CCEAR;;
+F_SUSPENSA;Fator de Suspensão da Usina;n.a.;02 Medição Contábil, 17 Receita CCEAR;03 Garantia Física, 18 Energia de Reserva, 23 Cotas;
+F_TESTE;Fator de Teste;n.a.;02 Medição Contábil;;
+F_TOT_CEN_DISP;Fator do Total de Cessão de Energia Nova originada de CCEAR por Disponibilidade;n.a.;19 MCSD;05 Contratos;
+F_TOT_CEN_QUANT;Fator do Total de Cessão de Energia Nova originada de CCEAR por Quantidade;n.a.;19 MCSD;05 Contratos;
+F_TRC_FAT;Percentual de proporção entre mercado faturado e contabilizado;n.a.;;02 Medição Contábil, 05 Contratos;ANEEL
+F_UNIT_C;Fator de Determinação da Energia gerada por Unit Commitment;;09 Encargos;;
+G;Geração Final da Usina;MWh;02 Medição Contábil;03 Garantia Física, 04 MRE, 05 Contratos, 07 Comprometimento, 08 Exposições, 09 Encargos, 10 Consolidação, 15 Desconto TUSD/TUST, 17 Receita CCEAR, 18 Energia de Reserva, 21 AGP, 23 Cotas, 24 Risco Hidrológico;
+GAG_AD;Parcela associada ao custo da gestão dos ativos de geração, decorrente de Ampliações executadas, que abrangem os custos regulatórios de operação, manutenção, administração, remuneração e amortização;R$;;23 Cotas;ANEEL
+GAG_L;Parcela associada ao custo da gestão dos ativos de geração, referente ao valor ofertado pelo vencedor da licitação;R$;;23 Cotas;ANEEL
+GAS_PPT;Preço de Referência do Gás Natural;R$/MMBTU;;16 Reajuste CCEAR;ANEEL
+GCA_TOT;Garantia de Fiel Cumprimento Acionada Total;R$;26 MVE;;
+GCR_TOT;Garantia de Fiel Cumprimento a Receber Total;R$;26 MVE;;
+GEST;Geração Estimada da Usina;MWh;;17 Receita CCEAR;ONS
+GEST_GFOM;Geração Estimada Referente a Geração Fora da Ordem Mérito;MWh;;17 Receita CCEAR;CCEE
+GEST_RESPOP;Geração Estimada Referente a Reserva Operativa;MWh;;17 Receita CCEAR;CCEE
+GEST_SUB;Geração Estimada Referente a Geração Substituta;MWh;;17 Receita CCEAR;CCEE
+GF;Garantia Física;MW médio;;02 Medição Contábil, 03 Garantia Física, 05 Contratos, 07 Comprometimento, 09 Encargos, 13 Penalidades, 15 Desconto TUSD/TUST, 17 Receita CCEAR, 18 Energia de Reserva, 23 Cotas, 24 Risco Hidrológico, 26 MVE;MME-EPE
+GFANT;Garantia Física Anterior a alteração de Garantia Física;MW médio;;02 Medição Contábil, 03 Garantia Física;CCEE
+GFIN_CCEAR;Garantia Financeira associada ao CCEAR;R$;17 Receita CCEAR;05 Contratos;
+GFIN_CCEAR_COMP;Garantia Financeira associada ao CCEAR a ser Complementada;R$;17 Receita CCEAR;;
+GFIN_CCEAR_DEV;Garantia Financeira associada ao CCEAR a ser Devolvida;R$;17 Receita CCEAR;;
+GFIN_CCEAR_LEILAO;Garantia Financeira associada ao CCEAR;R$;17 Receita CCEAR;;
+GFIN_CCEAR_RECOMP;Garantia Financeira a ser Recomposta associada ao CCEAR;R$;17 Receita CCEAR;;
+GFIS;Garantia Física Apurada;MWh;03 Garantia Física;07 Comprometimento, 13 Penalidades, 17 Receita CCEAR, 21 AGP, 22 Penalidade Reserva;
+GFIS_1;Garantia Física Modulada;MWh;03 Garantia Física;;
+GFIS_2;Garantia Física Modulada Ajustada;MWh;03 Garantia Física;04 MRE, 10 Consolidação;
+GFIS_2_RRH;Garantia Física de Repasse do Risco Hidrológico Modulada e Ajustada;MWh;24 Risco Hidrológico;09 Encargos;
+GFIS_3;Garantia Física Modulada Ajustada para o MRE;MWh;04 MRE;08 Exposições;
+GFIS_3_RRH;Garantia Física Modulada e Ajustada de Repasse do Risco Hidrológico;MWh;24 Risco Hidrológico;;
+GFIS_ACL;Quantidade de Garantia Física não Comprometida com Contratos por Disponibilidade ou Contratos de Energia de Reserva;MWh;07 Comprometimento;;
+GFIS_ACL_M;Quantidade de Garantia Física Mensal não Comprometida com Contratos por Disponibilidade ou Contratos de Energia de Reserva;MW médio;07 Comprometimento;18 Energia de Reserva;
+GFIS_DT;Garantia Física para Fins de Desconto TUSD/TUST;MWh;15 Desconto TUSD/TUST;17 Receita CCEAR;
+GFIS_MOT;Garantia Física de Motorização;MWh/h;;02 Medição Contábil, 03 Garantia Física, 17 Receita CCEAR, 26 MVE;MME-EPE
+GFIS_RB;Garantia Física Modulada Ajustada em Função das Perdas da Rede Básica;MWh;03 Garantia Física;08 Exposições;
+GFIS_RRH;Garantia Física de Repasse do Risco Hidrológico;MWh;24 Risco Hidrológico;;
+GFOM;Geração Fora da Ordem de Mérito;MWh;;09 Encargos;ONS
+GFPOS;Garantia Física Posterior a alteração de Garantia Física;MW médio;;03 Garantia Física;CCEE
+GFT;Geração Final de Teste da Usina;MWh;02 Medição Contábil;05 Contratos, 07 Comprometimento, 09 Encargos, 13 Penalidades, 21 AGP;
+GFT_APTA;Geração Final de Teste de Unidades Geradoras Atestadas Como Aptas a entrar em Operação Comercial pela Aneel;MWh;07 Comprometimento;18 Energia de Reserva;
+GF_ANT;Quantidade de Energia Declarada de Antecipação para o CER;MW médio;;07 Comprometimento;Agentes
+GF_LEILAO_CER;Garantia Física Contratada estabelecida no CER;MW médio;;07 Comprometimento;CCEE
+GF_MRE;Garantia Física de Sazonalização do MRE;MWh;02 Medição Contábil;03 Garantia Física, 24 Risco Hidrológico;
+GF_PROD;Garantia Física Comprometida com Produto Negociado em Contratos por Disponibilidade ou Contrato de Energia de Reserva por Quantidade;MW médio;07 Comprometimento;13 Penalidades, 17 Receita CCEAR, 18 Energia de Reserva, 22 Penalidade Reserva;
+GF_RLC_EXCD;Realocação Excedente de Garantia Física;MWh;07 Comprometimento;;
+GF_SAZ;Garantia Física sazonalizada para fins do MRE;MWh;;03 Garantia Física;Agentes
+GF_SAZ_LAS;Quantidade de Garantia Física Sazonalizada para fins de Lastro;MWh;;03 Garantia Física;Agentes
+GF_SAZ_MED;Garantia Física Sazonalizada Média para fins do MRE das usinas;MW médio;03 Garantia Física;;
+GINFC_P;Geração Inflexível da Usina;MWh;;17 Receita CCEAR;ONS
+GMED_MRE;Geração Média do MRE;MW médio;03 Garantia Física;;
+GMRE;Geração Total das Usinas Participantes do MRE;MWh;03 Garantia Física;04 MRE, 24 Risco Hidrológico;
+GM_PROD_CCEAR;Geração Mensal para Atendimento ao CCEAR;MWh;07 Comprometimento;17 Receita CCEAR;
+GM_PROD_CER;Geração Mensal para Atendimento ao CER;MWh;07 Comprometimento;18 Energia de Reserva;
+GNNYMEX;Cotação do Fechamento do Contrato Futuro de Gás Natural na Nymex;USD/MMBTU;;16 Reajuste CCEAR;CCEE
+GNNYMEX_REF;Cotação de Gás Natural na Nymex de Referência;USD/MMBTU;;16 Reajuste CCEAR;CCEE
+GNSIN_P;Geração por Necessidade do SIN Preliminar;MWh;;17 Receita CCEAR;ONS
+GPAS_ALOC;Geração Passível de Alocação;MWh;21 AGP;;
+GPAS_ALOCV_JC;Geração Passível de Alocação de Usinas Contabilizadas Juntamente à Carga para o Agente Varejista;MWh;21 AGP;;
+GPAS_ALOCV_SC;Geração Passível de Alocação de Usinas Contabilizadas Separadamente à Carga para o Agente Varejista;MWh;21 AGP;;
+GPAS_ALOC_JC;Geração Passível de Alocação de Usinas Contabilizadas Junto à Carga;MWh;21 AGP;;
+GPAS_ALOC_SC;Geração Passível de Alocação de Usinas Contabilizadas Separadamente da Carga;MWh;21 AGP;;
+GPAS_ALOC_V;Geração Passível de Alocação para representados por Varejistas;MWh;21 AGP;;
+GRAR_CLA;Geração Realocada para Ambiente Regulado com Lastro Associado;MWh;07 Comprometimento;;
+GSUB_ONS;Geração Substituta Efetiva;MWh;;09 Encargos;ONS
+G_CCEN;Geração destinada aos Contratos de Cotas de Energia Nuclear;MWh;07 Comprometimento;08 Exposições, 10 Consolidação, 20 Votos;
+G_CCGF;Geração destinada ao Contrato de Cota de Garantia Física;MWh;07 Comprometimento;08 Exposições, 10 Consolidação, 20 Votos;
+G_CCGF_TOT;Geração Total Disponível para Atendimento ao Contrato de Cota de Garantia Física;MWh;07 Comprometimento;10 Consolidação;
+G_CONST_ON;Geração para atendimento a uma Restrição de Operação Constrained-On;MWh;09 Encargos;;
+G_CTR;Geração Destinada para Atendimento ao Contrato;MWh;07 Comprometimento;08 Exposições, 10 Consolidação, 19 MCSD;
+G_DISP;Geração Disponível para Atendimento dos Contratos por Disponibilidade;MWh;07 Comprometimento;17 Receita CCEAR;
+G_DISP_ACL;Geração Disponível Livre para Atendimento aos Contratos por Disponibilidade ou Contratos de Energia de Reserva por Quantidade;MWh;07 Comprometimento;18 Energia de Reserva;
+G_DISP_REG_CER;Geração Disponível para realocação no ACR;MWh;07 Comprometimento;18 Energia de Reserva;
+G_DNA;Geração Despachada por Necessidade do Agente;MWh;07 Comprometimento;;
+G_DOMP;Geração Final na Ordem de Mérito;MWh;07 Comprometimento;09 Encargos, 10 Consolidação, 17 Receita CCEAR, 18 Energia de Reserva;
+G_FRUS_PERDAS;Geração Frustrada com as Perdas da rede básica aplicadas;MWh;09 Encargos;;
+G_GSUB;Geração Final Fora da Ordem de Mérito;MWh;07 Comprometimento;;
+G_INF;Geração Inflexível da Usina;MWh;07 Comprometimento;;
+G_INFLEX;Geração Inflexível;MWh;07 Comprometimento;10 Consolidação, 16 Reajuste CCEAR, 17 Receita CCEAR, 18 Energia de Reserva;
+G_INFLEX_CTR;Geração Inflexível Destinada ao Contrato;MWh;07 Comprometimento;;
+G_INFLEX_DOMP;Geração Inflexível na Ordem de Mérito;MWh;07 Comprometimento;17 Receita CCEAR;
+G_INFLEX_NDOMP;Geração Inflexível Fora da Ordem de Mérito;MWh;07 Comprometimento;17 Receita CCEAR;
+G_INFLEX_TOT;Geração Inflexível Contratual Total;MWh;07 Comprometimento;17 Receita CCEAR;
+G_INF_ACL_DOMP;Geração Inflexível do ambiente livre na ordem de mérito;MWh;07 Comprometimento;10 Consolidação;
+G_INF_ACL_DOMP_AJU;Geração Inflexível Ajustada do Ambiente Livre na Ordem de Mérito;MWh;07 Comprometimento;10 Consolidação;
+G_INF_DISP;Geração Inflexível Disponível;MWh;07 Comprometimento;;
+G_INF_DOMP;Geração Inflexível Final na Ordem de Mérito;MWh;07 Comprometimento;;
+G_INF_NDOMP;Geração Inflexível Final Fora da Ordem de Mérito;MWh;07 Comprometimento;18 Energia de Reserva;
+G_ONS_CONST_ON;Geração Verificada pelo Operador do Sistema por Constrained On da Indisponibilidade;MWh;;07 Comprometimento, 09 Encargos, 18 Energia de Reserva;ONS
+G_ONS_RESPOP;Geração Verificada pelo Operador do Sistema para Atendimento ao Despacho para Manutenção da Reserva de Potência Operativa;MWh;;07 Comprometimento;ONS
+G_ONS_SEG;Geração Verificada na Ordem de Mérito pelo Operador do Sistema;MWh;;07 Comprometimento, 09 Encargos, 18 Energia de Reserva;ONS
+G_ONS_SUB;Geração informada pelo Operador do Sistema por Razões de Substituição de Geração;MWh;;09 Encargos;ONS
+G_PROD;Geração Destinada para Atendimento ao Produto;MWh;07 Comprometimento;10 Consolidação, 18 Energia de Reserva, 20 Votos, 21 AGP;
+G_PROD_DOMP;Geração Destinada para Atendimento ao Produto na Ordem de Mérito;MWh;07 Comprometimento;10 Consolidação, 17 Receita CCEAR;
+G_PROD_LIQ;Geração Destinada para Atendimento ao Produto, descontada a inflexibilidade;MWh;10 Consolidação;19 MCSD;
+G_PROD_MOD;Geração Modulada Destinada para Atendimento ao Produto;MWh;10 Consolidação;18 Energia de Reserva;
+G_REC_ESS;Geração Reconhecida para ESS;MWh;09 Encargos;17 Receita CCEAR, 18 Energia de Reserva;
+G_REF;Geração de Referência;MWh;;09 Encargos;ONS
+G_REF_CONJ_ONS;Geração de Referência encaminhada pelo ONS;MWh;;09 Encargos;ONS
+G_RESPOP;Geração Realizada para Atendimento ao Despacho para Manutenção da Reserva de Potência Operativa;MWh;07 Comprometimento;09 Encargos;
+G_SE;Geração por Segurança Energética;MWh;09 Encargos;;
+G_SEG_ENER_ATIV;Geração Para Abatimento de Carga de Referência;MWh;05 Contratos;02 Medição Contábil, 18 Energia de Reserva;
+G_SUB_ONS;Geração Substituta Efetiva;MWh;;07 Comprometimento;ONS
+G_TERM_DH;Geração Termelétrica Associada ao Deslocamento Hidráulico;MWh;;09 Encargos;ONS
+G_TOT_CCEAR;Total de Geração Destinada para Atendimento ao CCEAR;MWh;07 Comprometimento;17 Receita CCEAR;
+G_TOT_PROD;Total de Geração Destinada para Atendimento ao Produto;MWh;07 Comprometimento;;
+G_UNIT;Geração por Unit Commitment;MWh;;09 Encargos;ONS
+G_VOP;Geração Verificada pelo Operador do Sistema;MWh;;07 Comprometimento, 09 Encargos;ONS
+G_VOP_DOMP;Geração Verificada na Ordem de Mérito pelo Operador do Sistema;MWh;;07 Comprometimento, 18 Energia de Reserva;ONS
+HMCSD_EN;Número de Horas da Vigência das Cessões;hora;;19 MCSD;CCEE
+HORAS_GF;Quantidade de horas a partir do aumento ou redução da Garantia Física;hora;;02 Medição Contábil;CCEE
+HORAS_GFANT;Quantidade de horas anterior ao aumento ou redução da Garantia Física;hora;;02 Medição Contábil;CCEE
+HORAS_VIG;Quantidade de horas da vigência de operação comercial da unidade geradora;hora;;03 Garantia Física;CCEE
+ICB;Índice de Custo Benefício a partir de 2007;R$/MWh;;16 Reajuste CCEAR;ANEEL
+ICB_A;Índice de Custo Benefício atualizado;R$/MWh;16 Reajuste CCEAR;10 Consolidação, 17 Receita CCEAR, 19 MCSD;
+ICB_AP;Índice de Custo Benefício atualizado e ponderado;R$/MWh;16 Reajuste CCEAR;;
+ICMS;Imposto sobre Circulação de Mercadorias e Serviços (ICMS);n.a.;;18 Energia de Reserva;
+ID;Índice de Disponibilidade Verificado;n.a.;02 Medição Contábil;03 Garantia Física;
+ID_REF;Índice de Referência de Disponibilidade;n.a.;02 Medição Contábil;05 Contratos, 17 Receita CCEAR;
+IGPM;Índice Geral de Preços do Mercado (IGP-M);n.a.;;18 Energia de Reserva;
+ILE_ESP;Insuficiência de Lastro de Energia Especial;MWh;13 Penalidades;;
+ILE_NESP;Insuficiência de Lastro de Energia Não Especial;MWh;13 Penalidades;;
+IMP_CONV;Importação Líquida de Conversora;MWh;;09 Encargos;ONS
+INC;Custo Declarado da Parcela de Usina Não Hidráulica;R$/MWh;;09 Encargos, 10 Consolidação, 17 Receita CCEAR;ONS
+IND_H;Valor Horário da Indisponibilidade por Falta de Combustível;0 a 1;;13 Penalidades;ONS
+IND_P_AG;Indisponibilidade Programada informada pelo Agente;MWh;;07 Comprometimento, 17 Receita CCEAR, 18 Energia de Reserva;ONS
+INFC;Geração Inflexível da Usina;MWh;;07 Comprometimento;ONS
+INFC_NDOMP;Geração Inflexível Fora da Ordem de Mérito;MWh;07 Comprometimento;;
+INFLEX;Declaração de Inflexibilidade;MW médio;;16 Reajuste CCEAR, 17 Receita CCEAR;ANEEL, CCEE
+INFLEX_A;Inflexibilidade Anual da Usina;MWh;;07 Comprometimento, 17 Receita CCEAR;CCEE
+INFLEX_CER;Inflexibilidade comprometida com CER;MW médio;;18 Energia de Reserva;CCEE
+INFLEX_CTR_A;Inflexibilidade Contratual Anual;MWh;07 Comprometimento;17 Receita CCEAR;
+INFLEX_DH;Inflexibilidade Termelétrica de Deslocamento Hidráulico;MWh;;09 Encargos;ONS
+INFLEX_M;Inflexibilidade Sazonalizada;MWh;;17 Receita CCEAR, 18 Energia de Reserva;ONS
+INFLEX_MOD;Inflexibilidade Contratual Modulada;MWh;07 Comprometimento;;
+INFLEX_MOD_ONS;Inflexibilidade Contratual Modulada declarada ao ONS;MWh;;07 Comprometimento, 18 Energia de Reserva;ONS
+INFLEX_MOD_ONS_AJU;Inflexibilidade Contratual Modulada Declarada ao ONS Ajustada;MWh;07 Comprometimento;18 Energia de Reserva;
+INFLEX_MOD_P;Inflexibilidade Contratual Modulada Preliminar;MWh;07 Comprometimento;17 Receita CCEAR;
+INFLEX_MOD_PE;Inflexibilidade Modulada Preliminar;MWh;17 Receita CCEAR;07 Comprometimento;
+INFLEX_MOD_PRE;Ajuste para atendimento do contrato de Despacho Parcial Preliminar;MWh;17 Receita CCEAR;;
+INFLEX_M_EPE;Inflexibilidade Sazonalizada proveniente da Empresa de Pesquisa Energética;MW médio;;16 Reajuste CCEAR, 18 Energia de Reserva;MME-EPE
+INFLEX_M_EPE_PROD;Inflexibilidade Sazonalizada proveniente da Empresa de Pesquisa Energética destinada ao Produto;MWh;16 Reajuste CCEAR;17 Receita CCEAR;
+INFLEX_M_PROD;Inflexibilidade Sazonalizada destinada ao Produto;MWh;17 Receita CCEAR;07 Comprometimento;ONS
+INFLEX_ORI;Inflexibilidade Original do Leilão;MW médio;;16 Reajuste CCEAR;CCEE
+INFLEX_P;Inflexibilidade Contratual Modulada Preliminar;MWh;07 Comprometimento;17 Receita CCEAR;
+INFLEX_PROD;Inflexibilidade do Produto;MW médio;;16 Reajuste CCEAR;ANEEL, CCEE
+INFLEX_PROD_CER;Inflexibilidade do Produto;MW médio;;18 Energia de Reserva;ANEEL, CCEE
+INF_TESTE;Fator de Teste Informado pelo Agente;n.a.;;02 Medição Contábil;CCEE
+JKM;Cotação Média do Japan/KoreaMarker - JKM;US$/MMBTU;;16 Reajuste CCEAR;CCEE
+JKM_REF;Cotação do Japan/KoreaMarker - JKM de Referência;US$/MMBTU;;16 Reajuste CCEAR;CCEE
+LB_C;Linha Base de Referência horária para a RD;MWh;25 Resposta da Demanda;;
+LB_C_VAR;Linha Base de Referência horária para a RD de cargas no modelo simplificado do varejo;MWh;25 Resposta da Demanda;;
+LB_RD;Linha Base do perfil de agente por produto de RD;MWh;25 Resposta da Demanda;;
+LC;Limite de Crédito Contratado junto a cada Instituição Financeira;R$;;05 Contratos;Instituições financeiras
+LIMR_GEST_CONER;Limite Regulatório pela Gestão do Encargo de Energia de Reserva e da CONER;R$;18 Energia de Reserva;;
+LIM_ENC_PROD;Limite de repasse de encargos por restrição de operação constrained-off Associado ao Produto;MWh;10 Consolidação;17 Receita CCEAR;
+LIM_G_PROD;Limite de Geração Destinada para Atendimento ao Produto;MWh;10 Consolidação;18 Energia de Reserva;
+LIM_INDISP;Limite de Indisponibilidade regulatório;hora;;09 Encargos;CCEE
+LIM_MAX_GF;Limite Máximo de Garantia Física do MRE;n.a.;;03 Garantia Física;ANEEL
+LIM_MAX_SAZ_MRE;Limite Máximo para Sazonalização da GF do MRE;n.a.;03 Garantia Física;;
+LIM_MIN_GF;Limite Mínimo de Garantia Física do MRE;n.a.;;03 Garantia Física;ANEEL
+LIM_MIN_SAZ_MRE;Limite Mínimo para Sazonalização da GF do MRE;n.a.;03 Garantia Física;;
+LIM_MVE;Limite máximo para negociação no MVE;%;;26 MVE;ANEEL
+LIM_MVE_VIG;Limite máximo para negociação no MVE na vigência;%;;26 MVE;ANEEL
+LIM_VOT;Quantidade Limite de Votos por categoria de agentes;n.a.;;20 Votos;ANEEL
+LIQ_AJU_EN;Ajuste na Liquidação do MCSD de Energia Nova;R$;;19 MCSD;CCEE
+LIQ_MCSD_EN_TOT;Resultado Final da Liquidação do MCSD de Energia Nova;R$;19 MCSD;;
+LMAXV;Limite Máximo de Modulação na vigência do contrato;MW;;05 Contratos;Agentes
+LMINV;Limite Mínimo de Modulação na vigência do contrato;MW;;05 Contratos;Agentes
+LOTF;Limite Operacional Total Final do Agente;R$;05 Contratos;13 Penalidades;
+LOTP;Limite Operacional Total Preliminar do Agente;R$;;05 Contratos;Instituições financeiras
+LOT_ATUAL_DNEG_MVE;Número de Lotes Atualizado Disponível para Negociação no MVE;MWh;26 MVE;;
+LOT_INI_DNEG_MVE;Número de Lotes Atualizado Disponível para Negociação no MVE;MWh;26 MVE;;
+M0_C;Medição Integralizada do canal C do ponto de medição;MWh;01 Medição Física;02 Medição Contábil;
+M0_G;Medição Integralizada do canal G do ponto de medição;MWh;01 Medição Física;02 Medição Contábil;
+M1_C;Medição Ajustada do canal C do ponto de medição;MWh;01 Medição Física;;
+M1_G;Medição Ajustada do canal G do ponto de medição;MWh;01 Medição Física;02 Medição Contábil;
+MARGEM_SUP;Margem Superior da Linha Base da carga;MWh;25 Resposta da Demanda;;
+MARGEM_SUP_VAR;Margem Superior da Linha Base de cargas no modelo simplificado do varejo;MWh;25 Resposta da Demanda;;
+MAX_MED_G;Potência Injetada nos Sistemas de Distribuição ou Transmissão;MW;03 Garantia Física;15 Desconto TUSD/TUST;
+MA_PROD;Montante Alocado para o Produto;MWh;07 Comprometimento;17 Receita CCEAR;
+MA_PROD_CER;Montante Alocado para o Produto no âmbito do CER;MWh;07 Comprometimento;18 Energia de Reserva;
+MBU;Medição Bruta da Usina em Operação Comercial;MWh;02 Medição Contábil;;
+MCCEAR_SAZ;Quantidade Mensal do Contrato CCEAR Informada pelo Agente;MWh;;05 Contratos;Agentes
+MCL;Quantidade Mensal do Contrato de Leilão de Ajuste;MWh;;05 Contratos;Agentes
+MCP_GFIN_CCEAR;Garantia Financeira a ser Recomposta associada ao CCEAR;R$;05 Contratos;17 Receita CCEAR;
+MCS;Montante de Energia Adquirida por meio de Cessão;MWh;18 Energia de Reserva;;
+MCSD_XP;Ajuste Decorrente do MCSD Ex-post;R$;19 MCSD;10 Consolidação;
+MCS_A;Montante de Energia Adquirida por meio de Cessão;MWh;18 Energia de Reserva;;
+MCS_H;Montante de Energia Adquirida por meio de Cessão;MWh;18 Energia de Reserva;;
+MC_PCAR;Montante do Histórico de Consumo dos consumidores migrados com parcela de carga;MW médio;;19 MCSD;CCEE
+MC_SIMP;Montante do Histórico de Consumo dos consumidores migrados via modelo simplificado;MW médio;;19 MCSD;CCEE
+MED_AGREG;Consumo Agregado dos Consumidores Livres do Varejo;MWh;;02 Medição Contábil;CCEE
+MED_AGREG_ATR_SUSP;Consumo das Cargas Sinalizadas na Situação de Atraso de Suspensão;MWh;;02 Medição Contábil;CCEE
+MED_C;Medição de Consumo Não Ajustada da carga;MWh;02 Medição Contábil;21 AGP, 25 Resposta da Demanda;
+MED_CG;Medição de Consumo de Geração da Usina Não Ajustada;MWh;02 Medição Contábil;;
+MED_CG_PRB;Medição de Consumo de Geração da Usina Não Ajustada que Participa da Rede Básica;MWh;02 Medição Contábil;;
+MED_C_ACL;Consumo Bruto no Ambiente de Comercialização Livre;MWh;21 AGP;;
+MED_C_PRB;Medição de Consumo Não Ajustada da carga que Participa da Rede Básica;MWh;02 Medição Contábil;;
+MED_C_VAR_RD;Consumo Agregado de cargas no modelo simplificado do varejo para participação em RD;MWh;25 Resposta da Demanda;;
+MED_EER_AGREG;Consumo Agregado dos Consumidores Livres do Varejo para apuração do EER;MWh;;18 Energia de Reserva;CCEE
+MED_G;Medição de Geração Não Ajustada da Usina;MWh;02 Medição Contábil;05 Contratos, 09 Encargos, 15 Desconto TUSD/TUST, 18 Energia de Reserva, 27 Reserva de Capacidade;
+MED_GD;Medição de Geração Desconsiderada Não Ajustada da Usina;MWh;02 Medição Contábil;;
+MED_GMRE;Média Mensal de Geração do MRE;MW médio;03 Garantia Física;;
+MED_GT;Medição de Geração de Teste Não Ajustada da Usina;MWh;02 Medição Contábil;;
+MED_GT_PRB;Medição de Geração de Teste Não Ajustada da Usina que Participa da Rede Básica;MWh;02 Medição Contábil;;
+MED_G_PRB;Medição de Geração Não Ajustada da Usina que Participa da Rede Básica;MWh;02 Medição Contábil;;
+MESES_ATANEM;Quantidade de meses caracterizados como descumprimento contratual referente à medição anemométrica;meses;;17 Receita CCEAR, 18 Energia de Reserva;MME-EPE
+MESES_AT_CCEN;Número de Meses do Ano Tarifário do CCEN;meses;;23 Cotas;CCEE
+MESES_AT_CCGF;Número de Meses do Ano Tarifário do CCGF;meses;;23 Cotas;CCEE
+MESES_C;Meses do Contrato;n.a.;;16 Reajuste CCEAR, 17 Receita CCEAR;CCEE
+MESES_FCER;Quantidade de meses vigente contidos no fCER;meses;;18 Energia de Reserva;CCEE
+MFEM_MVE;Montante Financeiro Efetivamente Pago por Multa Referente à Liquidação do MVE;R$;;08 Exposições;CCEE
+MFEP_DTC;Montante Financeiro Efetivamente Pago por Penalidades Diversas;R$;;08 Exposições;CCEE
+MFEP_FC;Montante Financeiro Efetivamente Pago pela Energia não Gerada por Falta de Combustível;R$;;09 Encargos;CCEE
+MFEP_ILE;Montante Financeiro Efetivamente Pago por Insuficiência de Lastro de Energia;R$;;08 Exposições;CCEE
+MFEP_ILP;Montante Financeiro Efetivamente Pago por Insuficiência de Lastro de Potência;R$;;08 Exposições;CCEE
+MFEP_INAD;Montante Financeiro Efetivamente Pago referente à multa por inadimplência no MCP;R$;;09 Encargos;CCEE
+MFEP_MGFIN;Montante Financeiro Efetivamente Pago pelo Não Aporte das Garantias Financeiras;R$;;09 Encargos;CCEE
+MFEP_PMED;Montante Financeiro Efetivamente Pago referente à Penalidade de Medição;R$;;09 Encargos;CCEE
+MGFIS;Garantia Física;MWh;02 Medição Contábil;03 Garantia Física;
+MGFIS_B;Garantia Física de um Bloco de períodos de comercialização da Usina;MWh;03 Garantia Física;;
+MGFIS_M;Garantia Física Mensal;MWh;03 Garantia Física;05 Contratos, 08 Exposições;
+MMC;Montante Médio Contratado;MW médio;;05 Contratos, 07 Comprometimento, 16 Reajuste CCEAR, 19 MCSD, 26 MVE;CCEE
+MMC_CCEAR;Montante Médio Contratado de Energia no Ambiente Regulado;MW médio;19 MCSD;;
+MONTC_SOB;Montante Máximo de Declaração de Sobras por Migração de Consumidores;MW médio;19 MCSD;;
+MONT_ADQ_PROD_A;Montante de Energia Adquirido no Produto;MW médio;26 MVE;;
+MONT_ATUAL_EE;Montante Atualizado de Energia Especial;MWh;26 MVE;;
+MONT_CE;Montante de Cessão;MWh;18 Energia de Reserva;;
+MONT_CEA;Montante de Cessão;MWh;18 Energia de Reserva;;
+MONT_CEH;Montante de Cessão;MWh;18 Energia de Reserva;;
+MONT_CNTR_ORI;Montante Contratual Original do Leilão;MWh;17 Receita CCEAR;16 Reajuste CCEAR, 19 MCSD;CCEE
+MONT_CVR;Montante de Contratos do Ambiente Regulado de Repasse do Risco Hidrológico;MWh;24 Risco Hidrológico;09 Encargos;
+MONT_IMP_NE;Montante de Importação Não Entregue;MWh;09 Encargos;;
+MONT_IMP_ONS;Montante de Importação definido pelo ONS;MWh;;09 Encargos;ONS
+MONT_IMP_VOP;Montante de Importação Verificado pelo ONS;MWh;;09 Encargos;ONS
+MONT_MAX_DCLA;Montante Máximo de Declaração para o MCSD Mensal;MW médio;19 MCSD;;
+MONT_MAX_DCLA_4;Montante Máximo de Declaração para o MCSD 4%;MW médio;19 MCSD;;
+MONT_MAX_ORI_4;Montante Máximo Original para o MCSD 4%;MW médio;19 MCSD;;
+MONT_MAX_RDUC_4;Montante Máximo passível de Redução para o MCSD 4%;MW médio;19 MCSD;;
+MONT_NEGC_EMPRD;Montante Negociado por Empreendimento;MW médio;;13 Penalidades;CCEE
+MONT_ORI;Montante Original de Energia do Leilão;MWh;;16 Reajuste CCEAR;CCEE
+MONT_PFA;Quantidade Mensal para fins de Rateio das Cotas do PROINFA;MWh;05 Contratos;02 Medição Contábil;
+MONT_PRE_RD;Montante Preliminar da Redução do perfil de agente por Produto de RD;MWh;25 Resposta da Demanda;;
+MONT_R;Montante de Repasse;MWh;;18 Energia de Reserva;Agentes
+MONT_RA;Montante de Repasse;MWh;;18 Energia de Reserva;Agentes
+MONT_RE;Montante de Repasse;MWh;;18 Energia de Reserva;Agentes
+MONT_REF_TEX_MRE;Montante de Referência para Tratamento de Exposição do MRE;MWh;03 Garantia Física;08 Exposições;
+MONT_RRH_ACR;Montante de Repasse do Risco Hidrológico do ACR;MW médio;;24 Risco Hidrológico;ANEEL
+MONT_RRH_ACR_P;Montante de Repasse de Risco Hidrológico do ACR Vinculado ao Prêmio de Risco;MW médio;;24 Risco Hidrológico;ANEEL
+MONT_VEND_PROD_A;Montante de Energia Vendido no Produto;MW médio;26 MVE;;
+MOT_F;Sinalizador de Fase de Motorização da Usina;n.a.;02 Medição Contábil;;
+MRE;Consolidação do Resultado do MRE;MWh;04 MRE;06 Balanço Energético, 20 Votos;
+MRU_C;Informação de Energia Reativa Coletada do canal C do ponto de medição de geração bruta;kVArh;01 Medição Física;02 Medição Contábil;SCDE
+MRU_G;Informação de Energia Reativa Coletada do canal G do ponto de medição de geração bruta;kVArh;01 Medição Física;02 Medição Contábil;SCDE
+MULTA_ANEM_CCEAR;Multa referente ao sistema de medição anemométrica aplicáveis aos CCEARs;R$;17 Receita CCEAR;;
+MULTA_CICLO;Multa referente ao não fechamento de ciclo combinado;R$;17 Receita CCEAR;;
+MULTA_FCOMB;Multa pela Falta de Combustível;R$;13 Penalidades;;
+MUSDT;Montante de Uso dos Sistemas de Transmissão (MUST) ou Distribuição (MUSD) contratado;MW;;02 Medição Contábil, 15 Desconto TUSD/TUST;Agentes
+MV;Montante na Vigência do contrato;MW médio;;05 Contratos, 26 MVE;Agentes, CCEE
+MV_MVE_PRE;Montante Preliminar da Vigência;MW médio;;26 MVE;CCEE
+M_A_PFA;Quantidade Anual Disponível de Energia do PROINFA;MWh;;05 Contratos;ANEEL
+M_C;Medição Ajustada Final do canal C do ponto de medição;MWh;01 Medição Física;02 Medição Contábil;
+M_CGD_ELE;Montante do CGD Elétrico na vigência do contrato;MWh;;05 Contratos;Agentes
+M_CGD_ENER;Montante do CGD Energético na vigência do contrato;MW médio;;05 Contratos;Agentes
+M_CONST_OFF;Montante de geração frustrada por Constrained-Off;MWh;07 Comprometimento;09 Encargos, 10 Consolidação;ONS
+M_CONST_OFF_PRE;Montante de geração frustrada por Constrained-Off Preliminar;MWh;;17 Receita CCEAR;ONS
+M_C_PRB;Medição Ajustada Final do Canal C do Ponto de Medição que Participa do Rateio de Perdas da Rede Básica;MWh;01 Medição Física;02 Medição Contábil;
+M_G;Medição Ajustada Final do canal G do ponto de medição;MWh;01 Medição Física;02 Medição Contábil;
+M_G_PRB;Medição Ajustada Final do canal G do Ponto de Medição que Participa do Rateio de Perdas da Rede Básica;MWh;01 Medição Física;02 Medição Contábil;
+M_HORAS;Quantidade de Horas no Mês;hora;;02 Medição Contábil, 03 Garantia Física, 05 Contratos, 07 Comprometimento, 09 Encargos, 13 Penalidades, 15 Desconto TUSD/TUST, 16 Reajuste CCEAR, 17 Receita CCEAR, 18 Energia de Reserva, 19 MCSD, 22 Penalidade Reserva, 23 Cotas, 26 MVE;CCEE
+M_INF;Margem Inferior do Contrato;MWh;18 Energia de Reserva;;
+M_MVE;Multa por Rescisão Contratual no MVE;R$;26 MVE;;
+M_MVE_NAGC;Multa por Não Aporte da Garantia de Fiel Cumprimento por Produto;R$;26 MVE;;
+M_ODE;Preço Médio Semanal do Óleo Diesel Estadual;R$/litro;;16 Reajuste CCEAR;CCEE
+M_PAG_NAGC;Multa por Não Aporte da Garantia de Fiel Cumprimento;R$;26 MVE;;
+M_PAG_REM_VC;Multa a Pagar Remanescente Bilateral;R$;26 MVE;;
+M_RCONT_EN;Montante de Redução de Contratos no MCSD de Energia Nova;MWh;;15 Desconto TUSD/TUST;CCEE
+M_SAZO_PFA;Quantidade de Energia Sazonalizada Declarada pelo Agente Comercializador da Energia do PROINFA;MWh;;05 Contratos;Agentes
+M_SPD;Quantidade de Períodos de Comercialização no Mês;n.a.;;03 Garantia Física, 05 Contratos, 07 Comprometimento, 09 Encargos, 10 Consolidação, 15 Desconto TUSD/TUST, 17 Receita CCEAR, 18 Energia de Reserva, 23 Cotas;CCEE
+M_SUP;Margem Superior do Contrato;MWh;18 Energia de Reserva;;
+M_SUP_RD;Margem de Tolerância Superior para a RD;n.a.;;25 Resposta da Demanda;CCEE
+NBP;Cotação Média do UK National Balancing Point;US$/MMBTU;;16 Reajuste CCEAR;CCEE
+NBP_REF;Cotação do UK National Balancing Point de Referência;US$/MMBTU;;16 Reajuste CCEAR;CCEE
+ND_ANO;Número de dias do ano;n.a.;;18 Energia de Reserva, 27 Reserva de Capacidade;CCEE
+ND_RD_MIN_SAB;Número mínimo de dias utilizados no cálculo da linha base dos sábados para a RD;n.a.;;25 Resposta da Demanda;CCEE
+ND_RD_MIN_UTIL;Número mínimo de dias utilizados no cálculo da linha base dos dias úteis para a RD;n.a.;;25 Resposta da Demanda;CCEE
+NET;Balanço Energético do Agente;MWh;06 Balanço Energético;08 Exposições, 10 Consolidação, 19 MCSD;
+NHCERP;Número de Horas Utilizadas para Determinação da Energia Comprometida com o CER;hora;;07 Comprometimento;MME-EPE
+NILEA_CER;Nível de Insuficiência de Lastro Anual da parcela de usina;MWh;22 Penalidade Reserva;;
+NILE_CER;Nível de Insuficiência de Lastro Mensal da parcela de usina;MWh;22 Penalidade Reserva;;
+NILE_ESP_PRE;Nível de Insuficiência de Lastro de Energia Especial Preliminar;MWh;13 Penalidades;;
+NILE_NESP_PRE;Nível de Insuficiência de Lastro de Energia Não Especial Preliminar;MWh;13 Penalidades;;
+NIPCA;Valor Absoluto do Índice Nacional de Preços ao Consumidor;n.a.;;00 PLD, 13 Penalidades, 16 Reajuste CCEAR, 17 Receita CCEAR, 18 Energia de Reserva, 24 Risco Hidrológico, 26 MVE, 27 Reserva de Capacidade;IBGE
+NPAGT_CCEAR;Pagamento Total não Realizado do Agente de Distribuição;R$;;19 MCSD;Agentes
+NUB;Número de Unidades Base da Usina;n.a.;;02 Medição Contábil, 26 MVE;CCEE
+NUM_H_RD;Número de Horas dos Produtos de RD;n.a.;;25 Resposta da Demanda;ONS
+N_SUS_RD;Quantidade mínima de produtos não atendidos para sinalizar a suspensão da RD;MWh;;25 Resposta da Demanda;ONS
+OBE_H_PROD_EFE_GFIN;Obrigação de Entrega Efetiva de Energia Horário associado ao CCEAR por Disponibilidade;MWh;;07 Comprometimento;
+OBE_PROD;Obrigação de Entrega de Energia associado ao CCEAR por Disponibilidade;MWh;07 Comprometimento;05 Contratos, 08 Exposições, 10 Consolidação, 17 Receita CCEAR, 20 Votos;
+OBE_PROD_C;Obrigação de Entrega de Energia definida no Contrato;MW médio;;07 Comprometimento;ANEEL
+OBE_PROD_CPF;Obrigação de Entrega de Energia Considerando Indisponibilidade Forçada e Programada;MWh;07 Comprometimento;10 Consolidação;
+OBE_PROD_EFE_GFIN;Obrigação de Entrega de Energia não Efetivada associado ao CCEAR por Disponibilidade;MWh;05 Contratos;07 Comprometimento, 17 Receita CCEAR;
+OBE_PROD_PRE;Obrigação de Entrega de Energia Preliminar associado ao CCEAR por Disponibilidade;MWh;07 Comprometimento;;
+OCAI;Preço do Óleo Combustível do Tipo Alto Teor de Enxofre no Mercado Internacional;USD/kg;;16 Reajuste CCEAR;CCEE
+OCAI_SF;Preço do Óleo Combustível Tipo Alto Teor de Enxofre sem Frete;USD/kg;;16 Reajuste CCEAR;CCEE
+OCAN;Preço do Óleo Combustível do Tipo Alto Teor de Enxofre no Mercado Nacional;R$/kg;;16 Reajuste CCEAR;CCEE
+OCBI;Preço do Óleo Combustível do Tipo Baixo Teor de Enxofre no Mercado Internacional;USD/kg;;16 Reajuste CCEAR;CCEE
+OCBI_SF;Preço do Óleo Combustível Tipo Baixo Teor de Enxofre sem Frete;USD/kg;;16 Reajuste CCEAR;CCEE
+OCBN;Preço do Óleo Combustível do Tipo Baixo Teor de Enxofre no Mercado Nacional;R$/kg;;16 Reajuste CCEAR;CCEE
+ODI;Preço do Óleo Diesel no Mercado Internacional;USD/litro;;16 Reajuste CCEAR;CCEE
+ODI_SF;Preço do Óleo Diesel sem Frete;USD/litro;;16 Reajuste CCEAR;CCEE
+ODN;Preço do Óleo Diesel no Mercado Nacional;R$/litro;;16 Reajuste CCEAR;CCEE
+P1_MCSD;Pagamento Referente aos Contratos do MCSD do Cessionário para cada Vendedor por Produto;R$;19 MCSD;;
+P1_RV;Primeira Parcela da Receita de Venda;R$;17 Receita CCEAR;19 MCSD;
+P2_MCSD;Pagamento Referente aos Contratos do MCSD do Cessionário para cada Vendedor por Produto;R$;19 MCSD;;
+P2_RV;Segunda Parcela da Receita de Venda;R$;17 Receita CCEAR;19 MCSD;
+P3_MCSD;Pagamento Referente aos Contratos do MCSD do Cessionário para cada Vendedor por Produto;R$;19 MCSD;;
+P3_RV;Terceira Parcela da Receita de Venda;R$;17 Receita CCEAR;19 MCSD;
+PAGAMENTO_ENC;Total de Pagamentos por Encargos;R$;09 Encargos;;
+PAGP_CCEAR;Pagamento Total do Cessionário para cada Vendedor por Produto;R$;19 MCSD;;
+PAGTP_CCEAR;Pagamento Total do Cessionário por Produto para o agente cessionário;R$;19 MCSD;;
+PAGTP_CCEAR_P2;Pagamento Total do Cessionário por Produto para o agente cessionário;R$;19 MCSD;;
+PAGTP_CCEAR_P3;Pagamento Total do Cessionário por Produto para o agente cessionário;R$;19 MCSD;;
+PAGT_CCEAR;Pagamento Total do Cessionário;R$;19 MCSD;;
+PAGT_CCEAR_P2;Pagamento Total do Cessionário;R$;19 MCSD;;
+PAGT_CCEAR_P3;Pagamento Total do Cessionário;R$;19 MCSD;;
+PAG_CCEAR;Pagamento Total do Cessionário para cada Vendedor em Todos os Produtos;R$;19 MCSD;;
+PAG_CCEAR_P2;Pagamento Total do Cessionário para cada Vendedor em Todos os Produtos;R$;19 MCSD;;
+PAG_CCEAR_P3;Pagamento Total do Cessionário para cada Vendedor em Todos os Produtos;R$;19 MCSD;;
+PAG_SALDO_ESS;Pagamento da Utilização do Saldo de Alívio de ESS;R$;08 Exposições;09 Encargos;
+PARAM_A;Parâmetro A, definido na Habilitação Técnica;n.a.;;16 Reajuste CCEAR;CCEE
+PARAM_A_PV;Parâmetro A, definido na Habilitação Técnica referente à Parcela Variável;n.a.;;16 Reajuste CCEAR;CCEE
+PARAM_B;Parâmetro B, definido na Habilitação Técnica;n.a.;;16 Reajuste CCEAR;CCEE
+PARAM_B_PV;Parâmetro B, definido na Habilitação Técnica referente à Parcela Variável;n.a.;;16 Reajuste CCEAR;CCEE
+PARAM_C;Parâmetro C, definido na Habilitação Técnica;n.a.;;16 Reajuste CCEAR;CCEE
+PARAM_C_PV;Parâmetro C, definido na Habilitação Técnica referente à Parcela Variável;n.a.;;16 Reajuste CCEAR;CCEE
+PARAM_D;Parâmetro D, definido na Habilitação Técnica;n.a.;;16 Reajuste CCEAR;CCEE
+PARAM_D_PV;Parâmetro D, definido na Habilitação Técnica referente à Parcela Variável;n.a.;;16 Reajuste CCEAR;CCEE
+PARAM_E;Parâmetro E, definido na Habilitação Técnica;n.a.;;16 Reajuste CCEAR;CCEE
+PARAM_E_PV;Parâmetro E, definido na Habilitação Técnica referente à Parcela Variável;n.a.;;16 Reajuste CCEAR;CCEE
+PARAM_F;Parâmetro F, definido na Habilitação Técnica;n.a.;;16 Reajuste CCEAR;CCEE
+PARAM_F_PV;Parâmetro F, definido na Habilitação Técnica referente à Parcela Variável;n.a.;;16 Reajuste CCEAR;CCEE
+PART_C_AGR_RD;Proporção de participação na RD de cargas representadas por Agregadores;n.a.;25 Resposta da Demanda;;
+PASS;Potência Assegurada;MW;;05 Contratos;MME-EPE
+PASSOC_CCEAR;Potência Associada ao Contrato Regulado;MWh;05 Contratos;07 Comprometimento;
+PBRENT;Cotação do Petróleo Brent;USD/bbl;;16 Reajuste CCEAR;CCEE
+PBRENT_REF;Cotação do Petróleo de Referência;USD/bbl;;16 Reajuste CCEAR;CCEE
+PCA_PROD;Percentual Ajustado de Geração de Comprometimento com o Produto;n.a.;07 Comprometimento;;
+PCF1;Preço do Combustível 1;USD/mt;;16 Reajuste CCEAR;CCEE
+PCF2;Preço do Combustível 2;USD/mt;;16 Reajuste CCEAR;CCEE
+PCF3;Preço do Combustível 3;USD/mt;;16 Reajuste CCEAR;CCEE
+PCG;Percentual de Complementação de Geração;n.a.;15 Desconto TUSD/TUST;;
+PCGFP_PROD;Percentual de Comprometimento Preliminar da Garantia Física com Produtos;n.a.;07 Comprometimento;17 Receita CCEAR, 18 Energia de Reserva, 22 Penalidade Reserva;
+PCGF_PROD;Percentual de Comprometimento da Garantia Física com Produtos Negociados em Contratos por Disponibilidade ou Contratos de Energia de Reserva;n.a.;07 Comprometimento;13 Penalidades, 17 Receita CCEAR;
+PCG_PROD;Percentual de Comprometimento da Geração com Produtos Negociados em Contratos Regulados;n.a.;07 Comprometimento;10 Consolidação, 17 Receita CCEAR;
+PCL;Posição Contratual Liquida no período de comercialização;MWh;05 Contratos;06 Balanço Energético, 08 Exposições;
+PCOMB;Preço do Combustível;R$/unidade do combustível;16 Reajuste CCEAR;18 Energia de Reserva;
+PCOMB_EIA;Preço do Combustível equivalente à expectativa de preço futuro projetado pela Energy Information Administration;R$/unidade do combustível;;16 Reajuste CCEAR;CCEE
+PCOMB_FUT;Preço do Combustível equivalente ao preço das cotações dos contratos futuros;R$/unidade do combustível;;16 Reajuste CCEAR;CCEE
+PCOMB_MED;Preço do Combustível equivalente à média dos 12 meses anteriores à habilitação técnica da usina;R$/unidade do combustível;;16 Reajuste CCEAR;CCEE
+PCP_PROD;Percentual Preliminar de Comprometimento com Produtos;n.a.;07 Comprometimento;;
+PCR;Preço do Contrato de Recomposição;R$/MWh;;17 Receita CCEAR;CCEE
+PCVU_COMB;Percentual do Custo Variável Unitário vinculado ao custo do Combustível;n.a.;;16 Reajuste CCEAR;ANEEL
+PC_LEILAO;Percentual da garantia física comprometida com montantes vigentes contratados no leilão;n.a.;;07 Comprometimento, 16 Reajuste CCEAR, 17 Receita CCEAR, 18 Energia de Reserva;CCEE
+PC_PROD;Percentual de Comprometimento com Produtos;n.a.;07 Comprometimento;10 Consolidação, 17 Receita CCEAR, 18 Energia de Reserva;
+PDCOMB;Preço dos Demais Combustíveis;n.a.;;16 Reajuste CCEAR;ANEEL
+PDI_MED;Perda Interna Medida;MWh;02 Medição Contábil;;
+PD_PROD;Percentual Declarado para Atendimento ao Produto;n.a.;;07 Comprometimento;Agentes
+PD_SA;Percentual de Destinação para Saldo Acumulado de Energia;n.a.;;07 Comprometimento;Agentes
+PERCENT_VOTOS;Percentual de Votos;n.a.;20 Votos;11 Liquidação;
+PERC_ALOC;Percentual de Alocação de Geração Determinado pelo Agente;n.a.;;21 AGP;Agentes
+PERC_DESC;Percentual de Desconto da Usina;n.a.;;15 Desconto TUSD/TUST;ANEEL
+PERC_DESC_AMP;Percentual de Desconto da Ampliação da Usina;n.a.;;15 Desconto TUSD/TUST;ANEEL
+PERC_DESC_SALDO;Percentual de Desconto Associado ao Saldo Incentivado;n.a.;15 Desconto TUSD/TUST;;
+PERC_MULTA_INAD_MVE;Percentual de Multa por Inadimplência no MVE;n.a.;;26 MVE;ANEEL
+PERDAS_C;Perdas de Consumo;MWh;02 Medição Contábil;;
+PERDAS_CG;Perdas de Consumo da Geração;MWh;02 Medição Contábil;;
+PERDAS_G;Perdas de Geração;MWh;02 Medição Contábil;;
+PERDAS_GT;Perdas de Geração de Teste;MWh;02 Medição Contábil;;
+PGDA;Percentual de Geração Destinada ao Agente;n.a.;21 AGP;05 Contratos, 09 Encargos, 13 Penalidades;CCEE
+PGDAL;Percentual de Geração no ACL Alocada da Usina para o Agente;n.a.;;21 AGP;CCEE
+PGDAL_V;Percentual de Geração no ACL Alocada da Usina para o Agente Varejista;n.a.;;21 AGP;CCEE
+PGDA_V;Percentual de Geração Destinada ao Agente Varejista;n.a.;21 AGP;05 Contratos, 09 Encargos;CCEE
+PIC;Percentual de Impostos e Contribuições;n.a.;;23 Cotas;Agentes
+PIC_CCEN;Percentual de Impostos e Contribuições associado CCEN;n.a.;;23 Cotas;Agentes
+PIC_RT;Percentual de Impostos e Contribuições Retido;n.a.;;23 Cotas;Agentes
+PILE;Penalidade por Insuficiência de Lastro de Energia;R$;13 Penalidades;;
+PILE_CER;Penalidade por Insuficiência de Lastro Anual da parcela de usina;R$;22 Penalidade Reserva;;
+PILE_CER_PA;Penalidade por Insuficiência de Lastro de Energia do Perfil de Agente;R$;22 Penalidade Reserva;;
+PILE_CER_TOT;Penalidade por Insuficiência de Lastro de Energia do Agente;R$;22 Penalidade Reserva;;
+PIS_COFINS;Imposto sobre Programa de Integração Social (PIS) e Financiamento da Seguridade Social (COFINS);n.a.;;18 Energia de Reserva;CCEE
+PLD;Preço de Liquidação das Diferenças;R$/MWh;00 PLD;05 Contratos, 07 Comprometimento, 08 Exposições, 09 Encargos, 10 Consolidação, 13 Penalidades, 17 Receita CCEAR, 18 Energia de Reserva, 19 MCSD, 23 Cotas, 24 Risco Hidrológico, 25 Resposta da Demanda;
+PLD_ANUAL;Preço Médio Anual de Liquidação das Diferenças;R$/MWh;17 Receita CCEAR;;
+PLD_ANUAL_REOL;Preço de Liquidação das Diferenças Médio Anual utilizado para valoração do Ressarcimento para as usinas Eólicas;R$/MWh;17 Receita CCEAR;;
+PLD_ANUAL_RSOL;Preço de Liquidação das Diferenças Médio Anual utilizado para valoração do Ressarcimento para as usinas Solares;R$/MWh;17 Receita CCEAR;;
+PLD_H;Preço de Liquidação das Diferenças Horário;R$/MWh;;18 Energia de Reserva;CCEE
+PLD_MAX_EST;Preço de Liquidação das Diferenças Máximo Estrutural;R$/MWh;;00 PLD, 09 Encargos, 17 Receita CCEAR;ANEEL
+PLD_MAX_H;Preço de Liquidação das Diferenças Máximo Horário;R$/MWh;;00 PLD;ANEEL
+PLD_MED;Preço Médio Mensal de Liquidação das Diferenças;R$/MWh;17 Receita CCEAR;;
+PLD_MIN;Preço de Liquidação das Diferenças Mínimo;R$/MWh;;00 PLD, 17 Receita CCEAR, 18 Energia de Reserva;ANEEL
+PLD_MS;Preço de Liquidação das Diferenças Médio Mensal de um Submercado;R$/MWh;;00 PLD, 26 MVE;CCEE
+PLD_QD_REOL;Preço de Liquidação das Diferenças Médio Quadrienal utilizado para valoração do Ressarcimento para as usinas Eólicas;R$/MWh;17 Receita CCEAR;;
+PLD_X;Preço do Deslocamento Hidráulico;R$/MWh;00 PLD;09 Encargos;
+PMAX;Potência Máxima Mensal do Contrato;MWh/h;;05 Contratos, 19 MCSD;ANEEL
+PM_GN;Preço Médio vinculado ao reajuste da receita fixa do Preço do Gás Natural;R$;16 Reajuste CCEAR;;
+PNA_PROD;Percentual Necessário para Atendimento ao Produto;n.a.;07 Comprometimento;;
+PPC_RB;Percentual de Participação do Consumo na Rede Básica;n.a.;01 Medição Física;;
+PPG_RB;Percentual de Participação de Geração na Rede Básica;n.a.;01 Medição Física;;
+PPI;Percentual de Perda Interna Total da Usina;n.a.;;02 Medição Contábil, 07 Comprometimento, 17 Receita CCEAR, 18 Energia de Reserva, 27 Reserva de Capacidade;CCEE
+PPIM;Percentual da Perda Interna Média para Abatimento da Garantia Física;n.a.;;02 Medição Contábil;CCEE
+PRAZO_AMP;Prazo para Implementação da Ampliação;dias;;02 Medição Contábil;ANEEL
+PRCOMB;Preço de Referência do Combustível;R$/unidade do combustível;16 Reajuste CCEAR;18 Energia de Reserva;
+PRC_C;Perda da rede compartilhada associada ao canal C;MWh;01 Medição Física;;
+PRC_G;Perda da rede compartilhada associada ao canal G;MWh;01 Medição Física;;
+PRECO_CCEAR;Preço do CCEAR;R$/MWh;;16 Reajuste CCEAR, 17 Receita CCEAR;ANEEL
+PRECO_CT_MVE;Preço do Contrato resultante do MVE;R$/MWh;26 MVE;;
+PRECO_CT_MVE_A;Preço do Contrato Atualizado resultante do MVE;R$/MWh;26 MVE;;
+PRECO_CT_MVE_M;Preço do Contrato no mês resultante do MVE;R$/MWh;26 MVE;;
+PRECO_LC_MVE;Preço resultante do Lance do Comprador no MVE;R$/MWh;26 MVE;;
+PRECO_N_MVE;Preço de Negociação do MVE associado ao lance de compra;R$/MWh;26 MVE;;
+PRECO_OF_RESPOP;Preço Ofertado pelo agente Valoração do Encargo Referente ao Despacho Complementar para Manutenção da Reserva de Potência Operativa;R$/MWh;;09 Encargos;ONS
+PREF_DIS_PNL;Preço de Referência para Penalização do Distribuidor;R$/MWh;13 Penalidades;;
+PREF_PNL_ESP;Preço de Referência para Penalização por Insuficiência de Lastro de Energia Especial;R$/MWh;13 Penalidades;;
+PREF_PNL_NESP;Preço de Referência para Penalização por Insuficiência de Lastro de Energia Não Especial;R$/MWh;13 Penalidades;;
+PREMIO_RISCO_ACR;Prêmio de Risco do ACR;R$;24 Risco Hidrológico;;
+PREMIO_UNIT;Prêmio de Risco Unitário;R$/MWh;;24 Risco Hidrológico;ANEEL
+PRIC;Preço de Ressarcimento devido pela Geração Abaixo da Inflexibilidade Contratada;R$/MWh;17 Receita CCEAR;;
+PRIC_M;Preço de Ressarcimento devido à Geração Abaixo da Inflexibilidade Contratada Sazonalizada;R$/MWh;17 Receita CCEAR;;
+PRIFC_EN;Percentual de Participação no Rateio da Inadimplência no MSCD de Energia Nova;R$;19 MCSD;;
+PRIFC_PROD;Percentual de Participação no Rateio da Inadimplência por Produto para o agente cessionário;n.a.;19 MCSD;;
+PRIFC_PROD_P2;Percentual de Participação no Rateio da Inadimplência por Produto para o agente cessionário;n.a.;19 MCSD;;
+PRIFC_PROD_P3;Percentual de Participação no Rateio da Inadimplência por Produto para o agente cessionário;n.a.;19 MCSD;;
+PRIFC_TOT;Percentual de Participação no Rateio da Inadimplência Total para o agente cessionário;n.a.;19 MCSD;;
+PRIFC_TOT_P2;Percentual de Participação no Rateio da Inadimplência Total para o agente cessionário;n.a.;19 MCSD;;
+PRIFC_TOT_P3;Percentual de Participação no Rateio da Inadimplência Total para o agente cessionário;n.a.;19 MCSD;;
+PSC_SOP_MCP_P;Parcela Suportada pelo Comprador Simulando a Operação Comercial referente ao MCP Preliminar;R$;17 Receita CCEAR;;
+PSC_SOP_PV_P;Parcela Suportada pelo Comprador Simulando a Operação Comercial para a Parcela Variável Preliminar;R$;17 Receita CCEAR;;
+PVA_CER;Preço de Venda Atualizado;R$/MWh;18 Energia de Reserva;;
+PVM_CER;Preço de venda Médio do CER;R$/MWh;18 Energia de Reserva;;
+PV_CCEAR;Preço de Venda do CCEAR;R$/MWh;16 Reajuste CCEAR;17 Receita CCEAR, 19 MCSD;
+PV_CCEAR_FINAL;Preço de Venda do CCEAR Atualizado Final dos Contratos por Quantidade;R$/MWh;16 Reajuste CCEAR;17 Receita CCEAR, 19 MCSD;
+PV_CER;Preço de Venda de Referência estabelecido no CER;R$/MWh;;18 Energia de Reserva;ANEEL
+PV_LEILAO;Preço de Venda do Leilão;R$/MWh;;16 Reajuste CCEAR;ANEEL
+P_CCEAR_DISP_M;Preço do CCEAR por Disponibilidade Mensal;R$;19 MCSD;;
+P_CI;Percentual Médio de Consumo Interno;n.a.;;23 Cotas;ANEEL
+P_ENC_CAR;Pagamento do Encargo por Razão de Segurança Energética rateada proporcionalmente pela energia comercializada;R$;09 Encargos;;
+P_ESS_ATR_SUSP;Parcela dos Encargos de Serviços do Sistema pelo Atraso de Suspensão do Fornecimento do Agente Conectado;R$;09 Encargos;10 Consolidação;
+P_ESS_SE_SUSP;Parcela do Encargo por Razão de Segurança Energética pelo Atraso de Suspensão de Fornecimento do Agente Conectado;R$;09 Encargos;;
+P_GAS_REG;Preço do Gás Natural Regulatório do CER;R$/m³;;18 Energia de Reserva;CCEE
+P_IMP;Preço de Oferta de Importação de Energia;R$/MWh;;09 Encargos;ONS
+P_NEGC_EMPRD;Preço Negociado por Empreendimento;R$/MWh;;13 Penalidades;CCEE
+P_OM;Parcela Unitária de Operação e Manutenção Original do CER;R$/MWh;;18 Energia de Reserva;ANEEL
+P_POT;Preço da Potência Contratada Original do CER;R$/MWh;;18 Energia de Reserva;ANEEL
+P_RAT_INAD;Percentual de Participação no Rateio da Inadimplência;%;11 Liquidação;;
+P_RAT_I_CCGF;Percentual do Rateio da Inadimplência relacionado aos CCGFs;n.a.;23 Cotas;;
+P_RESP;Preço utilizado no Ressarcimento de Responsabilidade de Geração;R$/MWh;17 Receita CCEAR;;
+P_RESP_INF;Preço utilizado no Ressarcimento de Responsabilidade de Geração referente à geração inferior à inflexibilidade;R$/MWh;17 Receita CCEAR;;
+P_SE_ATR_SUSP;Parcela do Encargo por Razão de Segurança Energética pelo Atraso de Suspensão de Fornecimento do Agente Conectado;R$;09 Encargos;10 Consolidação;
+QA;Quantidade Anual do Contrato;MWh;05 Contratos;19 MCSD, 23 Cotas, 26 MVE;ANEEL, Agentes, CCEE
+QANG_INV_ANEEL;Quantidade Anual de Energia Não Gerada Involuntariamente proveniente da ANEEL;MWh;;18 Energia de Reserva;ANEEL
+QAPOTRED4_CCEAR;Potência Máxima Anual dos Contratos de Energia no Ambiente Regulado após a Redução referente a Outras Variações de Mercado Limitados a 4%;MWh/h;;19 MCSD;ANEEL
+QAPOT_CCEAR;Potência Máxima Anual de Contrato de Energia no Ambiente Regulado;MWh/h;;19 MCSD;ANEEL
+QARED4_CCEAR;Quantidade Anual de Contratos de Energia no Ambiente Regulado após as reduções referentes a Outras Variações de Mercado Limitados a 4%;MWh;;19 MCSD;ANEEL
+QA_CCEAR_ORIGNAL;Quantidade Anual de Contrato de Energia no Ambiente Regulado Originalmente contratado no leilão;MWh;;19 MCSD;CCEE
+QA_NG;Quantidade Anual de Energia Contratada Não Gerada para o CCEAR;MWh;07 Comprometimento;17 Receita CCEAR;
+QA_NG_CER;Quantidade Anual de Energia Contratada Não Gerada para o CER;MWh;07 Comprometimento;;
+QDC_SA;Quantidade de Energia Comprometida para o Saldo Acumulado;MWh;07 Comprometimento;17 Receita CCEAR;
+QDS;Quantidade Declarada ao SIMPLES;MWh;;05 Contratos;MME-EPE
+QEA_REST_OP;Quantidade de Energia Ajustada Utilizada para Determinação de Encargos por Restrição de Operação;MWh;09 Encargos;10 Consolidação, 17 Receita CCEAR, 18 Energia de Reserva;
+QEC_CCEAR;Quantidade de Energia Comprometida com CCEAR;MWh;07 Comprometimento;17 Receita CCEAR;
+QEC_CER;Quantidade de Energia Comprometida com CER;MWh;;05 Contratos, 07 Comprometimento, 18 Energia de Reserva;CCEE
+QEC_CER_MED;Quantidade Média de Energia Comprometida com o CER;MW médio;;05 Contratos, 07 Comprometimento, 10 Consolidação, 18 Energia de Reserva;CCEE
+QEDAE_AP;Quantidade Mensal de Energia Declarada para Alívio de Exposições de Autoprodução;MWh;;08 Exposições;Agentes
+QE_IMP_NE;Quantidade de Energia de Importação Não Entregue;R$;09 Encargos;;
+QM;Quantidade Sazonalizada do Contrato;MWh;05 Contratos, 19 MCSD;07 Comprometimento, 13 Penalidades, 16 Reajuste CCEAR, 17 Receita CCEAR, 21 AGP, 26 MVE;Agentes
+QM_ATIV;Contrato de Repasse Indireto;MWh;;21 AGP;CCEE
+QM_CER;Quantidade mensal do Contrato de Energia de Reserva;MWh;07 Comprometimento;20 Votos;
+QM_DEF;Quantidade mensal de déficits de CCEAR;MW médio;;19 MCSD;CCEE
+QM_GF;Quantidade Mensal de Garantia Física para fins do MRE;MWh;03 Garantia Física;;
+QM_GF_LAS;Quantidade Mensal de Garantia Física para fins de Lastro;MWh;03 Garantia Física;02 Medição Contábil;
+QM_GF_PRE;Quantidade Mensal de Garantia Física para fins do MRE Preliminar;MWh;03 Garantia Física;;
+QM_GF_REF_MRE;Quantidade Mensal de Garantia Física de Referência de Sazonalização do MRE;MWh;03 Garantia Física;;
+QM_GF_REF_MRE_PRE;Quantidade Mensal de Garantia Física de Referência de Sazonalização do MRE Preliminar;MWh;03 Garantia Física;;
+QM_GF_RRH;Quantidade de Garantia Física de Repasse do Risco Hidrológico;MWh;24 Risco Hidrológico;09 Encargos;
+QM_PRE_ELE;Quantidade Sazonalizada Preliminar do CGD Elétrico;MWh;;05 Contratos;Agentes
+QM_REG;Quantidade Mensal de Energia Regulada Declarada pelo Distribuidor;MWh;;02 Medição Contábil, 21 AGP;Agentes
+QM_REPA;Contrato de Repasse Indireto;MWh;;21 AGP;CCEE
+QNA_PROD;Quantidade de Energia Necessária para Atendimento ao Produto;MWh;07 Comprometimento;;
+QP_IT;Cota-Parte de Itaipu;n.a.;;05 Contratos, 10 Consolidação;ANEEL
+QTC_RF_ANUAL;Quantidade Mensal de Receita Fixa Cedida;R$;19 MCSD;;
+QTC_RF_ANUAL_4;Quantidade Mensal de Receita Fixa Cedida;R$;19 MCSD;;
+QTR_RF_ANUAL;Quantidade Mensal de Receita Fixa Recebida;R$;19 MCSD;;
+QTR_RF_ANUAL_4;Quantidade Mensal de Receita Fixa Recebida;R$;19 MCSD;;
+QT_SUB;Quantidade Total de Submercados;n.a.;;17 Receita CCEAR;CCEE
+QUANT_DISP_EE;Quantidade Disponível de Energia Especial;MWh;26 MVE;;
+QUANT_DISP_EE_VIG;Quantidade Total Disponível para Venda de Energia na Vigência;MWh;26 MVE;;
+QUANT_DISP_EE_VIG_MED;Quantidade Total Disponível para Venda de Energia Especial, em MW médio, dos produtos com vigência trimestral;MW médio;26 MVE;;
+QUANT_DISP_EE_V_MED;Quantidade Disponível de Energia Especial no período, em Mwmédio, de Energia Especial;MW médio;26 MVE;;
+QUANT_MENSAL_MED;Quantidade Total Disponível para Venda de Energia Especial na Vigência Mensal, em MWmédio;MW médio;26 MVE;;
+QUANT_TOT_DISP;Quantidade Total Disponível para Venda de Energia;MWh;26 MVE;;
+QUANT_TOT_DISP_MENSAL_MED;Quantidade Total Disponível para Venda de Energia na Vigência Mensal, em MWmédio;MW médio;26 MVE;;
+QUANT_TOT_DISP_VIG;Quantidade Total Disponível para Venda de Energia na Vigência;MWh;26 MVE;;
+QUANT_TOT_DISP_VIG_MED;Quantidade Total Disponível para Venda de Energia, em Mwmédio, dos produtos com vigência trimestral;MW médio;26 MVE;;
+QUANT_TOT_DISP_V_MED;Quantidade Total Disponível para Venda de Energia na vigência, em MWmédio;MW médio;26 MVE;;
+QUOTA_CCC;Quota CCC por Contrato;R$;;17 Receita CCEAR;ANEEL
+QUOTA_CDE;Quota CDE por Contrato;R$;;17 Receita CCEAR;ANEEL
+Q_HORAS;Quantidade de Horas no Quadriênio;n.a.;;18 Energia de Reserva;CCEE
+Q_REG;Quantidade Modulada de Energia Regulada Declarada pelo Distribuidor;MWh;;02 Medição Contábil, 21 AGP;Agentes
+RART;Ressarcimento pelo Custo de Operação e Manutenção dos Equipamentos de Autorrestabelecimento;R$;;09 Encargos;ANEEL
+RBO_L;Retorno da Bonificação pela Outorga da Concessão;R$;;23 Cotas;ANEEL
+RC;Consumo Reconciliado da Carga;MWh;02 Medição Contábil;09 Encargos, 13 Penalidades, 15 Desconto TUSD/TUST, 18 Energia de Reserva;
+RCAG;Ressarcimento pelo Custo de Operação e Manutenção dos Equipamentos de Supervisão e Controle e de Comunicação;R$;;09 Encargos;ANEEL
+RCUE;Ressarcimento pelo Custo de Usinas Emergenciais;R$;;09 Encargos;ANEEL
+RC_AL;Consumo no Ambiente Livre;MWh;02 Medição Contábil;05 Contratos, 09 Encargos, 13 Penalidades, 18 Energia de Reserva;
+RC_CAT;Consumo Cativo;MWh;02 Medição Contábil;18 Energia de Reserva;
+RC_EER;Consumo Mensal para fins de EER;MWh;18 Energia de Reserva;;
+RD_AR12;Recurso Disponível para o Alívio Retroativo do 12º Mês Anterior;R$;09 Encargos;10 Consolidação;
+RD_AR_ENC;Recurso Disponível para o Alívio Retroativo do Pagamento de Encargos;R$;10 Consolidação;;
+RECDISP;Total de Recursos Disponível;R$;08 Exposições;;
+RECDISP_CCEAR;Total de Recursos Disponível para Alívio de Exposições de CCEAR, CCGF e CCEN;R$;08 Exposições;;
+RECEBIMENTO_ENC;Total de Recebimento por Encargos;R$;09 Encargos;;
+RECEITA_CER_EST_A;Receitas Estimadas Anuais dos CERs;R$;;18 Energia de Reserva;CCEE
+RECEITA_CRCAP_EST_A;Receitas Estimadas Anuais dos CRCAPs;R$;;27 Reserva de Capacidade;CCEE
+RECOMP_CONT_DEC;Montante Declarado a ser Recomposto por Contratos;MWh;;17 Receita CCEAR;Agentes
+RECOMP_GC_TOT;Recomposição da Garantia de Fiel Cumprimento Total;R$;26 MVE;;
+RECOMP_GFIS_DEC;Montante Declarado a ser Recomposto por Garantia Física;MWh;;17 Receita CCEAR;Agentes
+RECP_CCEAR;Recebimento Total do Vendedor de cada Cessionário por Produto;R$;19 MCSD;;
+RECTP_CCEAR;Recebimento Total do Vendedor por Produto;R$;19 MCSD;;
+RECTP_CCEAR_P2;Recebimento Total do Vendedor por Produto;R$;19 MCSD;;
+RECTP_CCEAR_P3;Recebimento Total do Vendedor por Produto;R$;19 MCSD;;
+RECT_CCEAR;Recebimento Total do Vendedor;R$;19 MCSD;;
+RECT_CCEAR_P2;Recebimento Total do Vendedor;R$;19 MCSD;;
+RECT_CCEAR_P3;Recebimento Total do Vendedor;R$;19 MCSD;;
+RECURSO_EI;Recurso de Energia Incentivada;MWh;15 Desconto TUSD/TUST;17 Receita CCEAR;
+REC_AJU;Ajuste no Consumo do Agente por determinação do Conselho de Administração da CCEE;MWh;;10 Consolidação, 18 Energia de Reserva;CCEE
+REC_AJU_RCAP;Ajuste no Consumo Máximo Horário do Agente por determinação do Conselho de Administração da CCEE;MWh;;27 Reserva de Capacidade;CCEE
+REC_ATR_SUSP_T;Recebimento dos Valores Financeiros Associados ao Atraso de Suspensão de Fornecimento de Transmissoras;R$;;10 Consolidação;
+REC_CCEAR;Recebimento Total do Vendedor de cada Cessionário em Todos os Produtos;R$;19 MCSD;;
+REC_CCEAR_P2;Recebimento Total do Vendedor de cada Cessionário em Todos os Produtos;R$;19 MCSD;;
+REC_CCEAR_P3;Recebimento Total do Vendedor de cada Cessionário em Todos os Produtos;R$;19 MCSD;;
+REC_IMP;Recurso proveniente de Importação do intercâmbio de energia;R$;09 Encargos;;
+REC_LIQ;Receita Líquida do Empreendimento à Biomassa;R$;18 Energia de Reserva;;
+REC_SALDO_GFIS_U;Recurso Utilizado Proveniente de Garantia Física;MWh;17 Receita CCEAR;15 Desconto TUSD/TUST, 18 Energia de Reserva;
+REC_SALDO_RDESC;Recurso proveniente de Saldo a ser Retirado para fins de Desconto;MWh;17 Receita CCEAR;15 Desconto TUSD/TUST;
+REF_TEIF;Taxa de Referência de Interrupções Forçadas;n.a.;;02 Medição Contábil, 07 Comprometimento, 17 Receita CCEAR, 18 Energia de Reserva, 27 Reserva de Capacidade;MME-EPE, ONS
+REF_TEIP;Taxa de Referência de Interrupções Programas;n.a.;;02 Medição Contábil, 07 Comprometimento, 17 Receita CCEAR, 18 Energia de Reserva, 27 Reserva de Capacidade;MME-EPE, ONS
+REM_GEST_CONER;Remuneração da CCEE pela gestão do Encargo de Energia de Reserva e da CONER;R$;18 Energia de Reserva;;
+REQUISITO_CER;Requisito de Lastro Mensal para Apuração de Penalidade;MWh;22 Penalidade Reserva;;
+REQUISITO_EI;Requisito de Energia Incentivada;MWh;15 Desconto TUSD/TUST;17 Receita CCEAR;
+REQ_MRE;Requisito do MRE;n.a.;;02 Medição Contábil;ANEEL
+REQ_VINC_GF;Requisito Vinculado ao Incremento de Garantia Física;n.a.;;02 Medição Contábil;ANEEL
+RESS_ANUAL;Ressarcimento Anual Mensal;R$;17 Receita CCEAR;;
+RESS_ANUAL_M;Ressarcimento Anual Mensal;R$;17 Receita CCEAR;;
+RESS_BIO_M;Ressarcimento em Função de Geração Inferior a Obrigação Mensal do CCEAR por Disponibilidade;R$;17 Receita CCEAR;;
+RESS_DESP;Ressarcimento Devido à Geração Realizada em Montante Inferior ao Despacho do ONS;R$;17 Receita CCEAR;;
+RESS_INFLEX;Ressarcimento Anual por Geração Realizada Abaixo da Inflexibilidade Contratada para Usinas Não Hidráulicas;R$;17 Receita CCEAR;;
+RESS_INFLEX_M;Ressarcimento Mensal devido à Geração Abaixo da Inflexibilidade Contratual Sazonalizada;R$;17 Receita CCEAR;;
+RESS_QD;Ressarcimento Quadrienal;R$;17 Receita CCEAR;;
+RESS_QD_M;Ressarcimento Quadrienal Mensal;R$;17 Receita CCEAR;;
+RESS_RESP;Ressarcimento de Responsabilidade de Geração;R$;17 Receita CCEAR;;
+RESULTADO;Resultado Final;R$;10 Consolidação;05 Contratos, 11 Liquidação, 12 Recontabilização;
+RES_EXCD_ER;Resultado Referente ao Excedente Financeiro da Energia de Reserva;R$;10 Consolidação;11 Liquidação;
+RET;Receita Fixa Retida por conta de atraso na entrada em operação comercial do Empreendimento Eólico;R$;18 Energia de Reserva;;
+RET_TP;Receita Total Retida do Empreendimento Eólico;R$;18 Energia de Reserva;;
+RF;Receita Fixa Mensal;R$/mês;18 Energia de Reserva;22 Penalidade Reserva;
+RFAM_CER;Receita Fixa Mensal do Empreendimento Comprometido com CER;R$/mês;18 Energia de Reserva;22 Penalidade Reserva;
+RFA_CER;Receita Fixa Anual Atualizada do Empreendimento à Biomassa;R$/ano;18 Energia de Reserva;;CCEE
+RFC_RRH_ATR_SUSP;Parcela do Repasse do Risco Hidrológico pelo Atraso de Suspensão Associado ao Agente Conectado;R$;10 Consolidação;;
+RFIX_AP_D;Receita Fixa Atualizada e Ponderada da usina associado ao contrato com a Distribuidora;R$;16 Reajuste CCEAR;17 Receita CCEAR;
+RFIX_ATS;Receita Fixa reduzida em função do Atraso;R$;17 Receita CCEAR;;
+RFIX_A_RCAP;Receita Fixa Anual negociada no CRCAP atualizada;R$;27 Reserva de Capacidade;;
+RFIX_CCEAR_AA;Receita Fixa Anual Atualizada;R$;16 Reajuste CCEAR;17 Receita CCEAR;
+RFIX_CCEAR_MA;Receita Fixa Mensal Atualizada;R$;16 Reajuste CCEAR;17 Receita CCEAR;
+RFIX_CCEAR_MAP;Receita Fixa Mensal Atualizada e Ponderada;R$;16 Reajuste CCEAR;17 Receita CCEAR;
+RFIX_CCEAR_QD;Receita Fixa Quadrienal Atualizada;R$;16 Reajuste CCEAR;17 Receita CCEAR;
+RFIX_CER;Receita Fixa do CER;R$;;18 Energia de Reserva;CCEE
+RFIX_CER_DC;Receita Fixa Demais Custos do CER;R$;;18 Energia de Reserva;CCEE
+RFIX_CNTR_ORI_A;Receita Fixa Contratual Original Atualizada;R$;16 Reajuste CCEAR;17 Receita CCEAR;
+RFIX_COMB_A;Receita Fixa Atualizada vinculada ao custo do Combustível associado à declaração de inflexibilidade;R$;16 Reajuste CCEAR;17 Receita CCEAR;
+RFIX_COMB_CER;Receita Fixa do CER vinculada ao custo do Combustível associado à declaração de inflexibilidade;R$;;18 Energia de Reserva;CCEE
+RFIX_DC_A;Receita Fixa Atualizada vinculada aos Demais Custos da usina;R$;16 Reajuste CCEAR;;
+RFIX_DESC;Receita Fixa alterada em função do Descasamento;R$;17 Receita CCEAR;;
+RFIX_LEILAO_CCEAR;Receita Fixa Anual;R$;19 MCSD;;
+RFIX_LEILAO_CCEAR_4;Receita Fixa Anual;R$;19 MCSD;;
+RFIX_LEILAO_D;Receita Fixa Anual ofertada no leilão;R$/ano;;16 Reajuste CCEAR, 19 MCSD;ANEEL
+RFIX_LEILAO_MCSD;Receita Fixa Originada do Processamento do MCSD Mensal;R$;19 MCSD;;
+RFIX_LEILAO_MCSD_4;Receita Fixa Originada do Processamento do MCSD Mensal;R$;19 MCSD;;
+RFIX_LEILAO_ORI;Receita Fixa Original do Leilão;R$;;16 Reajuste CCEAR;CCEE
+RFIX_LEIL_MED;Receita Fixa Anual Média;R$;19 MCSD;;
+RFIX_LEIL_MED_4;Receita Fixa Anual Média;R$;19 MCSD;;
+RFIX_M_RCAP;Receita Fixa Mensal referente ao CRCAP;R$;27 Reserva de Capacidade;;
+RFIX_M_RCAP_P;Receita Fixa Mensal Preliminar referente ao CRCAP;R$;27 Reserva de Capacidade;;
+RFIX_RCAP;Receita Fixa Anual negociada no CRCAP;R$;;27 Reserva de Capacidade;CCEE
+RFIX_SUSOP;Receita Fixa em função da Suspensão;R$;17 Receita CCEAR;;
+RFIX_TOT;Receita Fixa Total da usina;R$;16 Reajuste CCEAR;17 Receita CCEAR;
+RFIX_U;Receita Fixa Unitária;R$/MWh;16 Reajuste CCEAR;17 Receita CCEAR;
+RFIX_U_ORI;Receita Fixa Unitária Original;R$/MWh;16 Reajuste CCEAR;;
+RFIX_U_RCAP;Receita Fixa Unitária referente ao CRCAP;R$;27 Reserva de Capacidade;;
+RFTP_CCGF;Receita Fixa Total da usina comprometida com CCGF;R$;23 Cotas;;
+RFT_CCGF;Receita Fixa Total referente aos Contratos de Cota de Garantia Física da usina;R$;23 Cotas;;
+RF_CCEN;Receita Fixa dos Contratos de Cotas de Energia Nuclear;R$;;23 Cotas;ANEEL
+RF_CER;Receita Fixa Anual de Referência do CER;R$/ano;;18 Energia de Reserva;ANEEL
+RF_CER_M;Receita Fixa Mensal Atualizada;R$;18 Energia de Reserva;22 Penalidade Reserva;
+RF_RET;Receita Fixa Retida do Empreendimento à Biomassa;R$;18 Energia de Reserva;;
+RIGBIO_PROD;Ressarcimento em Função da Insuficiência de Geração para Usinas Termelétricas a Biomassa;R$;17 Receita CCEAR;;
+RISA;Ressarcimento por Investimentos para Prestação de Serviços Ancilares;R$;;09 Encargos;ANEEL
+RSEP;Ressarcimento pelo Custo de Implantação, Operação e Manutenção de SEP;R$;;09 Encargos;ANEEL
+RSEP_D;Ressarcimento do Agente Distribuidor ou Consumidor pelo Custo de Implementação, Operação e Manutenção do SEP;R$;;09 Encargos;ANEEL
+RU_AR_ENC;Recurso Utilizado para o Alívio Retroativo do Pagamento de Encargos;R$;10 Consolidação;08 Exposições;
+RVET;Receita de Venda Total do Empreendimento;R$;18 Energia de Reserva;22 Penalidade Reserva;
+RVET_CER;Receita de Venda Total do Empreendimento à Biomassa;R$;18 Energia de Reserva;;
+RVM;Receita de Venda Mensal;R$;23 Cotas;;
+RVM_CCEN;Receita de Venda Mensal associada ao CCEN;R$;23 Cotas;;
+RVT_CCEN;Valor da Receita de Venda Total Mensal associada ao CCEN;R$;23 Cotas;;
+RVT_M;Receita de Venda Total Mensal;R$;17 Receita CCEAR;19 MCSD;
+RV_M;Receita de Venda Mensal;R$;17 Receita CCEAR;;
+RV_SAF;Receita de Venda sem Ajustes Financeiros;R$;17 Receita CCEAR;;
+R_CI;Receita associada ao Custo de Interligação;R$;;18 Energia de Reserva;ANEEL
+R_DN_CER;Tempo mínimo de rampa de desligamento;hora;;18 Energia de Reserva;ONS
+R_DN_RCAP;Tempo mínimo de rampa de desligamento;hora;;27 Reserva de Capacidade;ONS
+R_ENC_DH_G;Total de Recebimento por Encargos de Deslocamento Hidráulico;R$;09 Encargos;10 Consolidação;
+R_ENC_RD;Recebimento de Encargo associado à Redução de Resposta da Demanda;R$;25 Resposta da Demanda;09 Encargos;
+R_ENC_SR;Total de Recebimento de Encargo por Suporte de Reativos;R$;09 Encargos;10 Consolidação;
+R_RD;Redução de Resposta da Demanda do perfil de agente por Produto;MWh;25 Resposta da Demanda;;
+R_UP_CER;Tempo mínimo de rampa de acionamento;hora;;18 Energia de Reserva;ONS
+R_UP_RCAP;Tempo mínimo de rampa de acionamento;hora;;27 Reserva de Capacidade;ONS
+SAF;Saldo Acumulado Final;MWh;07 Comprometimento;;
+SALDO_DISP;Saldo Incentivado Disponível;MWh;15 Desconto TUSD/TUST;;
+SALDO_DISP_A;Saldo Disponível Atualizado;MWh;15 Desconto TUSD/TUST;;
+SALDO_DISP_CONV;Saldo sem Desconto Associado;MWh;15 Desconto TUSD/TUST;;
+SALDO_ESS;Saldo Mensal de Alívio de ESS;R$;08 Exposições;;
+SALDO_UTIL;Saldo de Energia Incentivada Utilizado;MWh;15 Desconto TUSD/TUST;17 Receita CCEAR;
+SCDE_C;Informação Coletada do canal C do ponto de medição;kWh;01 Medição Física;02 Medição Contábil;SCDE
+SCDE_G;Informação Coletada do canal G do ponto de medição;kWh;01 Medição Física;02 Medição Contábil;SCDE
+SCE;Saldo da Conta de Energia;MWh;18 Energia de Reserva;;
+SCONCAP;Saldo da CONCAP;R$;;27 Reserva de Capacidade;CCEE
+SCONER;Saldo da CONER;R$;;18 Energia de Reserva;CCEE
+SEC_MRE;Energia Secundária do MRE;MWh;04 MRE;;
+SFF_ESS_FUT;Sobra Financeira Final para Alívio das Despesas Futuras com ESS;R$;10 Consolidação;08 Exposições, 12 Recontabilização;
+SFF_FUT_RECONT;Sobra Financeira Final para Alívio das Despesas Futuras para fins de Recontabilização;R$;08 Exposições;09 Encargos;
+SFM_FUT_RECONT;Sobra Financeira do Mês para Alívio das Despesas Futuras para fins de Recontabilização;R$;08 Exposições;09 Encargos, 10 Consolidação;
+SFM_FUT_RECONT_A;Sobra Financeira do Mês para Alívio das Despesas Futuras Ajustado para fins de Recontabilização;R$;09 Encargos;;
+SF_ESS_FUT;Sobra Financeira para Alívio das Despesas Futuras com ESS;R$;09 Encargos;;
+SF_FUT;Sobra Financeira para Alívio das Despesas Futuras;R$;09 Encargos;10 Consolidação;
+SF_LIM;Diferença no Saldo Financeiro Decorrente da Aplicação de Liminares;R$;;12 Recontabilização;CCEE
+SF_MA;Sobra Financeira do Mês Anterior;R$;;09 Encargos, 10 Consolidação;CCEE
+SF_MA_TPAP;Sobra Financeira do Mês Anterior referente ao Total de Penalidades Aplicadas para Alívio do ESS;R$;09 Encargos;10 Consolidação;
+SOBRA_G_MRE;Sobra de Geração do MRE;MWh;04 MRE;;
+SOBRA_S_MRE;Sobra Total de Geração por Submercado;MWh;04 MRE;;
+SOB_EN_DIS_DECL;Sobra de Energia Nova da Distribuidora Declarada;MW médio;;19 MCSD;Agentes
+SPD;Duração de um Período de Comercialização;hora;;02 Medição Contábil, 03 Garantia Física, 05 Contratos, 15 Desconto TUSD/TUST, 24 Risco Hidrológico;CCEE
+SPREAD_CT_MVE;Spread do Contrato resultante do MVE;R$/MWh;26 MVE;;
+SPREAD_CT_MVE_M;Spread do Contrato no mês resultante do MVE;R$/MWh;26 MVE;;
+SPREAD_N_MVE;Spread resultante do Lance do Comprador no MVE;R$/MWh;26 MVE;;
+SZ_MAX;Percentual de Limite Máximo de Sazonalização do Contrato;n.a.;;05 Contratos;CCEE
+SZ_MIN;Percentual de Limite Mínimo de Sazonalização do Contrato;n.a.;;05 Contratos;CCEE
+TAJ_AR;Total de Ajustes Referentes ao Alívio Retroativo;R$;10 Consolidação;;
+TAJ_EF;Total de Ajustes de Exposições Financeiras;R$;08 Exposições;10 Consolidação;
+TAJ_EF_GER;Total de Ajustes referente ao Excedente Financeiro;R$;08 Exposições;;
+TAR_EF;Total de Alívio Retroativo Referente às Exposições Financeiras;R$;10 Consolidação;08 Exposições;
+TAR_EF_RECONT;Total de Alívio Retroativo Referente às Exposições Financeiras para fins de Recontabilização;R$;08 Exposições;10 Consolidação;
+TAR_ENC;Total de Alívio Retroativo Referente ao Pagamento de Encargos;R$;10 Consolidação;09 Encargos;
+TAR_ENC_RECONT_A;Total de Alívio Retroativo Referente ao Pagamento de Encargos Ajustado para fins de Recontabilização;R$;09 Encargos;;
+TCC_ESP_PNL;Total de Contratos de Compra Especial para Apuração de Penalidade;MWh;13 Penalidades;;
+TCC_NESP_PNL;Total de Contratos de Compra Não Especial para Apuração de Penalidade;MWh;13 Penalidades;;
+TCQ_CCEAR;Quantidade Contratada Total de CCEAR, CCGF e CCEN;MWh;08 Exposições;;
+TCV_PNL_ACL;Total de Contratos de Venda, exceto CCEAR e exportação, para Apuração de Penalidade;MWh;13 Penalidades;;
+TCV_PNL_CCEAR;Total de Contratos CCEARs de Venda para Apuração de Penalidade;MWh;13 Penalidades;;
+TCV_PNL_CCEAR_GFIS;Total de Contratos de Venda em Ambiente de Contratação Regulado para Apuração de Penalidade que devem ser lastreado pela Garantia Física Própria;MWh;13 Penalidades;;
+TCV_PNL_CCEAR_LACL;Total de Contratos de Venda em Ambiente de Contratação Regulado que podem ser lastreados com contratos de compra no Ambiente de Contratação Livre;MWh;13 Penalidades;15 Desconto TUSD/TUST;
+TCV_PNL_ESP_CBR;Total de Contratos Bilaterais Regulados de Venda Especial para Apuração de Penalidade;MWh;13 Penalidades;;
+TCV_PNL_NESP_CBR;Total de Contratos Bilaterais Regulados de Venda Não Especial para Apuração de Penalidade;MWh;13 Penalidades;;
+TDP_ESS;Total de Demais Penalidades para Abatimento dos ESS;R$;09 Encargos;10 Consolidação;
+TEF_CCEAR_N;Total de Exposição Financeira Negativa de CCEAR, CCGF e CCEN;R$;08 Exposições;;
+TEF_N_LF;Total de Exposições Negativas Líquidas;R$;08 Exposições;;
+TEF_N_REM_PRE;Total de Exposição Financeira Negativa Remanescente Preliminar;R$;08 Exposições;;
+TEIF;Taxa Equivalente de Interrupções Forçadas;n.a.;;02 Medição Contábil, 27 Reserva de Capacidade;ONS
+TEIP;Taxa Equivalente de Interrupções Programadas;n.a.;;02 Medição Contábil, 27 Reserva de Capacidade;ONS
+TENC_PROD;Total de Encargos Associado ao Produto;R$;10 Consolidação;19 MCSD;
+TEO;Tarifa de Energia de Otimização;R$/MWh;;04 MRE;ANEEL
+TGFIN_AVULSA;Valor da Garantia Financeira Avulsa a ser Aportada pelo Agente;R$;;05 Contratos;CCEE
+TGFIN_AVULSA_AP;Valor da Garantia Financeira Avulsa Aportada pelo Agente;R$;;05 Contratos;Instituições financeiras
+TGFIS;Total da Garantia Física do Agente;MWh;03 Garantia Física;19 MCSD;
+TGFIS_PNL_ESP;Total da Garantia Física Especial Disponível para Apuração de Penalidade de Cada Agente;MWh;13 Penalidades;;
+TGFIS_PNL_NESP;Total da Garantia Física Não Especial Disponível para Apuração de Penalidade de Cada Agente;MWh;13 Penalidades;;
+TGFIS_PNL_USI;Total da Garantia Física Disponível para Apuração de Penalidade de Cada Usina;MWh;13 Penalidades;15 Desconto TUSD/TUST;
+TGF_LNAJU;Total de Garantia Física para fins de Lastro Não Ajustada;MWh;03 Garantia Física;;
+TGF_NAJU;Total de Garantia Física para fins do MRE Não Ajustada;MWh;03 Garantia Física;;
+TGG;Geração Total do Agente;MWh;02 Medição Contábil;06 Balanço Energético, 08 Exposições, 20 Votos;
+TGGC;Consumo de Geração Total do Agente;MWh;02 Medição Contábil;06 Balanço Energético, 07 Comprometimento;
+TMC;Taxa de Câmbio Diária;n.a.;;16 Reajuste CCEAR;
+TMC_REF;Taxa de Câmbio de Referência;n.a.;;16 Reajuste CCEAR;CCEE
+TM_MCP;Total Mensal do Resultado no Mercado de Curto Prazo;R$;10 Consolidação;;
+TM_PAG_MVE;Total de Multas a Pagar por Resolução Contratual no MVE;R$;26 MVE;;
+TM_REC_MVE;Total de Multas a Receber por Rescisão Contratual no MVE;R$;26 MVE;;
+TOGU;Número Total de Unidades Geradoras em Operação Comercial de uma Usina;n.a.;;02 Medição Contábil, 26 MVE;ANEEL
+TOL_ID;Tolerância Sobre a Indisponibilidade;n.a.;;02 Medição Contábil;ANEEL
+TOTAL_EF_N;Total de Exposições Financeiras Negativas;R$;08 Exposições;;
+TOTAL_PREMIO_RISCO_ACR;Total de Prêmio de Risco do ACR;R$;24 Risco Hidrológico;;
+TOT_ALOC_GC;Alocação de Geração Final para cada Carga;MWh;21 AGP;;
+TOT_ALOC_GC_RP;Alocação de Geração Final do Agente Varejista para cada Carga;MWh;21 AGP;;
+TOT_ALOC_PRE;Alocação de Geração Preliminar para cada Carga;MWh;21 AGP;;
+TOT_ALOC_PRE_V;Alocação de Geração Preliminar do Agente Varejista para cada Carga;MWh;21 AGP;;
+TOT_CCC;Valor Total Apurado custeado pela CCC;R$;18 Energia de Reserva;;
+TOT_CP;Consumo Total Participante do Rateio de Perdas;MWh;02 Medição Contábil;18 Energia de Reserva, 19 MCSD;
+TOT_DESP_ONS;Totalidade dos despachos estabelecidos na programação diária e tempo real pelo ONS;MWh;;27 Reserva de Capacidade;ONS
+TOT_EFE_PAG_MVE;Total Efetivo para Pagamento no MVE;R$;;26 MVE;CCEE
+TOT_EMCP_CED;Efeito Total no Mercado de Curto Prazo Deduzido do Cedente;R$;18 Energia de Reserva;;
+TOT_EMCP_CES;Efeito Total no Mercado de Curto Prazo Creditado ao Cessionário;R$;18 Energia de Reserva;;
+TOT_ER;Valor Total Apurado de Energia de Reserva;R$;18 Energia de Reserva;;
+TOT_GF_PROD;Total de Garantia Física Comprometida com Produtos;MW médio;07 Comprometimento;13 Penalidades, 17 Receita CCEAR, 26 MVE;
+TOT_GP;Geração Total Participante do Rateio de Perdas;MWh;02 Medição Contábil;17 Receita CCEAR;
+TOT_LIQ_MVE;Total a Liquidar no MVE;R$;26 MVE;;
+TOT_LIQ_PAG;Total Líquido de Pagamentos na Liquidação da Energia de Reserva;R$;18 Energia de Reserva;;
+TOT_M_EMCP_CONER;Efeito Total no Mercado de Curto Prazo Repassado à CONER por Cessionário;R$;18 Energia de Reserva;;
+TOT_PEN_RCAP;Total de Penalidades aplicada a usina comprometida com LRCAP;R$;27 Reserva de Capacidade;;
+TOT_RCAP;Valor Total Apurado de Reserva de Capacidade;R$;27 Reserva de Capacidade;;
+TOT_VOT;Quantidade Total de Votos do Agente;n.a.;20 Votos;;
+TOT_VOT_RP;Total de Votos para Rateio Proporcional;n.a.;;20 Votos;CCEE
+TOT_VOT_RU;Total de Votos Uniformes definidos pela CCEE;n.a.;;20 Votos;CCEE
+TPAP_ESS;Total de Penalidades Aplicadas para Alívio do ESS;R$;09 Encargos;10 Consolidação;
+TPA_EF_CCEAR;Total de Penalidade para Atendimento às Exposições Negativas de CCEAR, CCGF e CCEN;R$;08 Exposições;;
+TPEN_PAG;Total de Penalidades Pagas;R$;10 Consolidação;12 Recontabilização;
+TPILE_EF;Total de Penalidade por Insuficiência de Lastro de Energia;R$;08 Exposições;10 Consolidação;
+TPILP_EF;Total de Penalidade por Insuficiência de Lastro de Potência;R$;08 Exposições;10 Consolidação;
+TP_ENC_AR;Total de Pagamentos de Encargos Passível de Alívio Retroativo;R$;09 Encargos;10 Consolidação;
+TQM_REF_MV;Limite regulatório mensal para registro de contratos de comercializadores tipo 2;MW médio;;05 Contratos;ANEEL
+TRC;Consumo Total do Agente;MWh;02 Medição Contábil;00 PLD, 05 Contratos, 06 Balanço Energético, 08 Exposições, 09 Encargos, 10 Consolidação, 13 Penalidades, 15 Desconto TUSD/TUST, 19 MCSD, 20 Votos;
+TRC_AGREG_DIS_A;Consumo Total Agregado a ser Abatido do Perfil de Agente de Distribuição;MWh;02 Medição Contábil;09 Encargos;
+TRC_AGREG_VAR;Consumo Total Agregado no Perfil Varejista de Medição Simplificada;MWh;02 Medição Contábil;09 Encargos;
+TRC_ATR_SUSP;Consumo Total das Cargas Sinalizadas na Situação de Atraso de Suspensão;MWh;02 Medição Contábil;09 Encargos, 10 Consolidação, 18 Energia de Reserva;
+TRC_ATR_SUSP_CL;Consumo Total a ser Abatido do Consumidor ou Representante Varejista pelo Atraso de Suspensão;MWh;02 Medição Contábil;09 Encargos;
+TRC_ATR_SUSP_DIS_A;Consumo Total a ser Acrescido à Carga do Perfil de Agente de Distribuição pelo Atraso de Suspensão;MWh;02 Medição Contábil;09 Encargos;
+TRC_CAT_CL;Total de Consumo Cativo do Consumidor Livre;MWh;02 Medição Contábil;09 Encargos;
+TRC_CAT_D_G;Total de Consumo Cativo Associado ao Distribuidor ou Gerador;MWh;02 Medição Contábil;;
+TRC_EER;Consumo de Referência Final para apuração do EER;MWh;18 Energia de Reserva;;
+TRC_EER_AGREG_D;Consumo de Referência Agregado para apuração do EER para Distribuição;MWh;18 Energia de Reserva;;
+TRC_EER_AGREG_V;Consumo de Referência Agregado para apuração do EER para Varejista;MWh;18 Energia de Reserva;;
+TRC_EER_TOT;Consumo Total de Referência para apuração do EER;MWh;18 Energia de Reserva;;
+TRC_ESS;Consumo de Referência para Pagamento de Encargos de Serviços do Sistema;MWh;09 Encargos;10 Consolidação, 27 Reserva de Capacidade;
+TRC_H;Consumo Total Horário do Agente;MWh;02 Medição Contábil;26 MVE;
+TRC_LIQ;Consumo Líquido de Referência Agente;MWh;10 Consolidação;;
+TRC_PNL;Consumo Total do agente para Apuração de Penalidade;MWh;13 Penalidades;;
+TRC_SEG_ENER;Consumo de Referência para Pagamento de Encargo Segurança Energética;MWh;09 Encargos;;
+TRDA_ESS;Total de Recurso Disponível para Alívio de ESS;R$;09 Encargos;;
+TRD_EFA;Total de Recurso Disponível para Alívio de Exposições Anteriores;R$;08 Exposições;;
+TRESS_PROD;Total de Ressarcimentos;R$;17 Receita CCEAR;;
+TRUC_EFA;Total de Recursos Utilizados para Compensação de Exposições Negativas do Mês Anterior;R$;08 Exposições;;
+TRU_ESS;Total de Recursos Utilizados para Alívio de ESS;R$;08 Exposições;09 Encargos;
+TSA;Tarifa de Serviços Ancilares;R$/MVArh;;09 Encargos;ANEEL
+T_ESS;Total de Encargos de Serviços do Sistema;R$;09 Encargos;08 Exposições;
+T_EXCED_MRE;Excedente Total do MRE;MWh;04 MRE;;
+T_GMRE;Geração Total Mensal de Usinas Participantes do MRE;MWh;03 Garantia Física;;
+T_OFF_CER;Tempo mínimo de permanência na condição desligado;hora;;18 Energia de Reserva;ONS
+T_OFF_RCAP;Tempo mínimo de permanência na condição desligado;hora;;27 Reserva de Capacidade;ONS
+T_ON_CER;Tempo mínimo de permanência na condição ligado;hora;;18 Energia de Reserva;ONS
+T_ON_RCAP;Tempo mínimo de permanência na condição ligado;hora;;27 Reserva de Capacidade;ONS
+UNIT;Geração Verificada pelo Operador do Sistema por Unit Commitment;MWh;;07 Comprometimento, 09 Encargos;ONS
+UXP_GLF;Fator de Rateio de Perdas de Geração Associado à Usina;n.a.;02 Medição Contábil, 07 Comprometimento;03 Garantia Física, 05 Contratos, 09 Encargos, 10 Consolidação, 13 Penalidades, 15 Desconto TUSD/TUST, 17 Receita CCEAR, 18 Energia de Reserva, 23 Cotas, 24 Risco Hidrológico, 26 MVE;
+VAC_RC_GP_MVE;Valor de Acionamento para Recisão Contratual referente a Garantia de Participação no MVE;R$;26 MVE;;
+VA_DH_INFLEX;Valor Ajustado do Deslocamento Hidráulico de Inflexibilidade;R$/MWh;09 Encargos;;
+VA_ESS;Valor Ajustado dos Demais Encargos de Serviços do Sistema;R$/MWh;09 Encargos;;
+VA_IMP;Valor Ajustado dos Encargos de Importação do Sistema;R$/MWh;09 Encargos;;
+VA_OSA_USI;Valor Ajustado dos Encargos de Outros Serviços Ancilares para Usinas do Sistema;R$/MWh;09 Encargos;;
+VA_RESPOP;Valor Ajustado do Encargo para Atendimento ao Despacho Complementar para Manutenção da Reserva de Potência Operativa;R$/MWh;09 Encargos;;
+VCARV;Valor a ser Pago ou Recebido do Empreendimento Térmico a Carvão;R$;18 Energia de Reserva;;
+VEC_RF;Valor da Energia Comprometida com a Receita Fixa;R$/MWh;18 Energia de Reserva;;
+VEOL;Valor a ser Pago ou Recebido do Empreendimento Eólico;R$;18 Energia de Reserva;;
+VET_SALDO_UTIL;Vetor do Saldo Incentivado Utilizado;MWh;15 Desconto TUSD/TUST;;
+VE_ESS;Valor dos Encargos de Serviços do Sistema Não Ajustado;R$/MWh;09 Encargos;;
+VE_IMP;Valor dos Encargos de Importação;R$/MWh;09 Encargos;;
+VE_OSA_DCON;Valor do Encargo de Outros Serviços Ancilares para Distribuidoras e Consumidores;R$/MWh;09 Encargos;;
+VE_OSA_USI;Valor do Encargo de Outros Serviços Ancilares para Usinas;R$/MWh;09 Encargos;;
+VE_RESPOP;Valor do Encargo para Atendimento ao Despacho Complementar para Manutenção da Reserva de Potência Operativa;R$/MWh;09 Encargos;;
+VHIDRO;Valor a ser Pago ou Recebido do Empreendimento PCH ou CGH;R$;18 Energia de Reserva;;
+VID_PROD;Valor Inadimplido do Cessionário por Produto;R$;19 MCSD;;
+VID_PROD_P2;Valor Inadimplido do Cessionário por Produto;R$;19 MCSD;;
+VID_PROD_P3;Valor Inadimplido do Cessionário por Produto;R$;19 MCSD;;
+VID_TOT;Valor Inadimplido do Cessionário;R$;;19 MCSD;CCEE
+VID_TOT_P2;Valor Inadimplido do Cessionário;R$;;19 MCSD;CCEE
+VID_TOT_P3;Valor Inadimplido do Cessionário;R$;;19 MCSD;CCEE
+VLR_AP_GP_MVE;Valor Aportado de Garantia de Participação no MVE;R$;;26 MVE;Agentes
+VLR_DEV_GP_MVE;Valor Devolvido de Garantia de Participação no MVE;R$;26 MVE;;
+VLR_GC_TOT;Valor de Garantia de Fiel Cumprimento Total;R$;26 MVE;;
+VLR_REF_GP;Valor de Referência de Garantia de Participação no MVE;R$/MWh;;26 MVE;ANEEL
+VL_CONTRIB;Valor da Contribuição Associativa Mensal do agente;R$;20 Votos;;
+VL_CONTRIB_ADD;Valor da Contribuição Associativa referente a parcela Adicional;R$;20 Votos;;
+VL_CONTRIB_MIN;Valor da Contribuição Associativa referente a parcela Mínima;R$;;20 Votos;CCEE
+VOT_RP_AJ;Quantidade de Votos do Rateio Proporcional Ajustado;n.a.;20 Votos;;
+VOT_RU;Quantidade de Votos do Rateio Uniforme;n.a.;20 Votos;;CCEE
+VP_COMB;Variação Percentual do Combustível;n.a.;16 Reajuste CCEAR;;
+VP_IPCA;Variação Percentual do IPCA;n.a.;16 Reajuste CCEAR;17 Receita CCEAR;
+VRRH_ACR;Valor de Repasse do Risco Hidrológico do ACR;R$;24 Risco Hidrológico;10 Consolidação;
+VSOL;Valor a ser Pago ou Recebido do Empreedimento Solar;R$;18 Energia de Reserva;;
+VTL_CCEN;Valor Total a Liquidar associado ao CCEN;R$;23 Cotas;;
+VTL_CCGF;Valor Total a Liquidar referente aos CCGFs;R$;23 Cotas;;
+V_CUSTO_IMP;Valoração do Custo da diferença de energia entre a Importação efetiva e a definida pelo ONS;R$;09 Encargos;;
+V_CUSTO_IMP_A;Valoração do Custo Total das diferenças de energia entre a Importação efetiva e a definida pelo ONS;R$;09 Encargos;;
+V_CUSTO_IMP_M;Valor referente aos Custos por razão de Importação energética;R$;09 Encargos;;
+V_CUSTO_IMP_SS;Valoração do Custo de energia de Importação Sem Substituição;R$;09 Encargos;;
+V_HORAS;Quantidade de Horas da Vigência;hora;;05 Contratos, 26 MVE;CCEE
+V_HORAS_GC;Número de Horas de referência para fins de Garantia de Fiel Cumprimento;hora;;26 MVE;CCEE
+V_INAD;Valor da Inadimplência;R$;;10 Consolidação, 11 Liquidação, 13 Penalidades;CCEE
+V_MVE_PRE;Montante Preliminar da Vigência;MWh;26 MVE;;
+V_REC_H_RD;Valor Horário a ser recebido pelo agente que participa da Redução de Resposta da Demanda;R$;25 Resposta da Demanda;09 Encargos;
+V_TOT_LIQUI;Valor Total a ser Liquidado;R$;11 Liquidação;18 Energia de Reserva;
+XA_DH;Despacho Associado ao Deslocamento Hidráulico;MWh;;09 Encargos;ONS
+XP_CLF;Fator de Rateio de Perdas de Consumo;n.a.;02 Medição Contábil;18 Energia de Reserva, 19 MCSD;
+XP_GLF;Fator de Rateio de Perdas de Geração;n.a.;02 Medição Contábil;09 Encargos, 17 Receita CCEAR;

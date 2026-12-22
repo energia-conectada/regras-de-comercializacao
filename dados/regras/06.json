@@ -1,0 +1,84 @@
+{
+ "caderno": "06",
+ "pdf": "06 - Balanço Energético_2026.1.0_JAN.pdf",
+ "paginas": 10,
+ "registros": [
+  {
+   "tipo": "entrada",
+   "etapa": "Cálculo do Balanço Energético",
+   "pagina": 9,
+   "caderno": "06",
+   "nome": "Consumo Total do Agente",
+   "sigla": "TRC<sub>a,s,j</sub>",
+   "sigla_base": "TRC",
+   "descricao": "Informação consolidada correspondente ao consumo de cada perfil de agente “a” no submercado “s” para o período de comercialização “j”",
+   "unidade": "MWh",
+   "fornecedor": "Medição Contábil (Consolidação de Informações Ajustadas de Geração e Consumo)",
+   "valores_possiveis": "Positivos ou Zero"
+  },
+  {
+   "tipo": "entrada",
+   "etapa": "Cálculo do Balanço Energético",
+   "pagina": 9,
+   "caderno": "06",
+   "nome": "Consumo de Geração Total do Agente",
+   "sigla": "TGGC<sub>a,s,j</sub>",
+   "sigla_base": "TGGC",
+   "descricao": "Informação consolidada correspondente ao consumo da geração de cada perfil de agente “a” no submercado “s” (Sul, Sudeste/Centro-Oeste, Norte e Nordeste) para o período de comercialização “j”",
+   "unidade": "MWh",
+   "fornecedor": "Medição Contábil (Consolidação de Informações Ajustadas de Geração e Consumo)",
+   "valores_possiveis": "Positivos ou Zero"
+  },
+  {
+   "tipo": "entrada",
+   "etapa": "Cálculo do Balanço Energético",
+   "pagina": 9,
+   "caderno": "06",
+   "nome": "Posição Contratual Líquida",
+   "sigla": "PCL<sub>a,s,j</sub>",
+   "sigla_base": "PCL",
+   "descricao": "Corresponde à resultante da diferença entre os contratos de venda e de compra em que o perfil de agente “a” é contraparte. A Posição Contratual Líquida é calculada por submercado “s” e por período de comercialização “j”. Valores positivos indicam uma posição vendedora enquanto valores negativos correspondem a uma posição compradora de energia elétrica.",
+   "unidade": "MWh",
+   "fornecedor": "Contratos (Determinação da Posição Contratual Líquida)",
+   "valores_possiveis": "Positivos, Negativos ou Zero"
+  },
+  {
+   "tipo": "entrada",
+   "etapa": "Cálculo do Balanço Energético",
+   "pagina": 9,
+   "caderno": "06",
+   "nome": "Geração Total do Agente",
+   "sigla": "TGG<sub>a,s,j</sub>",
+   "sigla_base": "TGG",
+   "descricao": "Informação consolidada de geração de cada perfil de agente “a” no submercado “s” (Sul, Sudeste/Centro-Oeste, Norte e Nordeste) para o período de comercialização “j”",
+   "unidade": "MWh",
+   "fornecedor": "Medição Contábil (Consolidação de Informações Ajustadas de Geração e Consumo)",
+   "valores_possiveis": "Positivos ou Zero"
+  },
+  {
+   "tipo": "entrada",
+   "etapa": "Cálculo do Balanço Energético",
+   "pagina": 9,
+   "caderno": "06",
+   "nome": "Consolidação do Resultado do MRE",
+   "sigla": "MRE<sub>a,s,j</sub>",
+   "sigla_base": "MRE",
+   "descricao": "Corresponde à totalização dos ajustes aplicados às usinas, participantes do MRE, do perfil de agente “a”, para cada submercado “s”, no período de comercialização “j”",
+   "unidade": "MWh",
+   "fornecedor": "MRE (Cálculo dos Ajustes Totais do MRE)",
+   "valores_possiveis": "Positivos, Negativos ou Zero"
+  },
+  {
+   "tipo": "saida",
+   "etapa": "Cálculo do Balanço Energético",
+   "pagina": 10,
+   "caderno": "06",
+   "nome": "Balanço Energético do Agente",
+   "sigla": "NET<sub>a,s,j</sub>",
+   "sigla_base": "NET",
+   "descricao": "Consolidação das diferenças entre os valores medidos de geração e consumo versus os volumes comercializados verificados em cada perfil de agente “a”, por submercado “s” (Sul, Sudeste/Centro-Oeste, Norte e Nordeste) e por período de comercialização “j” de um ciclo contábil",
+   "unidade": "MWh",
+   "valores_possiveis": "Positivos, Negativos ou Zero"
+  }
+ ]
+}

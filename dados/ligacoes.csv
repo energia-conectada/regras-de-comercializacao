@@ -1,0 +1,226 @@
+﻿de;para;tipo;siglas
+00 PLD;05 Contratos;caderno;PLD
+00 PLD;07 Comprometimento;caderno;PLD
+00 PLD;08 Exposições;caderno;PLD
+00 PLD;09 Encargos;caderno;PLD, PLD_X
+00 PLD;10 Consolidação;caderno;PLD
+00 PLD;13 Penalidades;caderno;PLD
+00 PLD;17 Receita CCEAR;caderno;PLD
+00 PLD;18 Energia de Reserva;caderno;PLD
+00 PLD;19 MCSD;caderno;PLD
+00 PLD;23 Cotas;caderno;PLD
+00 PLD;24 Risco Hidrológico;caderno;PLD
+00 PLD;25 Resposta da Demanda;caderno;PLD
+01 Medição Física;02 Medição Contábil;caderno;M0_C, M0_G, M1_G, M_C, M_G, M_C_PRB, M_G_PRB
+02 Medição Contábil;00 PLD;caderno;TRC
+02 Medição Contábil;03 Garantia Física;caderno;UXP_GLF, G, F_DISP, ID, F_PDI, F_PDI_GF, F_PRC_GF, F_COMERCIAL, F_SUSPENSA, CAP_A, DISP_VV, FC_MRE, GF_MRE, MGFIS
+02 Medição Contábil;04 MRE;caderno;G
+02 Medição Contábil;05 Contratos;caderno;TRC, MED_G, UXP_GLF, G, GFT, RC_AL, ID_REF, F_PDI, F_PDI_GF
+02 Medição Contábil;06 Balanço Energético;caderno;TRC, TGG, TGGC
+02 Medição Contábil;07 Comprometimento;caderno;UXP_GLF, CGF, G, GFT, TGGC, F_PDI, F_PDI_GF, F_COMERCIAL
+02 Medição Contábil;08 Exposições;caderno;TRC, G, TGG
+02 Medição Contábil;09 Encargos;caderno;TRC, MED_G, UXP_GLF, XP_GLF, G, GFT, RC, RC_AL, TRC_CAT_CL, TRC_AGREG_DIS_A, TRC_AGREG_VAR, TRC_ATR_SUSP, TRC_ATR_SUSP_CL, TRC_ATR_SUSP_DIS_A, F_PDI, F_PDI_GF, ESR, F_COMERCIAL
+02 Medição Contábil;10 Consolidação;caderno;TRC, UXP_GLF, CGF, G, TRC_ATR_SUSP, F_PDI, F_COMERCIAL, G_DOMP
+02 Medição Contábil;13 Penalidades;caderno;TRC, UXP_GLF, GFT, RC, RC_AL, F_DISP, F_PDI_GF, F_PRC_GF, F_COMERCIAL, CAP_A, F_PEN_LESP
+02 Medição Contábil;15 Desconto TUSD/TUST;caderno;TRC, MED_G, UXP_GLF, G, RC, F_DISP, F_PDI_GF, F_PRC_GF, F_COMERCIAL, CAP_A, F_PEN_TUSD, CAP_ANT_AMP
+02 Medição Contábil;17 Receita CCEAR;caderno;TOT_GP, UXP_GLF, XP_GLF, G, ID_REF, F_PDI, F_COMERCIAL, F_SUSPENSA, CAP_A, F_PEN_TUSD
+02 Medição Contábil;18 Energia de Reserva;caderno;MED_G, TOT_CP, UXP_GLF, XP_CLF, G, RC, RC_AL, RC_CAT, TRC_ATR_SUSP, F_DISP, F_PDI, F_PDI_GF, F_COMERCIAL, F_SUSPENSA, CAP_A
+02 Medição Contábil;19 MCSD;caderno;TRC, TOT_CP, XP_CLF
+02 Medição Contábil;20 Votos;caderno;TRC, TGG
+02 Medição Contábil;21 AGP;caderno;MED_C, G, GFT, F_PEN_LESP, F_PEN_TUSD
+02 Medição Contábil;23 Cotas;caderno;UXP_GLF, G, F_SUSPENSA
+02 Medição Contábil;24 Risco Hidrológico;caderno;UXP_GLF, G, F_DISP, F_PDI_GF, DISP_VV, GF_MRE
+02 Medição Contábil;25 Resposta da Demanda;caderno;MED_C
+02 Medição Contábil;26 MVE;caderno;UXP_GLF, F_DISP, F_PDI_GF, F_PRC_GF, F_COMERCIAL, F_PEN_LESP, TRC_H
+02 Medição Contábil;27 Reserva de Capacidade;caderno;MED_G, CAP_A
+03 Garantia Física;02 Medição Contábil;caderno;QM_GF_LAS
+03 Garantia Física;04 MRE;caderno;GMRE, GFIS_2
+03 Garantia Física;05 Contratos;caderno;MGFIS_M, F_MRE, F_MRE_P
+03 Garantia Física;07 Comprometimento;caderno;GFIS
+03 Garantia Física;08 Exposições;caderno;MGFIS_M, GFIS_RB, MONT_REF_TEX_MRE
+03 Garantia Física;10 Consolidação;caderno;GFIS_2
+03 Garantia Física;13 Penalidades;caderno;GFIS
+03 Garantia Física;15 Desconto TUSD/TUST;caderno;GFIS_DT, MAX_MED_G
+03 Garantia Física;17 Receita CCEAR;caderno;GFIS
+03 Garantia Física;19 MCSD;caderno;TGFIS
+03 Garantia Física;21 AGP;caderno;GFIS
+03 Garantia Física;22 Penalidade Reserva;caderno;GFIS
+03 Garantia Física;24 Risco Hidrológico;caderno;F_MRE_P, GMRE
+04 MRE;05 Contratos;caderno;FLUXO_MRE
+04 MRE;06 Balanço Energético;caderno;MRE
+04 MRE;07 Comprometimento;caderno;FLUXO_MRE_S
+04 MRE;08 Exposições;caderno;GFIS_3, DSEC_P, COBGFIS_P, COBGFIS_PS, COBSEC_P, COBSEC_PS
+04 MRE;09 Encargos;caderno;FLUXO_MRE
+04 MRE;10 Consolidação;caderno;DSEC_P, COMPENSAÇÃO_MRE
+04 MRE;20 Votos;caderno;MRE
+04 MRE;21 AGP;caderno;FLUXO_MRE
+05 Contratos;02 Medição Contábil;caderno;G_SEG_ENER_ATIV, MONT_PFA
+05 Contratos;06 Balanço Energético;caderno;PCL
+05 Contratos;07 Comprometimento;caderno;CQ, F_MODVC, QM, CQ_PRE, EAPS_CQ_EFE_GFIN, PASSOC_CCEAR
+05 Contratos;08 Exposições;caderno;CQ, PCL
+05 Contratos;10 Consolidação;caderno;CQ
+05 Contratos;13 Penalidades;caderno;CQ, QM, CQ_EFE_GFIN, LOTF
+05 Contratos;15 Desconto TUSD/TUST;caderno;CQ
+05 Contratos;16 Reajuste CCEAR;caderno;QM
+05 Contratos;17 Receita CCEAR;caderno;CQ, QM, F_AJU_C, F_POT_E, CQ_PRE, CQ_EFE_GFIN, CQ_EFE_TP2, EAPS_CQ_EFE_GFIN, OBE_PROD_EFE_GFIN, MCP_GFIN_CCEAR
+05 Contratos;18 Energia de Reserva;caderno;G_SEG_ENER_ATIV, G_PROD
+05 Contratos;19 MCSD;caderno;CQ, QM, QA
+05 Contratos;20 Votos;caderno;CQ
+05 Contratos;21 AGP;caderno;QM
+05 Contratos;26 MVE;caderno;QM, TOT_GF_PROD
+06 Balanço Energético;08 Exposições;caderno;NET
+06 Balanço Energético;10 Consolidação;caderno;NET
+06 Balanço Energético;19 MCSD;caderno;NET
+07 Comprometimento;05 Contratos;caderno;CQ_EAPS, OBE_PROD
+07 Comprometimento;08 Exposições;caderno;CQ_EAPS, OBE_PROD, G_CCGF, CG_CCGF, CG_CCEN, G_CCEN, G_CTR
+07 Comprometimento;09 Encargos;caderno;G_DOMP, G_RESPOP
+07 Comprometimento;10 Consolidação;caderno;OBE_PROD, G_INF_ACL_DOMP, G_DOMP, G_CCGF, CG_CCGF, CG_CCEN, G_CCEN, G_CCGF_TOT, G_INFLEX, PCG_PROD, G_PROD, G_CTR, PC_PROD, AJU_PARC_DOMP, DISP_MAX_APU, EAPS, G_PROD_DOMP, OBE_PROD_CPF, G_INF_ACL_DOMP_AJU, F_CPROD
+07 Comprometimento;13 Penalidades;caderno;GF_PROD, TOT_GF_PROD, PCGF_PROD
+07 Comprometimento;16 Reajuste CCEAR;caderno;G_INFLEX
+07 Comprometimento;17 Receita CCEAR;caderno;CQ_EAPS, OBE_PROD, DISP_MAX_AJU, G_DISP, G_INFLEX_TOT, F_INFLEX, G_INFLEX, INFLEX_CTR_A, GF_PROD, PCGFP_PROD, PCG_PROD, TOT_GF_PROD, G_TOT_CCEAR, PC_PROD, GM_PROD_CCEAR, QA_NG, BANCO_TEIF_PROD, AJU_PARC_DOMP, ENER_PASS_IF_PROD, G_PROD_DOMP, INFLEX_P, QEC_CCEAR, QDC_SA, EF_GRAR, MA_PROD, PCGF_PROD, F_COMERCIAL_ARB, INFLEX_MOD_P, DISP_MAX_AU
+07 Comprometimento;18 Energia de Reserva;caderno;DISP_MAX_AJU, INFLEX_MOD_ONS_AJU, G_DOMP, G_INF_NDOMP, GFT_APTA, G_INFLEX, GF_PROD, PCGFP_PROD, G_PROD, G_DISP_ACL, GFIS_ACL_M, PC_PROD, GM_PROD_CER, F_IND_P_LRC, EF_GRAR_CER, MA_PROD_CER, G_DISP_REG_CER
+07 Comprometimento;19 MCSD;caderno;CQ_EAPS, G_CTR
+07 Comprometimento;20 Votos;caderno;OBE_PROD, G_CCGF, CG_CCGF, CG_CCEN, G_CCEN, G_PROD, EAPS, F_CPROD
+07 Comprometimento;21 AGP;caderno;G_PROD
+07 Comprometimento;22 Penalidade Reserva;caderno;GF_PROD, PCGFP_PROD
+08 Exposições;09 Encargos;caderno;SFM_FUT_RECONT, TRU_ESS, PAG_SALDO_ESS, SFF_FUT_RECONT
+08 Exposições;10 Consolidação;caderno;AJ_AEFA, SFM_FUT_RECONT, TAR_EF_RECONT, EF_N_LF, TPILP_EF, TPILE_EF, TAJ_EF
+08 Exposições;19 MCSD;caderno;FPC
+08 Exposições;26 MVE;caderno;FPC
+09 Encargos;08 Exposições;caderno;T_ESS
+09 Encargos;10 Consolidação;caderno;ENC_CONST_OFF, TRC_ESS, TDP_ESS, ENCARGOS, P_ESS_ATR_SUSP, R_ENC_SR, R_ENC_DH_G, RD_AR12, TP_ENC_AR, QEA_REST_OP, E_DESC, P_SE_ATR_SUSP, SF_FUT, SF_MA_TPAP, TPAP_ESS
+09 Encargos;17 Receita CCEAR;caderno;G_REC_ESS, QEA_REST_OP
+09 Encargos;18 Energia de Reserva;caderno;G_REC_ESS, QEA_REST_OP
+09 Encargos;20 Votos;caderno;QM_CER
+09 Encargos;27 Reserva de Capacidade;caderno;TRC_ESS
+10 Consolidação;05 Contratos;caderno;RESULTADO
+10 Consolidação;08 Exposições;caderno;TAR_EF, SFF_ESS_FUT, RU_AR_ENC
+10 Consolidação;09 Encargos;caderno;TAR_ENC
+10 Consolidação;11 Liquidação;caderno;RESULTADO, RES_EXCD_ER
+10 Consolidação;12 Recontabilização;caderno;RESULTADO, SFF_ESS_FUT, TPEN_PAG
+10 Consolidação;17 Receita CCEAR;caderno;LIM_ENC_PROD
+10 Consolidação;18 Energia de Reserva;caderno;G_PROD_MOD, LIM_G_PROD
+10 Consolidação;19 MCSD;caderno;G_PROD_LIQ, TENC_PROD
+11 Liquidação;05 Contratos;caderno;AJU_INAD_DSS
+11 Liquidação;18 Energia de Reserva;caderno;V_TOT_LIQUI
+12 Recontabilização;10 Consolidação;caderno;F_DIF_SF_TPAP
+13 Penalidades;15 Desconto TUSD/TUST;caderno;CQ_CCEAR_LAS, TGFIS_PNL_USI
+13 Penalidades;22 Penalidade Reserva;caderno;NILEA_CER
+15 Desconto TUSD/TUST;17 Receita CCEAR;caderno;GFIS_DT, RECURSO_EI, REQUISITO_EI, SALDO_UTIL
+16 Reajuste CCEAR;10 Consolidação;caderno;ICB_A
+16 Reajuste CCEAR;17 Receita CCEAR;caderno;ICB_A, CVU_COMB_AP_D, CVU_DC_AP_D, RFIX_U, INFLEX_M_EPE_PROD, RFIX_CCEAR_AA, RFIX_CCEAR_QD
+16 Reajuste CCEAR;18 Energia de Reserva;caderno;PCOMB, PRCOMB, CVU_CER
+16 Reajuste CCEAR;19 MCSD;caderno;ICB_A, PV_CCEAR_FINAL, PV_CCEAR
+17 Receita CCEAR;05 Contratos;caderno;GFIN_CCEAR
+17 Receita CCEAR;07 Comprometimento;caderno;F_RC, F_IND_P, F_PFOC, INFLEX_MOD_PE, INFLEX_M_PROD
+17 Receita CCEAR;10 Consolidação;caderno;F_RC
+17 Receita CCEAR;13 Penalidades;caderno;CVU_P
+17 Receita CCEAR;15 Desconto TUSD/TUST;caderno;REC_SALDO_GFIS_U, REC_SALDO_RDESC
+17 Receita CCEAR;16 Reajuste CCEAR;caderno;VP_IPCA
+17 Receita CCEAR;18 Energia de Reserva;caderno;REC_SALDO_GFIS_U
+17 Receita CCEAR;19 MCSD;caderno;F_RC, ICB_A, PV_CCEAR_FINAL, P2_RV, P3_RV, P1_RV, RVT_M
+17 Receita CCEAR;20 Votos;caderno;DSP_NG_PROD
+18 Energia de Reserva;10 Consolidação;caderno;ESTM_PFER, EXCD_CONER, F_EER, EER_ATR_SUSP
+18 Energia de Reserva;22 Penalidade Reserva;caderno;RVET, RF_CER_M, RF, RFAM_CER
+19 MCSD;05 Contratos;caderno;CEN_SUB_QUANT, CEN_SUB_DISP, F_TOT_CEN_QUANT, F_TOT_CEN_DISP
+19 MCSD;10 Consolidação;caderno;MCSD_XP
+19 MCSD;13 Penalidades;caderno;ENRG_MCSD_XP
+20 Votos;11 Liquidação;caderno;PERCENT_VOTOS, FP_E_RP
+21 AGP;05 Contratos;caderno;PGDA, PGDA_V
+21 AGP;09 Encargos;caderno;PGDA, PGDA_V
+21 AGP;13 Penalidades;caderno;PGDA
+24 Risco Hidrológico;09 Encargos;caderno;AJUSTE_MRE_RRH, GFIS_2_RRH, MONT_CVR, QM_GF_RRH
+24 Risco Hidrológico;10 Consolidação;caderno;VRRH_ACR
+25 Resposta da Demanda;09 Encargos;caderno;V_REC_H_RD, R_ENC_RD
+ANEEL;00 PLD;fonte externa;PLD_MIN, PLD_MAX_EST, PLD_MAX_H
+ANEEL;02 Medição Contábil;fonte externa;F_TRC_FAT, TOGU, PRAZO_AMP, REQ_MRE, REQ_VINC_GF, TOL_ID
+ANEEL;03 Garantia Física;fonte externa;LIM_MAX_GF, LIM_MIN_GF
+ANEEL;04 MRE;fonte externa;TEO
+ANEEL;05 Contratos;fonte externa;F_TRC_FAT, QP_IT, M_A_PFA, QA, F_CCGF, F_PCA, PMAX, F_POT_REF, TQM_REF_MV
+ANEEL;07 Comprometimento;fonte externa;F_CCGF, F_CCEN, OBE_PROD_C, DISP_MAX
+ANEEL;09 Encargos;fonte externa;PLD_MAX_EST, RART, RSEP, RCUE, RISA, RCAG, TSA, F, RSEP_D
+ANEEL;10 Consolidação;fonte externa;QP_IT, F_CCGF, F_CCEN, DISP_MAX
+ANEEL;13 Penalidades;fonte externa;EXP_INV
+ANEEL;15 Desconto TUSD/TUST;fonte externa;PERC_DESC, PERC_DESC_AMP
+ANEEL;16 Reajuste CCEAR;fonte externa;CVU_COMB, CVU_DC, RFIX_LEILAO_D, CT_COMB, CTA_COMB_D, CVU_LEILAO, INFLEX_PROD, PCVU_COMB, FCONV, INFLEX, PRECO_CCEAR, PV_LEILAO, GAS_PPT, PDCOMB, ICB, CVU_S
+ANEEL;17 Receita CCEAR;fonte externa;PLD_MIN, PLD_MAX_EST, DISP_MAX, PRECO_CCEAR, ENF_DTF_ANEEL, ENF_DTQ_ANEEL, QUOTA_CCC, QUOTA_CDE
+ANEEL;18 Energia de Reserva;fonte externa;PLD_MIN, FCONV, PV_CER, QANG_INV_ANEEL, RF_CER, ENF_DT_ANEEL, INFLEX_PROD_CER, P_OM, P_POT, R_CI
+ANEEL;19 MCSD;fonte externa;PMAX, EXP_INV, RFIX_LEILAO_D, QAPOT_CCEAR, QARED4_CCEAR, QAPOTRED4_CCEAR
+ANEEL;20 Votos;fonte externa;LIM_VOT
+ANEEL;22 Penalidade Reserva;fonte externa;ENFA_DT
+ANEEL;23 Cotas;fonte externa;QA, F_CCGF, F_CCEN, RBO_L, ENC_UDT, ENC_CONEX, ENC_O, ENC_INA, GAG_L, GAG_AD, AJ_INDISP, CFURH, RF_CCEN, P_CI, ENF_IR
+ANEEL;24 Risco Hidrológico;fonte externa;F, C, MONT_RRH_ACR, MONT_RRH_ACR_P, PREMIO_UNIT
+ANEEL;26 MVE;fonte externa;TOGU, LIM_MVE, LIM_MVE_VIG, F_MRES_CT, PERC_MULTA_INAD_MVE, VLR_REF_GP
+Agentes;02 Medição Contábil;fonte externa;Q_REG, QM_REG, MUSDT, CON_I_GF, E_PERDAS_SMI
+Agentes;03 Garantia Física;fonte externa;GF_SAZ_LAS, GF_SAZ
+Agentes;05 Contratos;fonte externa;CQ_LAEP, MV, LMAXV, LMINV, QM, M_SAZO_PFA, MCL, QA, CQ_CBR_MAX, M_CGD_ENER, M_CGD_ELE, QM_PRE_ELE, MCCEAR_SAZ
+Agentes;07 Comprometimento;fonte externa;GF_ANT, PD_PROD, PD_SA, CE, CEL
+Agentes;08 Exposições;fonte externa;EMDE, QEDAE_AP
+Agentes;13 Penalidades;fonte externa;CEL
+Agentes;15 Desconto TUSD/TUST;fonte externa;MUSDT
+Agentes;17 Receita CCEAR;fonte externa;RECOMP_CONT_DEC, RECOMP_GFIS_DEC
+Agentes;18 Energia de Reserva;fonte externa;CE, CEL, MONT_R, MONT_RA, MONT_RE
+Agentes;19 MCSD;fonte externa;F_DECL_OF, SOB_EN_DIS_DECL, NPAGT_CCEAR
+Agentes;21 AGP;fonte externa;Q_REG, QM_REG, PERC_ALOC, CADT_AUTO, CADT_AUTO_VAR
+Agentes;22 Penalidade Reserva;fonte externa;CEL
+Agentes;23 Cotas;fonte externa;PIC, PIC_RT, PIC_CCEN
+Agentes;26 MVE;fonte externa;VLR_AP_GP_MVE
+CCEE;00 PLD;fonte externa;PLD_MS
+CCEE;02 Medição Contábil;fonte externa;CAP, CAP_T, INF_TESTE, M_HORAS, MED_AGREG, MED_AGREG_ATR_SUSP, ADDC_M0_G, ADDC_M1_G, ADDC_PDI_M, ADDC_PDI_MED_M, F_PDI_GF_ANT, GFANT, HORAS_GF, HORAS_GFANT, PPIM, PPI, CAP_AMP, NUB, ADDC_CAP_A, ADDC_GH, ADDC_GFH, ADDC_GHV_MRE, ADDC_REQ_POND_MRE, ADDC_IVV, SPD, ADDC_PEN_LESP, ADDC_PEN_TUSDT, ADDC_PEN_RU30, ADDC_PEN_RU300, ADDC_PEN_RU50, ADDC_RUPI30, ADDC_RUPI300, ADDC_RUPI50, ADDC_ULPI30, ADDC_ULPI300, ADDC_ULPI50
+CCEE;03 Garantia Física;fonte externa;CAP, M_HORAS, GFANT, SPD, ADDC_HORAS_MOT, ADDC_MOT, HORAS_VIG, M_SPD, FCmax, GFPOS, ADDC_DIF_REF_GF_MRE, ADDC_QM_GF_REF
+CCEE;05 Contratos;fonte externa;CAP, M_HORAS, SPD, M_SPD, FCmax, V_HORAS, CAP_COMP, DISP_M, DISP_M_DECL, MMC, QEC_CER_MED, QEC_CER, SZ_MIN, SZ_MAX, AJUSTES, TGFIN_AVULSA
+CCEE;07 Comprometimento;fonte externa;CAP, M_HORAS, PPI, M_SPD, FCmax, CAP_COMP, MMC, QEC_CER_MED, QEC_CER, ADDC_G_INFLEX, INFLEX_A, GF_LEILAO_CER, ADDC_G_TOT_CER, F_RBCONT, PC_LEILAO, ADDC_BANCO_ENER
+CCEE;08 Exposições;fonte externa;MFEP_ILE, MFEP_DTC, MFEM_MVE, MFEP_ILP
+CCEE;09 Encargos;fonte externa;M_HORAS, M_SPD, DOMP_DECK_DESSEM, MFEP_FC, MFEP_INAD, MFEP_MGFIN, SF_MA, MFEP_PMED, ADDC_F_INDISP, LIM_INDISP
+CCEE;10 Consolidação;fonte externa;M_SPD, CAP_COMP, QEC_CER_MED, SF_MA, CVU_CCEAR, ADDC_RESERVA, AJU_RECON, F_GEST_CONER, REC_AJU, V_INAD, AJU_SF_RECON
+CCEE;11 Liquidação;fonte externa;AJUSTES, V_INAD
+CCEE;12 Recontabilização;fonte externa;AJUSTE, SF_LIM
+CCEE;13 Penalidades;fonte externa;M_HORAS, V_INAD, ADDC_NESP_PNL, ADDC_ESP_PNL, CVU_ORIGINAL, MONT_NEGC_EMPRD, P_NEGC_EMPRD
+CCEE;15 Desconto TUSD/TUST;fonte externa;M_HORAS, SPD, M_SPD, ADDC_MED_G, ADDC_GFDT, ADDC_GFDT_PRE, F_RCONT_EN, M_RCONT_EN, ADDCL_DC, ADDCR_DC, ADDCP_DC, ADDCS_DC, ADDC_CCEI_DC, ADDC_DT_G, ADDC_GF_DC, ADDC_DESC, DESC_ASSOC_PERFIL
+CCEE;16 Reajuste CCEAR;fonte externa;M_HORAS, MMC, DIAS, INFLEX_PROD, MESES_C, MONT_ORI, RFIX_LEILAO_ORI, DIAS_U, OCAI, OCAN, OCBI, OCBN, ODI, ODN, PCF1, PCF2, PCF3, CMI, CPET, CPI_U, GNNYMEX, GNNYMEX_REF, NBP, NBP_REF, JKM, JKM_REF, OCAI_SF, OCBI_SF, ODI_SF, PARAM_A, PARAM_B, PARAM_C, PARAM_D, PARAM_E, PARAM_F, PARAM_A_PV, PARAM_B_PV, PARAM_C_PV, PARAM_D_PV, PARAM_E_PV, PARAM_F_PV, PBRENT, PBRENT_REF, TMC_REF, PCOMB_FUT, PCOMB_EIA, F_AJUSTE, PCOMB_MED, INFLEX_ORI, MONT_CNTR_ORI, M_ODE
+CCEE;17 Receita CCEAR;fonte externa;CAP, M_HORAS, PPI, M_SPD, FCmax, CAP_COMP, DISP_M, ADDC_G_INFLEX, INFLEX_A, F_RBCONT, PC_LEILAO, INFLEX, MESES_C, ADDC_G_TOT_CCEAR, ADDC_ENF_CCEAR, ADDC_SALDO_GFIS, ADDC_SALDO, ADDC_PCR, PCR, ADDC_TAF, ADDC_P3, AJU_REAP_P1, AJU_REAP_P3, GEST_GFOM, GEST_RESPOP, GEST_SUB, QT_SUB
+CCEE;18 Energia de Reserva;fonte externa;CAP, M_HORAS, PPI, M_SPD, FCmax, CAP_COMP, QEC_CER_MED, QEC_CER, ADDC_G_TOT_CER, REC_AJU, ADDC_RECV, ADDC_REAP_OPCOM, DIF_REAP, RFA_CER, ADDC_REAP_OP, ADDC_RV, ADDC_MEF, ECQL, MESES_FCER, Q_HORAS, ADDC_ENF_CER, ECS, ADDC_SCONER, CAFT, RECEITA_CER_EST_A, FC_FG, SCONER, PLD_H, ADDC_G, ADDC_G_ACL, AJUSTES_ESTM_PFER, ADDC_EPI_OBE_CER, INFLEX_CER, RFIX_CER, RFIX_CER_DC, RFIX_COMB_CER, ACR_MED, C_GAS, C_POT, INFLEX_PROD_CER, P_GAS_REG, PIS_COFINS, ADDC_ENER_A_CER, ADDC_EPI_PEN_CER, ND_ANO, DHC_EER_AGREG, DHC_CONV, MED_EER_AGREG
+CCEE;19 MCSD;fonte externa;M_HORAS, QA, MMC, ADDC_NESP_PNL, MONT_CNTR_ORI, ADDC_MONTC, DCLA_QM_DEF, DCLA_QMCL_SOB, DCLA_QMLV_SOB, MC_PCAR, MC_SIMP, QM_DEF, DCLA_QM_DEF_4, DCLA_QM_SOB_4, QA_CCEAR_ORIGNAL, ADDC_CEN, ADDC_ECT_EN, HMCSD_EN, ADDC_L_MCSD_P1, ADDC_L_MCSD_P2, ADDC_L_MCSD_P3, LIQ_AJU_EN, VID_TOT, VID_TOT_P2, VID_TOT_P3
+CCEE;20 Votos;fonte externa;TOT_VOT_RP, TOT_VOT_RU, VOT_RU, CUSTO_T_M, VL_CONTRIB_MIN
+CCEE;21 AGP;fonte externa;PGDA, PGDA_V, ADDC_GPAS_ALOC, ADDC_GPAS_ALOC_V, PGDAL, PGDAL_V, QM_REPA, QM_ATIV, ADDC_AGF, ADDC_AGF_RP, ADDC_DEB_ALOC, ADDC_DEB_ALOCV
+CCEE;22 Penalidade Reserva;fonte externa;M_HORAS, ADDC_CER_PNL, F_RFIX
+CCEE;23 Cotas;fonte externa;M_HORAS, M_SPD, CAFT_CCGF, F_CAFT_AP, MESES_AT_CCGF, DIA_REAJ, AJUSTES_CCGF, MESES_AT_CCEN, DIA_REAJ_CCEN, AJUSTES_CCEN, CAFT_CCEN
+CCEE;24 Risco Hidrológico;fonte externa;SPD
+CCEE;25 Resposta da Demanda;fonte externa;M_SUP_RD, ND_RD_MIN_UTIL, ND_RD_MIN_SAB
+CCEE;26 MVE;fonte externa;PLD_MS, CAP, M_HORAS, NUB, MV, V_HORAS, QA, MMC, ADDC_LIQ_MVE, MV_MVE_PRE, TOT_EFE_PAG_MVE, V_HORAS_GC
+CCEE;27 Reserva de Capacidade;fonte externa;CAP, PPI, ND_ANO, DISP_POT_RCAP, RFIX_RCAP, ADDC_ERCAP, ADDC_SCONCAP, ADDC_TOT_ERCAP, CAFT_CONCAP, FC_FG_RCAP, F_REM_GEST_CONCAP, REC_AJU_RCAP, RECEITA_CRCAP_EST_A, SCONCAP
+Garantias Financeiras;05 Contratos;fonte externa;CQ_EFE_GFIN
+IBGE;00 PLD;fonte externa;NIPCA
+IBGE;13 Penalidades;fonte externa;NIPCA
+IBGE;16 Reajuste CCEAR;fonte externa;NIPCA
+IBGE;17 Receita CCEAR;fonte externa;NIPCA
+IBGE;18 Energia de Reserva;fonte externa;NIPCA
+IBGE;24 Risco Hidrológico;fonte externa;NIPCA
+IBGE;26 MVE;fonte externa;NIPCA
+IBGE;27 Reserva de Capacidade;fonte externa;NIPCA
+Instituições financeiras;05 Contratos;fonte externa;LC, LOTP, TGFIN_AVULSA_AP
+MME-EPE;02 Medição Contábil;fonte externa;REF_TEIF, REF_TEIP, GF, GFIS_MOT
+MME-EPE;03 Garantia Física;fonte externa;GF, GFIS_MOT
+MME-EPE;05 Contratos;fonte externa;GF, PASS, QDS
+MME-EPE;07 Comprometimento;fonte externa;GF, NHCERP
+MME-EPE;09 Encargos;fonte externa;GF
+MME-EPE;13 Penalidades;fonte externa;GF
+MME-EPE;15 Desconto TUSD/TUST;fonte externa;GF
+MME-EPE;16 Reajuste CCEAR;fonte externa;INFLEX_M_EPE
+MME-EPE;17 Receita CCEAR;fonte externa;GF, GFIS_MOT, MESES_ATANEM
+MME-EPE;18 Energia de Reserva;fonte externa;GF, INFLEX_M_EPE, MESES_ATANEM
+MME-EPE;23 Cotas;fonte externa;GF
+MME-EPE;24 Risco Hidrológico;fonte externa;GF
+MME-EPE;26 MVE;fonte externa;GF, GFIS_MOT
+ONS;00 PLD;fonte externa;Arquivos, CMO_SH
+ONS;02 Medição Contábil;fonte externa;REF_TEIF, REF_TEIP, TEIF, TEIP, DV, F_REF_INJ_EAT_ONS, F_REF_INJ_ER_ONS
+ONS;07 Comprometimento;fonte externa;REF_TEIF, REF_TEIP, G_ONS_RESPOP, G_VOP, G_VOP_DOMP, G_ONS_SEG, G_ONS_CONST_ON, G_SUB_ONS, INFC, UNIT, DESP_OM_ONS, DISP_DECL_CER, DVPF, DOMP_ONS, DVPP, IND_P_AG, INFLEX_MOD_ONS
+ONS;09 Encargos;fonte externa;G_VOP, G_ONS_SEG, G_ONS_CONST_ON, UNIT, DOMP_ONS, M_CONST_OFF, G_UNIT, INC, PRECO_OF_RESPOP, MONT_IMP_ONS, MONT_IMP_VOP, P_IMP, G_ONS_SUB, F_DH, F_NDH, GFOM, GSUB_ONS, INFLEX_DH, IMP_CONV, G_TERM_DH, XA_DH, F_INDISP_ONS, G_REF, G_REF_CONJ_ONS
+ONS;10 Consolidação;fonte externa;M_CONST_OFF, INC
+ONS;13 Penalidades;fonte externa;ENG_FC, IND_H
+ONS;17 Receita CCEAR;fonte externa;REF_TEIF, REF_TEIP, DVPP, IND_P_AG, INFLEX_M_PROD, INC, DOMP, DOMP_ONS_PRE, DVPF_P, GINFC_P, GEST, GNSIN_P, INFLEX_M, M_CONST_OFF_PRE
+ONS;18 Energia de Reserva;fonte externa;REF_TEIF, REF_TEIP, DV, G_VOP_DOMP, G_ONS_SEG, G_ONS_CONST_ON, DESP_OM_ONS, DISP_DECL_CER, DOMP_ONS, DVPP, IND_P_AG, INFLEX_MOD_ONS, DOMP, INFLEX_M, R_DN_CER, R_UP_CER, T_OFF_CER, T_ON_CER, DESP_FOM_ONS
+ONS;25 Resposta da Demanda;fonte externa;D_RD, NUM_H_RD, BID_RD, N_SUS_RD
+ONS;27 Reserva de Capacidade;fonte externa;REF_TEIF, REF_TEIP, TEIF, TEIP, DISP_DECL_RCAP, R_DN_RCAP, R_UP_RCAP, TOT_DESP_ONS, T_OFF_RCAP, T_ON_RCAP
+SCDE;01 Medição Física;fonte externa;SCDE_C, SCDE_G
+SCDE;02 Medição Contábil;fonte externa;SCDE_C, SCDE_G, MRU_G, MRU_C

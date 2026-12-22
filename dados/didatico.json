@@ -1,0 +1,462 @@
+{
+  "etapas": [
+    {
+      "id": "s1",
+      "titulo": "Medir e precificar",
+      "descricao": "Ler os medidores, atribuir cada MWh a um dono e definir o preço da hora.",
+      "cadernos": [
+        "00",
+        "01",
+        "02"
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Lastro e hidrologia",
+      "descricao": "Quanto cada agente pode negociar e como o risco da hidrologia é tratado.",
+      "cadernos": [
+        "03",
+        "04",
+        "23",
+        "24"
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "Contratos e usinas",
+      "descricao": "O que foi contratado, por quem, a que preço, e o que cada usina deve entregar.",
+      "cadernos": [
+        "05",
+        "16",
+        "07",
+        "17",
+        "19",
+        "26",
+        "18"
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "Balanço no mercado",
+      "descricao": "Confrontar o medido com o contratado e tratar as exposições.",
+      "cadernos": [
+        "06",
+        "08"
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "Encargos e penalidades",
+      "descricao": "Custos do sistema, incentivos e penalidades por falta de lastro.",
+      "cadernos": [
+        "09",
+        "25",
+        "21",
+        "15",
+        "13",
+        "22",
+        "27"
+      ]
+    },
+    {
+      "id": "s6",
+      "titulo": "Fechar a conta",
+      "descricao": "Agrupar tudo por agente e liquidar.",
+      "cadernos": [
+        "10",
+        "12",
+        "11",
+        "20"
+      ]
+    }
+  ],
+  "cadernos": {
+    "10": {
+      "etapa": "s6",
+      "nome": "Consolidação de Resultados",
+      "curto": "Consolidação",
+      "resumo": "Soma todas as parcelas financeiras do agente.",
+      "explicacao": "Junta em um resultado por agente todas as parcelas: mercado de curto prazo, exposições, encargos, contratos por disponibilidade, cotas, reserva, Itaipu e repasse do risco hidrológico.",
+      "recebe": "Praticamente todos os cadernos: NET e PLD, alívios das Exposições, Encargos, Comprometimento, Energia de Reserva, MCSD, MRE e outros.",
+      "como_funciona": [
+        "Valora o balanço energético ao PLD.",
+        "Soma alívios, encargos e efeitos dos contratos por disponibilidade e por cotas.",
+        "Aplica ajustes de Itaipu, da CONER e do repasse do risco hidrológico.",
+        "Fecha o resultado de cada perfil e de cada agente."
+      ],
+      "entrega": "O resultado da contabilização por agente (RESULTADO), base da Liquidação, das garantias financeiras e dos ajustes de recontabilização."
+    },
+    "11": {
+      "etapa": "s6",
+      "nome": "Liquidação",
+      "curto": "Liquidação",
+      "resumo": "Quem paga e quem recebe, de fato.",
+      "explicacao": "Transforma o resultado em pagamentos: agrupa os perfis de cada agente, monta o mapa de liquidação e rateia a inadimplência.",
+      "recebe": "O resultado consolidado e seus ajustes, e o percentual de votos usado em rateios.",
+      "como_funciona": [
+        "Agrupa todos os perfis de um agente numa posição única.",
+        "Monta o mapa de devedores e credores, sem contraparte direta: a liquidação é multilateral.",
+        "Se algum devedor não paga, rateia a falta entre os credores."
+      ],
+      "entrega": "Valores efetivamente liquidados, ajustes de inadimplência (para Contratos) e o total liquidado da reserva (para Energia de Reserva)."
+    },
+    "12": {
+      "etapa": "s6",
+      "nome": "Ajuste de Contabilização e Recontabilização",
+      "curto": "Recontabilização",
+      "resumo": "Recontabiliza meses passados e cobra só a diferença.",
+      "explicacao": "Quando uma decisão administrativa ou judicial muda dados de um mês já fechado, calcula a diferença entre o novo processamento e o anterior para cada agente.",
+      "recebe": "Os resultados da Consolidação do processamento atual e dos anteriores, e penalidades já pagas.",
+      "como_funciona": [
+        "Reprocessa o mês com os dados corrigidos.",
+        "Calcula a diferença, em reais, contra o processamento anterior.",
+        "Trata agentes desligados sem sucessor."
+      ],
+      "entrega": "Os ajustes por agente, que voltam para a Consolidação do mês em que são cobrados."
+    },
+    "13": {
+      "etapa": "s5",
+      "nome": "Penalidades de Energia",
+      "curto": "Penalidades",
+      "resumo": "Penaliza quem vendeu ou consumiu sem lastro.",
+      "explicacao": "Verifica se todo agente tem lastro: vendas cobertas por garantia física ou compras, e consumo coberto por contratos. A falta gera penalidade.",
+      "recebe": "Consumo (Medição Contábil), garantia física (Garantia Física), contratos (Contratos), comprometimento das usinas e o PLD.",
+      "como_funciona": [
+        "Apura os recursos e os requisitos de cada agente.",
+        "Calcula a insuficiência de lastro de energia.",
+        "Valora a penalidade."
+      ],
+      "entrega": "Níveis de insuficiência e valores de penalidade, usados também na Penalidade de Energia de Reserva e no Desconto TUSD/TUST."
+    },
+    "15": {
+      "etapa": "s5",
+      "nome": "Cálculo do Desconto Aplicado à TUSD-TUST",
+      "curto": "Desconto TUSD/TUST",
+      "resumo": "O desconto na tarifa de fio das fontes incentivadas.",
+      "explicacao": "Calcula o percentual de desconto nas tarifas de uso da rede (TUSD e TUST) que as fontes incentivadas e quem compra delas têm direito.",
+      "recebe": "Geração, consumo e disponibilidade (Medição Contábil), garantia física para desconto, contratos e percentuais da ANEEL.",
+      "como_funciona": [
+        "Identifica a energia incentivada gerada e a que foi vendida a consumidores.",
+        "Calcula o desconto que segue com essa energia até o consumidor.",
+        "Controla saldos de recursos e requisitos incentivados."
+      ],
+      "entrega": "Percentuais e saldos de desconto e a garantia física para desconto (GFIS_DT), usados na Receita de CCEAR."
+    },
+    "16": {
+      "etapa": "s3",
+      "nome": "Reajuste dos Parâmetros da Receita de CCEAR",
+      "curto": "Reajuste CCEAR",
+      "resumo": "Atualiza preços e parâmetros dos contratos regulados.",
+      "explicacao": "Atualiza os preços e parâmetros de receita dos CCEAR e dos contratos de reserva: correção monetária, combustível e índice de custo-benefício.",
+      "recebe": "Índices como IPCA (IBGE), preços de combustíveis e parâmetros da ANEEL e da EPE (16 siglas da ANEEL).",
+      "como_funciona": [
+        "Aplica o IPCA e outros índices na data de aniversário de cada contrato.",
+        "Atualiza o custo variável (CVU) das térmicas conforme o combustível.",
+        "Recalcula a receita fixa e o índice de custo-benefício (ICB)."
+      ],
+      "entrega": "Preços, CVU e receita fixa atualizados (ICB_A, CVU, RFIX) para Receita de CCEAR, Energia de Reserva e MCSD."
+    },
+    "17": {
+      "etapa": "s3",
+      "nome": "Receita de Venda de CCEAR",
+      "curto": "Receita CCEAR",
+      "resumo": "Quanto o gerador regulado recebe e quanto devolve.",
+      "explicacao": "Calcula a receita de venda das usinas com contratos regulados, por quantidade e por disponibilidade, incluindo parcelas variáveis e ressarcimentos.",
+      "recebe": "Obrigações de entrega e geração (Comprometimento), contratos (Contratos), parâmetros reajustados (Reajuste CCEAR), descontos TUSD/TUST e dados do ONS.",
+      "como_funciona": [
+        "Calcula a receita fixa e a parcela variável pelo despacho.",
+        "Trata atraso, descasamento ou suspensão de unidades geradoras.",
+        "Apura ressarcimentos quando a usina não entrega o contratado.",
+        "Rateia a receita entre os compradores do contrato."
+      ],
+      "entrega": "Fatores de rateio e preços finais (F_RC, PV_CCEAR_FINAL) para o MCSD, Comprometimento e Consolidação."
+    },
+    "18": {
+      "etapa": "s3",
+      "nome": "Contratação de Energia de Reserva",
+      "curto": "Energia de Reserva",
+      "resumo": "Usinas contratadas como reserva de capacidade de geração visando garantir a continuidade do fornecimento de energia elétrica.",
+      "explicacao": "Gerencia a energia de reserva: usinas contratadas para dar segurança ao sistema. Calcula o que elas recebem e o encargo que o consumo paga para custeá-las.",
+      "recebe": "Consumo e geração (Medição Contábil), comprometimento das usinas, parâmetros reajustados, dados do ONS e o total liquidado da CONER.",
+      "como_funciona": [
+        "Apura a receita de cada usina de reserva por fonte (biomassa, eólica, solar, PCH, térmica), com contas de energia e ressarcimentos.",
+        "Administra a CONER, a conta que recebe e paga os valores da reserva.",
+        "Calcula o Encargo de Energia de Reserva (EER) e quanto cada agente de consumo paga."
+      ],
+      "entrega": "O encargo por agente (F_EER e EER) e o excedente da CONER para a Consolidação; receitas para a Penalidade de Energia de Reserva."
+    },
+    "19": {
+      "etapa": "s3",
+      "nome": "Mecanismo de Compensação de Sobras e Déficits (MCSD)",
+      "curto": "MCSD",
+      "resumo": "Troca de sobras e déficits entre distribuidoras.",
+      "explicacao": "Permite que distribuidoras com energia contratada sobrando cedam essa sobra a distribuidoras com falta, antes de reduzir contratos com os geradores.",
+      "recebe": "Contratos (Contratos), preços e rateios (Receita CCEAR e Reajuste), o balanço (NET) e o consumo.",
+      "como_funciona": [
+        "Recebe as declarações de sobra e de déficit das distribuidoras.",
+        "Casa sobras e déficits por submercado e por modalidade.",
+        "Calcula as cessões e seus efeitos financeiros, inclusive o MCSD ex-post."
+      ],
+      "entrega": "Quantidades cedidas (CEN_SUB_QUANT e outras) que voltam para Contratos, e ajustes para Consolidação e Penalidades."
+    },
+    "20": {
+      "etapa": "s6",
+      "nome": "Votos e Contribuição Associativa",
+      "curto": "Votos",
+      "resumo": "Quanto cada agente vota e paga para manter a CCEE.",
+      "explicacao": "Distribui os 100.000 votos da Assembleia Geral entre os agentes e calcula a contribuição associativa que custeia a CCEE.",
+      "recebe": "Consumo e geração (Medição Contábil), contratos, MRE e comprometimento das usinas.",
+      "como_funciona": [
+        "Rateia 5.000 votos de forma igual entre os agentes.",
+        "Rateia 95.000 votos proporcionalmente à energia contabilizada nos últimos 12 meses.",
+        "Calcula a contribuição de cada agente."
+      ],
+      "entrega": "Percentual de votos de cada agente (PERCENT_VOTOS), usado também em rateios da Liquidação."
+    },
+    "21": {
+      "etapa": "s5",
+      "nome": "Alocação de Geração Própria (AGP)",
+      "curto": "AGP",
+      "resumo": "Geração do autoprodutor que abate encargos.",
+      "explicacao": "Define quanto da geração de autoprodutores (ou consumidores equiparados a autoprodutores) vai para o consumo da própria carga, o que abate os encargos de CDE e PROINFA.",
+      "recebe": "Geração e consumo (Medição Contábil), quantidades contratadas, MRE e garantia física.",
+      "como_funciona": [
+        "Identifica a geração destinada a cada carga do autoprodutor.",
+        "Calcula o percentual de geração destinada ao agente.",
+        "Abate essa parcela do consumo sobre o qual incidem os encargos."
+      ],
+      "entrega": "O percentual de geração destinada (PGDA) para Contratos, Encargos e Penalidades."
+    },
+    "22": {
+      "etapa": "s5",
+      "nome": "Penalidade de Energia de Reserva",
+      "curto": "Penalidade Reserva",
+      "resumo": "Penaliza a usina de reserva atrasada ou indisponível.",
+      "explicacao": "Calcula as penalidades das usinas de reserva que atrasam a entrada em operação ou ficam indisponíveis.",
+      "recebe": "Receitas da Energia de Reserva, garantia física comprometida e insuficiência de lastro.",
+      "como_funciona": [
+        "Verifica atraso em relação ao cronograma da usina.",
+        "Apura indisponibilidades.",
+        "Valora a penalidade com base na receita do contrato."
+      ],
+      "entrega": "Valores de penalidade das usinas de reserva."
+    },
+    "23": {
+      "etapa": "s2",
+      "nome": "Regime de Cotas de Garantia Física e Energia Nuclear",
+      "curto": "Cotas",
+      "resumo": "Usinas cuja energia é alocada em cotas às concessionárias de distribuição.",
+      "explicacao": "Trata as hidrelétricas renovadas pela Lei 12.783/2013 e as usinas de Angra: a energia delas vai em cotas para as concessionárias de distribuição.",
+      "recebe": "Cotas e receitas definidas pela ANEEL (15 siglas), geração e garantia física.",
+      "como_funciona": [
+        "Distribui a garantia física das usinas cotistas entre as concessionárias de distribuição.",
+        "Calcula a receita anual de geração (RAG) e seus ajustes.",
+        "Trata o contrato de energia nuclear (CCEN)."
+      ],
+      "entrega": "Cotas e valores que entram nos contratos, no comprometimento e na Consolidação."
+    },
+    "24": {
+      "etapa": "s2",
+      "nome": "Repasse do Risco Hidrológico do ACR",
+      "curto": "Risco Hidrológico",
+      "resumo": "Gerador repassa o risco hidrológico mediante contrapartidas.",
+      "explicacao": "Para usinas que repactuaram o risco hidrológico (Lei 13.203/2015), calcula o valor que o gerador repassa.",
+      "recebe": "Resultado do MRE, garantia física, geração e parâmetros da ANEEL.",
+      "como_funciona": [
+        "Isola o efeito do MRE nas usinas repactuadas.",
+        "Calcula o valor do repasse ao ACR.",
+        "Ajusta valores ligados à conta de bandeiras."
+      ],
+      "entrega": "O valor de repasse (VRRH_ACR) para a Consolidação e ajustes do MRE para os Encargos."
+    },
+    "25": {
+      "etapa": "s5",
+      "nome": "Resposta da Demanda",
+      "curto": "Resposta da Demanda",
+      "resumo": "Consumidor que voluntariamente reduz carga quando o ONS solicita.",
+      "explicacao": "Remunera consumidores que reduzem o consumo voluntariamente quando o ONS os aciona, como alternativa a acionar nova geração.",
+      "recebe": "Ofertas aceitas e despachos do ONS e a medição do consumo.",
+      "como_funciona": [
+        "Verifica a redução efetiva contra uma linha de base.",
+        "Calcula a remuneração pela redução.",
+        "Leva esse custo para os encargos."
+      ],
+      "entrega": "Recebimentos e encargos da resposta da demanda (R_ENC_RD) para os Encargos."
+    },
+    "26": {
+      "etapa": "s3",
+      "nome": "Mecanismo de Venda de Excedentes (MVE)",
+      "curto": "MVE",
+      "resumo": "Distribuidora vende no mercado livre a energia que sobrou.",
+      "explicacao": "Permite que as distribuidoras vendam no ambiente livre (ACL) os excedentes da energia que contrataram, em produtos negociados num leilão com lances de compra e venda.",
+      "recebe": "Contratos e quantidades das distribuidoras (Contratos), geração e fatores das usinas (Medição Contábil), limites e parâmetros da ANEEL, PLD e cadastros da CCEE.",
+      "como_funciona": [
+        "Apura quanto cada distribuidora pode vender: o lastro disponível e os limites por produto.",
+        "Processa o leilão: cruza oferta e demanda agregadas e define preço e quantidade negociados em cada rodada.",
+        "Calcula os valores a liquidar, as multas por rescisão e as garantias financeiras de participação e de fiel cumprimento."
+      ],
+      "entrega": "Montantes e preços negociados, que viram contratos registrados, e os valores a liquidar do MVE, com multas e garantias."
+    },
+    "27": {
+      "etapa": "s5",
+      "nome": "Contratação de Reserva de Capacidade",
+      "curto": "Reserva de Capacidade",
+      "resumo": "Usinas remuneradas para manter potência à disposição.",
+      "explicacao": "Trata os leilões de reserva de capacidade: as usinas recebem uma receita fixa para manter potência disponível ao ONS, e os consumidores custeiam essa receita com um encargo, pela CONCAP.",
+      "recebe": "Medição e capacidade das usinas (Medição Contábil), consumo de referência (Encargos), disponibilidade e indisponibilidades informadas pelo ONS, parâmetros do contrato e IPCA.",
+      "como_funciona": [
+        "Calcula a receita fixa mensal de cada usina contratada (CRCAP), reajustada pelo IPCA.",
+        "Aplica as penalidades por flexibilidade operativa, atraso, não atendimento ao despacho, indisponibilidade e declaração.",
+        "Apura o Encargo de Reserva de Capacidade (ERCAP) e a parte de cada agente de consumo."
+      ],
+      "entrega": "Receita e penalidades de cada usina e o ERCAP de cada agente, liquidados pela CONCAP."
+    },
+    "00": {
+      "etapa": "s1",
+      "nome": "Preço de Liquidação das Diferenças",
+      "curto": "PLD",
+      "resumo": "O preço de cada hora em cada submercado.",
+      "explicacao": "Define o PLD, o preço usado para valorar toda diferença entre o que um agente mediu e o que contratou.",
+      "recebe": "O Custo Marginal de Operação (CMO) que o modelo DESSEM calcula para cada hora e submercado, e os limites mínimo e máximo fixados pela ANEEL.",
+      "como_funciona": [
+        "Parte do CMO horário de cada submercado, o custo de produzir o próximo MWh.",
+        "Aplica os limites: o PLD não fica abaixo do PLD mínimo nem acima dos tetos estrutural e horário.",
+        "Publica um preço por hora e por submercado."
+      ],
+      "entrega": "O PLD horário, usado em 12 outros cadernos: é a régua de valor de todo o mercado de curto prazo."
+    },
+    "01": {
+      "etapa": "s1",
+      "nome": "Medição Física",
+      "curto": "Medição Física",
+      "resumo": "Coleta e trata as leituras de cada ponto de medição.",
+      "explicacao": "Recebe as leituras brutas dos medidores e as transforma em dados por ponto de medição, já considerando as perdas até o ponto de referência.",
+      "recebe": "Os dados brutos coletados todo dia pelo SCDE, o sistema de coleta da CCEE, em cada ponto de medição.",
+      "como_funciona": [
+        "Valida os dados brutos de medidor.",
+        "Leva em conta a localização física do ponto: onde ele está na rede muda as perdas que precisam ser somadas ou descontadas.",
+        "Separa os canais de geração (G) e de consumo (C) de cada ponto."
+      ],
+      "entrega": "A medição ajustada de cada ponto (M_G, M_C), entregue à Medição Contábil."
+    },
+    "02": {
+      "etapa": "s1",
+      "nome": "Medição Contábil",
+      "curto": "Medição Contábil",
+      "resumo": "Dá dono a cada MWh: usina, carga e agente.",
+      "explicacao": "Agrupa os pontos de medição em ativos (usinas e cargas) e atribui cada um a um agente, já com as perdas da Rede Básica rateadas.",
+      "recebe": "A medição por ponto vinda da Medição Física, o cadastro de ativos e agentes e dados do ONS sobre disponibilidade.",
+      "como_funciona": [
+        "Soma os pontos que formam cada usina e cada parcela de carga.",
+        "Separa a energia comercial da energia de teste das usinas.",
+        "Rateia as perdas da Rede Básica entre geração e consumo (fatores UXP_GLF e XP_CLF).",
+        "Calcula geração e consumo totais por perfil de agente e fatores como a disponibilidade das usinas."
+      ],
+      "entrega": "Geração por usina (G), geração total do agente (TGG) e consumo total do perfil (TRC). É o caderno que mais distribui dados: alimenta 21 outros."
+    },
+    "03": {
+      "etapa": "s2",
+      "nome": "Garantia Física",
+      "curto": "Garantia Física",
+      "resumo": "Quanto cada usina pode negociar, hora a hora.",
+      "explicacao": "Transforma a garantia física de cada usina, a energia que ela pode comercializar, em valores mensais e horários para o MRE e para a verificação de lastro.",
+      "recebe": "A garantia física definida pelo MME/EPE, as perdas e a disponibilidade calculadas na Medição Contábil.",
+      "como_funciona": [
+        "Modula a garantia física no tempo, distribuindo o valor anual pelos meses e horas.",
+        "Ajusta por indisponibilidade e perdas.",
+        "Apura a garantia física usada como lastro e a usada no MRE."
+      ],
+      "entrega": "Garantia física modulada (GFIS_2, MGFIS_M) para o MRE e as exposições, e garantia física apurada (GFIS) para penalidades, contratos e cotas."
+    },
+    "04": {
+      "etapa": "s2",
+      "nome": "MRE",
+      "curto": "MRE",
+      "resumo": "Compartilha entre as hidrelétricas participantes o risco da hidrologia.",
+      "explicacao": "Opera o Mecanismo de Realocação de Energia: hidrelétricas que geraram acima da garantia física cedem energia às que geraram abaixo.",
+      "recebe": "A geração das usinas do MRE (Medição Contábil) e a garantia física modulada (Garantia Física).",
+      "como_funciona": [
+        "Compara a geração total do MRE com a soma das garantias físicas.",
+        "Realoca energia de quem gerou a mais para quem gerou a menos, primeiro no mesmo submercado e depois entre submercados.",
+        "Distribui a energia secundária, que é a sobra acima de toda a garantia física.",
+        "Calcula a compensação financeira entre quem cedeu e quem recebeu."
+      ],
+      "entrega": "O resultado do MRE por agente (MRE) para o Balanço Energético, os fluxos entre submercados para as Exposições e a compensação para a Consolidação."
+    },
+    "05": {
+      "etapa": "s3",
+      "nome": "Contratos",
+      "curto": "Contratos",
+      "resumo": "Registra o que foi vendido e comprado, hora a hora.",
+      "explicacao": "Registra e valida os contratos dos dois ambientes (regulado e livre) e calcula a quantidade de cada um em cada hora.",
+      "recebe": "Os contratos registrados pelos agentes, os do ACR (CCEAR, Itaipu, PROINFA, cotas), a garantia física e a geração para contratos vinculados a usinas.",
+      "como_funciona": [
+        "Sazonaliza: distribui o volume anual pelos meses (QM).",
+        "Modula: distribui o volume mensal pelas horas (CQ).",
+        "Trata garantias financeiras e ajustes de contratos, como cessões do MCSD e efeitos de inadimplência.",
+        "Soma compras e vendas em uma posição contratual líquida por perfil."
+      ],
+      "entrega": "A quantidade modulada de cada contrato (CQ) e a posição contratual líquida (PCL), base do Balanço Energético e dos cálculos de receita."
+    },
+    "06": {
+      "etapa": "s4",
+      "nome": "Balanço Energético",
+      "curto": "Balanço Energético",
+      "resumo": "O que sobrou ou faltou para cada agente.",
+      "explicacao": "Confronta, para cada agente, hora e submercado, o que ele tem (geração, MRE e compras) com o que precisa (consumo e vendas).",
+      "recebe": "Geração e consumo (Medição Contábil), o resultado do MRE e a posição contratual (Contratos).",
+      "como_funciona": [
+        "Soma os recursos do perfil: geração e energia recebida no MRE.",
+        "Desconta os requisitos: consumo.",
+        "Aplica a posição contratual líquida.",
+        "O saldo positivo é sobra no mercado de curto prazo; o negativo é falta no mercado de curto prazo."
+      ],
+      "entrega": "O balanço energético do agente (NET), que a Consolidação valora ao PLD e que as Exposições e o MCSD usam."
+    },
+    "07": {
+      "etapa": "s3",
+      "nome": "Comprometimento de Usinas",
+      "curto": "Comprometimento",
+      "resumo": "Quanto de cada usina está comprometido com cada contrato.",
+      "explicacao": "Identifica quanto da geração e da garantia física de cada usina está comprometido com CCEAR, energia de reserva, cotas e energia nuclear, e apura se a usina entregou o esperado.",
+      "recebe": "Contratos e quantidades (Contratos), geração e perdas (Medição Contábil), despacho e classificação das térmicas (ONS) e fatores da Receita de CCEAR.",
+      "como_funciona": [
+        "Rateia a garantia física da usina entre os produtos que ela vendeu.",
+        "Calcula a obrigação de entrega dos contratos por disponibilidade.",
+        "Separa a geração por ordem de mérito, inflexibilidade e restrição, conforme a classificação do ONS.",
+        "Apura a geração destinada às cotas e à energia nuclear."
+      ],
+      "entrega": "Obrigações de entrega e gerações classificadas (OBE_PROD, G_DOMP e outras) para a Receita de CCEAR, Energia de Reserva, Consolidação e Exposições."
+    },
+    "08": {
+      "etapa": "s4",
+      "nome": "Tratamento das Exposições",
+      "curto": "Exposições",
+      "resumo": "Determina o excedente financeiro e alivia as exposições negativas à diferença de preço entre submercados de quem tem direito.",
+      "explicacao": "Calcula o excedente financeiro que surge quando os submercados têm preços diferentes e usa esse dinheiro para aliviar exposições negativas de quem tem direito.",
+      "recebe": "O balanço (NET), o PLD, os fluxos do MRE, as garantias físicas e os contratos de Itaipu, PROINFA e de direitos especiais.",
+      "como_funciona": [
+        "Calcula as exposições geradas pela realocação do MRE entre submercados, por Itaipu, PROINFA e autoprodução.",
+        "Apura o excedente financeiro da contabilização.",
+        "Usa o excedente e as exposições positivas para aliviar as negativas.",
+        "Trata alívios retroativos de meses anteriores."
+      ],
+      "entrega": "Os valores de alívio e de exposição por agente para a Consolidação e saldos usados nos Encargos."
+    },
+    "09": {
+      "etapa": "s5",
+      "nome": "Encargos",
+      "curto": "Encargos",
+      "resumo": "Custos do sistema que não estão incluídos no PLD.",
+      "explicacao": "Calcula os Encargos de Serviço do Sistema (ESS), custos de manter o sistema confiável que não estão no PLD, e rateia esses valores entre os agentes devidos.",
+      "recebe": "Despachos fora da ordem de mérito, serviços ancilares e restrições informados pelo ONS (24 siglas), consumo de referência (Medição Contábil) e itens da Resposta da Demanda, AGP e repasse do risco hidrológico.",
+      "como_funciona": [
+        "Valora a geração por restrição de operação, segurança energética e reserva de potência.",
+        "Calcula o pagamento aos geradores que prestaram esses serviços.",
+        "Define o consumo de referência de cada agente e rateia o custo por ele.",
+        "Aplica alívios previstos em lei."
+      ],
+      "entrega": "O total de encargos a pagar e a receber por agente (ENCARGOS) para a Consolidação."
+    }
+  }
+}
